@@ -1,0 +1,17 @@
+replication sweep, 2026-09-29
+============================================================
+
+his tiers      : {'Moderate': 5, 'Active': 4, 'Inactive': 2}
+grid           : 432 cells
+best agreement : 7/11
+
+max-statistic permutation test, 20000 shuffles of his labels:
+  null best-cell agreement mean 6.29, 95th percentile 8
+  observed best 7/11, p = 0.3698
+  VERDICT: the best cell does NOT beat the search-corrected null.
+
+Interpretation. Because the grid was searched against his
+labels, the plain agreement of the best cell is not a
+replication statistic. The permutation null above is what a
+search of this size produces on labels with no relationship
+to our poses. Compare the observed best against THAT.

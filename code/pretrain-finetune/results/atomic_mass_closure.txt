@@ -1,0 +1,9 @@
+atomic mass closure, 29_atomic_mass_closure.py
+named elements one-hot encoded: ['Br', 'C', 'Cl', 'F', 'I', 'N', 'O', 'P', 'S'] + Unknown
+
+run master (3,797)     molecules  3797 (unparseable 0) | atoms  146357 | Unknown-bucket atoms 0 in 0 molecules {} | isotope-labelled atoms 0 in 0 molecules []
+external, measured (73) molecules    73 (unparseable 0) | atoms    2765 | Unknown-bucket atoms 0 in 0 molecules {} | isotope-labelled atoms 0 in 0 molecules []
+external, unmeasured   molecules     1 (unparseable 0) | atoms      39 | Unknown-bucket atoms 1 in 1 molecules {'H': 1} | isotope-labelled atoms 1 in 1 molecules ['2H']
+novel compounds (44)   molecules    44 (unparseable 0) | atoms    1181 | Unknown-bucket atoms 0 in 0 molecules {} | isotope-labelled atoms 0 in 0 molecules []
+
+VERDICT: CLOSED: no atom in the training master, the measured external 73 or the 44 falls in the Unknown bucket or carries an isotope label. For every atom the model trains on, mass is a fixed function of the element one-hot it already receives, so a mass column could carry no learnable information. Outside those sets: external, unmeasured: 1 Unknown-bucket, 1 isotope-labelled; isotope-labelled compound: 1D228 (no measured pIC50).

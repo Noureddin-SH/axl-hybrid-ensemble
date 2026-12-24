@@ -1,0 +1,4 @@
+ranking,column,correct,n,accuracy_pct,chance_pct,p_random_ge_model,reversed_accuracy_pct
+consensus,consensus_pIC50,4,11,36.4,37.2,0.6317,63.6
+AXL-only,scaffold_axl_mean,2,11,18.2,37.2,0.9551,63.6
+TAM-family,scaffold_tam_mean,4,11,36.4,37.2,0.63,36.4

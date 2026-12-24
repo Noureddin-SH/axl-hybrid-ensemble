@@ -1,0 +1,10 @@
+set,pair,n_substructures,spearman
+test,42 vs 79,12,0.9301
+test,42 vs 137,12,0.8392
+test,79 vs 137,12,0.6853
+ext73,42 vs 79,5,0.9
+ext73,42 vs 137,5,1.0
+ext73,79 vs 137,5,0.9
+novel44,42 vs 79,3,0.5
+novel44,42 vs 137,3,-0.5
+novel44,79 vs 137,3,0.5

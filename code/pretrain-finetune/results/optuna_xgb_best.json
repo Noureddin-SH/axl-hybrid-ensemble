@@ -1,0 +1,27 @@
+{
+  "colsample_bylevel": 0.6030216420142067,
+  "colsample_bytree": 0.3913469320547283,
+  "gamma": 8.723691872985661e-05,
+  "holdout_rmse": 0.522879948023782,
+  "holdout_rmse_incumbent": 0.5308308975212819,
+  "holdout_seed": 137,
+  "learning_rate": 0.027250397146344703,
+  "max_delta_step": 1,
+  "max_depth": 10,
+  "median_best_iteration": 761,
+  "min_child_weight": 1,
+  "morgan_bits": 2048,
+  "n_trials": 200,
+  "per_seed_rmse": [
+    0.52461,
+    0.50591
+  ],
+  "probe_regime": "random",
+  "probe_rmse": 0.5144553302394634,
+  "probe_rmse_incumbent": 0.5273489954370005,
+  "reg_alpha": 0.045068592720321925,
+  "reg_lambda": 0.0829282533654644,
+  "regime": "scaffold",
+  "search_rmse": 0.5152591804263895,
+  "subsample": 0.9960909527894041
+}

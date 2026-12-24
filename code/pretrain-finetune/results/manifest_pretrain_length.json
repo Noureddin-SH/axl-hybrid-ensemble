@@ -1,0 +1,91 @@
+{
+  "arm29_features": {
+    "desc_block": "curated94",
+    "edge_stereo": true,
+    "gat_desc_block": "nested",
+    "gat_desc_n": 6,
+    "gat_epochs": 300,
+    "gat_head_concat": true,
+    "morgan_bits": 8192,
+    "morgan_chirality": true,
+    "morgan_radius": 2,
+    "node_chiral_tag": true,
+    "node_ring": true
+  },
+  "chosen_arm": "epoch_028",
+  "chosen_epoch": 28,
+  "chosen_transfer": 0.5497492755928289,
+  "corpus_csv": "code/data-expansion/kinase_corpus_ic50_decontam.csv",
+  "corpus_md5": "2a5cf4f2",
+  "cuda": true,
+  "delta_vs_incumbent": -0.0029891821989593836,
+  "external74_md5": "4bdcff94",
+  "fine_tune_config": {
+    "batch_size": 128,
+    "dropout": 0.0922510199070993,
+    "enc_lr_mult": 0.8466497006085941,
+    "heads": 8,
+    "hidden_dim": 256,
+    "init": "pretrained",
+    "lr": 0.004559649666889995,
+    "num_layers": 3,
+    "weight_decay": 0.007354139985647295
+  },
+  "finetune": {
+    "encoder_lr": 0.0001,
+    "head_lr": 0.002
+  },
+  "git_sha": "258e3dcb620b2cc227939c5dae8377ee66c98edf",
+  "gpu": "NVIDIA RTX A5000 Laptop GPU",
+  "holdout": [],
+  "host": "DESKTOP-P6B2E0S",
+  "incumbent_transfer": 0.5527384577917883,
+  "master_md5": "5570629a",
+  "minutes": 45.1,
+  "novel44_md5": "b17de569",
+  "one_se_info": {
+    "band_width": 0.007062727610642956,
+    "best_trial": 7,
+    "best_value": 0.5459812788929478,
+    "chosen_trial": 5,
+    "chosen_value": 0.5497492755928289,
+    "complexity_best": 38.0,
+    "complexity_chosen": 28.0,
+    "n_in_band": 3,
+    "se": 0.007062727610642956,
+    "value_penalty": 0.0037679966998811487
+  },
+  "pretrain": {
+    "amp": true,
+    "batch_size": 512,
+    "ckpt_every": 2,
+    "epochs": 40,
+    "grad_clip": 5.0,
+    "head_hidden": 256,
+    "lr": 0.002,
+    "num_workers": 0,
+    "patience": 8,
+    "target_emb_dim": 64,
+    "val_frac": 0.05,
+    "warmup_epochs": 2,
+    "weight_decay": 1e-05
+  },
+  "python": "3.10.20",
+  "scratch_transfer": 0.5834532960639004,
+  "se": 0.0071147131523080515,
+  "seeds": [
+    42,
+    79,
+    137
+  ],
+  "spearman_pretrain_vs_transfer": 0.523809523809524,
+  "stage": "11.1",
+  "utc": "2026-09-21T09:09:48Z",
+  "verdict": "NO CHANGE: epoch_028 is -0.0030 against the incumbent, inside one SE (0.0071). Statistically tied, so there is nothing to carry forward.",
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121"
+  }
+}

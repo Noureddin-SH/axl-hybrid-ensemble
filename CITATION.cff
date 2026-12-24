@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: >-
+  Explainable hybrid deep learning for AXL inhibitor discovery:
+  from held-out accuracy to prospective validation
+message: If you use this software, please cite the article below.
+type: software
+authors:
+  - family-names: Alchmri
+    given-names: Nour Eddin
+    affiliation: University of Sharjah
+  - family-names: Sallam
+    given-names: Karam M.
+    affiliation: University of Sharjah
+  - family-names: Turky
+    given-names: Ayad
+    affiliation: University of Sharjah
+  - family-names: Nafie
+    given-names: Mohamed S.
+    affiliation: University of Sharjah
+repository-code: https://github.com/Noureddin-SH/axl-hybrid-ensemble
+abstract: >-
+  Code, curated public data and committed results for a ligand-based
+  model of AXL kinase inhibition. A GATv2 graph branch and gradient-boosted
+  trees on a Morgan fingerprint are combined by a ridge meta-learner fitted
+  on five-fold out-of-fold predictions, evaluated under random and
+  scaffold-disjoint partitioning at three seeds, with an
+  applicability-domain analysis and a blind test on 73 compounds published
+  after curation.
+keywords:
+  - drug discovery
+  - cheminformatics
+  - graph neural network
+  - QSAR
+  - explainable AI
+  - applicability domain
+  - AXL
+license: MIT

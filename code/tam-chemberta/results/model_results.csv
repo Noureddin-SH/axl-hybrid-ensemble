@@ -1,0 +1,5 @@
+Model,Regime,n_seeds,R2_mean,R2_std,RMSE_mean,RMSE_std,MAE_mean,MAE_std,Acc_0.5_mean,Acc_0.5_std,Acc_1.0_mean,Acc_1.0_std,Class_Acc_mean,Class_Acc_std,ROC_AUC_mean,ROC_AUC_std,MAPE_mean,MAPE_std
+Parallel GAT + XGBoost (5-fold stacked),random,3,0.8101,0.0361,0.4741,0.0466,0.3263,0.0256,78.9157,1.6127,95.0803,1.109,87.3494,0.7378,0.9392,0.0016,5.0085,0.5111
+Parallel GAT + XGBoost (5-fold stacked),scaffold,3,0.7722,0.039,0.5237,0.0447,0.3807,0.0304,73.494,2.7715,93.7751,2.2179,89.1566,1.952,0.9401,0.0129,5.9504,0.5981
+TAM-family GAT + XGBoost (5-fold stacked),scaffold,3,0.7628,0.0421,0.5335,0.0311,0.3869,0.0274,72.49,3.1334,93.3735,1.072,88.755,0.284,0.9369,0.0108,6.0439,0.6412
+TAM-family GAT + XGBoost (5-fold stacked),random,3,0.8051,0.0287,0.481,0.037,0.3427,0.0244,78.6145,1.6127,94.4779,0.9939,86.0442,0.9939,0.9309,0.0104,5.2589,0.4367

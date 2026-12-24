@@ -1,0 +1,75 @@
+{
+  "argmin_rmse": -0.8583031384833715,
+  "baseline": {
+    "batch_size": 128,
+    "dropout": 0.0922510199070993,
+    "enc_lr_mult": 0.8466497006085941,
+    "heads": 8,
+    "hidden_dim": 384,
+    "init": "pretrained",
+    "lr": 0.004559649666889995,
+    "num_layers": 4,
+    "weight_decay": 0.007354139985647295
+  },
+  "baseline_is": "borrowed settings at the new dims",
+  "batch_size": 128,
+  "chosen_trial": 23,
+  "dropout": 0.07380093161941957,
+  "enc_dims": {
+    "heads": 8,
+    "hidden_dim": 384,
+    "num_layers": 4
+  },
+  "enc_lr_mult": 0.09932704808928532,
+  "encoder": "checkpoints/encoder_pretrained_big.pt",
+  "heads": 8,
+  "hidden_dim": 384,
+  "holdout_rmse": -0.8522217137569703,
+  "holdout_rmse_incumbent": -0.8449954263852104,
+  "init": "pretrained",
+  "lr": 0.0002648589315978581,
+  "master": "code/data-expansion/axl_master_expanded.csv",
+  "n_trials": 34,
+  "n_within_one_se": 9,
+  "num_layers": 4,
+  "objective_metric": "spearman",
+  "objective_se": 0.00450655870731205,
+  "objective_sign": "negated Spearman, lower is better",
+  "regime": "scaffold",
+  "search_rmse": -0.8551106625749848,
+  "search_seed": 42,
+  "unseen": [
+    {
+      "delta": -0.009016862136334791,
+      "incumbent": -0.8458645513017292,
+      "regime": "scaffold",
+      "seed": 79,
+      "tuned": -0.854881413438064
+    },
+    {
+      "delta": -0.013298013980406642,
+      "incumbent": -0.8425115992353797,
+      "regime": "scaffold",
+      "seed": 137,
+      "tuned": -0.8558096132157863
+    },
+    {
+      "delta": -0.004959968332902909,
+      "incumbent": -0.850761215540657,
+      "regime": "random",
+      "seed": 42,
+      "tuned": -0.8557211838735599
+    },
+    {
+      "delta": -0.0016303050373952521,
+      "incumbent": -0.8408443394630762,
+      "regime": "random",
+      "seed": 79,
+      "tuned": -0.8424746445004715
+    }
+  ],
+  "unseen_total": 4,
+  "unseen_wins": 4,
+  "weight_decay": 4.5624826189697665e-06,
+  "weighting": "upper"
+}

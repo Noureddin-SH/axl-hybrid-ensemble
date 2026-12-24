@@ -1,0 +1,4 @@
+check,detail,partner,partner_rank,n_targets,p_value
+MERTK neighbours,STK17A; NPR2; ZAP70; TRIB2; CAMK1D; PHKG1; FRK; MINK1; STK24; RPS6KA1,TYRO3,227.0,406,
+TYRO3 neighbours,HASPIN; PLK1; PRKAA2; CDK17; PLK3; IRAK4; DAPK3; STK38; STRADA; MOK,MERTK,253.0,406,
+RTK clustering,within 0.9885 / between 1.0035,gap +0.0150,,50,0.0065

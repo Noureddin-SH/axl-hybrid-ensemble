@@ -1,0 +1,4 @@
+check,detail,partner,partner_rank,n_targets,p_value
+MERTK neighbours,ROR1; CAMK1D; MAP3K14; NPR2; PNCK; ACVR2B; TTK; SRMS; CAMK1G; CIT,TYRO3,115.0,406,
+TYRO3 neighbours,DAPK1; HASPIN; MAP3K8; ACVR1C; BLK; CDK8; PAK1; MET; DCLK1; MST1R,MERTK,127.0,406,
+RTK clustering,within 0.9864 / between 1.0051,gap +0.0187,,50,0.0

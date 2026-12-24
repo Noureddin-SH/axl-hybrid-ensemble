@@ -1,0 +1,60 @@
+B5: contacts of MODEL 1 of 8 (the best-scoring pose)
+receptor structures/receptor_chainB.pdbqt (chain B, polar hydrogens present)
+
+Distances are in Angstrom. Atom names are the ones a viewer displays.
+A distance is a measurement; 05_interactions.py decides what counts as a bond.
+
+-- MET623 --
+   MET623 N    ... ligand Br18  =  4.69
+   MET623 N    ... ligand H53  =  6.44
+   MET623 N    ... ligand C17  =  6.52
+   MET623 H    ... ligand Br18  =  3.76
+   MET623 H    ... ligand C17  =  5.57
+   MET623 H    ... ligand H53  =  5.59
+   MET623 O    ... ligand H53  =  5.29
+   MET623 O    ... ligand Br18  =  5.64
+   MET623 O    ... ligand H52  =  6.08
+
+-- ASP627 --
+   ASP627 N    ... ligand H53  =  4.86
+   ASP627 N    ... ligand H54  =  5.14
+   ASP627 N    ... ligand C26  =  5.44
+   ASP627 H    ... ligand H53  =  4.67
+   ASP627 H    ... ligand H54  =  5.02
+   ASP627 H    ... ligand C26  =  5.11
+   ASP627 OD1  ... ligand S29  =  4.67
+   ASP627 OD1  ... ligand H43  =  6.01
+   ASP627 OD1  ... ligand C28  =  6.08
+   ASP627 OD2  ... ligand S29  =  3.60
+   ASP627 OD2  ... ligand H54  =  5.01
+   ASP627 OD2  ... ligand C28  =  5.08
+   ASP627 O    ... ligand S29  =  7.30
+   ASP627 O    ... ligand H54  =  7.44
+   ASP627 O    ... ligand H53  =  7.58
+
+-- ASP690 --
+   ASP690 N    ... ligand H49  =  4.52
+   ASP690 N    ... ligand C20  =  5.33
+   ASP690 N    ... ligand H48  =  5.84
+   ASP690 H    ... ligand H49  =  4.10
+   ASP690 H    ... ligand C20  =  4.76
+   ASP690 H    ... ligand H48  =  5.16
+   ASP690 OD1  ... ligand O13  =  2.92
+   ASP690 OD1  ... ligand H49  =  2.97
+   ASP690 OD1  ... ligand C14  =  3.55
+   ASP690 OD2  ... ligand H32  =  2.65
+   ASP690 OD2  ... ligand H30  =  2.85
+   ASP690 OD2  ... ligand C0   =  3.19
+   ASP690 O    ... ligand H36  =  6.35
+   ASP690 O    ... ligand H32  =  6.46
+   ASP690 O    ... ligand H35  =  6.72
+
+-- the bromine, which ACCEPTORS = {OA, NA, SA} excludes --
+   ligand Br18: six nearest receptor atoms
+      MET 598 CE   (type C ) =  3.61
+      ALA 565 CB   (type C ) =  3.68
+      PRO 621 O    (type OA) =  3.72
+      MET 679 CE   (type C ) =  3.75
+      MET 623 H    (type HD) =  3.76
+      LEU 620 CD1  (type C ) =  4.32
+

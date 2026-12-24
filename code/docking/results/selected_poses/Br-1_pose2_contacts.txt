@@ -1,0 +1,60 @@
+Br-1: contacts of MODEL 2 of 9  <- NOT the best-scoring pose
+receptor structures/receptor_chainB.pdbqt (chain B, polar hydrogens present)
+
+Distances are in Angstrom. Atom names are the ones a viewer displays.
+A distance is a measurement; 05_interactions.py decides what counts as a bond.
+
+-- MET623 --
+   MET623 N    ... ligand O7   =  2.92
+   MET623 N    ... ligand C6   =  4.09
+   MET623 N    ... ligand H18  =  4.92
+   MET623 H    ... ligand O7   =  1.92
+   MET623 H    ... ligand C6   =  3.08
+   MET623 H    ... ligand C4   =  4.04
+   MET623 O    ... ligand H18  =  3.61
+   MET623 O    ... ligand O7   =  3.62
+   MET623 O    ... ligand C9   =  4.41
+
+-- ASP627 --
+   ASP627 N    ... ligand C10  =  6.04
+   ASP627 N    ... ligand C9   =  6.09
+   ASP627 N    ... ligand H18  =  6.22
+   ASP627 H    ... ligand C10  =  5.54
+   ASP627 H    ... ligand Br11  =  5.61
+   ASP627 H    ... ligand C9   =  5.79
+   ASP627 OD1  ... ligand H19  =  7.98
+   ASP627 OD1  ... ligand C12  =  8.19
+   ASP627 OD1  ... ligand H15  =  8.36
+   ASP627 OD2  ... ligand H19  =  5.95
+   ASP627 OD2  ... ligand C12  =  6.23
+   ASP627 OD2  ... ligand C10  =  6.50
+   ASP627 O    ... ligand Br11  =  8.63
+   ASP627 O    ... ligand C10  =  8.65
+   ASP627 O    ... ligand C9   =  8.81
+
+-- ASP690 --
+   ASP690 N    ... ligand H15  =  4.17
+   ASP690 N    ... ligand C0   =  4.90
+   ASP690 N    ... ligand C1   =  5.83
+   ASP690 H    ... ligand H15  =  3.70
+   ASP690 H    ... ligand C0   =  4.30
+   ASP690 H    ... ligand C1   =  5.15
+   ASP690 OD1  ... ligand H15  =  3.68
+   ASP690 OD1  ... ligand C0   =  3.82
+   ASP690 OD1  ... ligand C1   =  4.31
+   ASP690 OD2  ... ligand H15  =  5.23
+   ASP690 OD2  ... ligand C0   =  5.52
+   ASP690 OD2  ... ligand C1   =  6.04
+   ASP690 O    ... ligand H15  =  7.15
+   ASP690 O    ... ligand C0   =  7.85
+   ASP690 O    ... ligand C1   =  8.72
+
+-- the bromine, which ACCEPTORS = {OA, NA, SA} excludes --
+   ligand Br11: six nearest receptor atoms
+      LEU 542 CD2  (type C ) =  3.61
+      LEU 542 CB   (type C ) =  3.83
+      LEU 542 O    (type OA) =  3.93
+      LEU 542 CG   (type C ) =  4.24
+      LEU 542 C    (type C ) =  4.42
+      LEU 542 CA   (type C ) =  4.57
+

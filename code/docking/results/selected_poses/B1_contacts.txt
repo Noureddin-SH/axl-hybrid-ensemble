@@ -1,0 +1,60 @@
+B1: contacts of MODEL 1 of 9 (the best-scoring pose)
+receptor structures/receptor_chainB.pdbqt (chain B, polar hydrogens present)
+
+Distances are in Angstrom. Atom names are the ones a viewer displays.
+A distance is a measurement; 05_interactions.py decides what counts as a bond.
+
+-- MET623 --
+   MET623 N    ... ligand H50  =  3.18
+   MET623 N    ... ligand C28  =  4.27
+   MET623 N    ... ligand H48  =  4.35
+   MET623 H    ... ligand H50  =  2.34
+   MET623 H    ... ligand C28  =  3.44
+   MET623 H    ... ligand H52  =  3.81
+   MET623 O    ... ligand H48  =  2.63
+   MET623 O    ... ligand H46  =  3.03
+   MET623 O    ... ligand H50  =  3.23
+
+-- ASP627 --
+   ASP627 N    ... ligand H31  =  2.98
+   ASP627 N    ... ligand H32  =  3.13
+   ASP627 N    ... ligand N5   =  3.35
+   ASP627 H    ... ligand H31  =  2.41
+   ASP627 H    ... ligand H32  =  2.43
+   ASP627 H    ... ligand N5   =  2.43
+   ASP627 OD1  ... ligand H32  =  4.68
+   ASP627 OD1  ... ligand H36  =  4.81
+   ASP627 OD1  ... ligand N5   =  5.08
+   ASP627 OD2  ... ligand H32  =  2.72
+   ASP627 OD2  ... ligand H33  =  3.23
+   ASP627 OD2  ... ligand N5   =  3.47
+   ASP627 O    ... ligand H36  =  2.79
+   ASP627 O    ... ligand C7   =  3.84
+   ASP627 O    ... ligand H35  =  4.09
+
+-- ASP690 --
+   ASP690 N    ... ligand H52  =  9.80
+   ASP690 N    ... ligand H54  = 10.01
+   ASP690 N    ... ligand O0   = 10.42
+   ASP690 H    ... ligand H52  =  9.06
+   ASP690 H    ... ligand H54  =  9.41
+   ASP690 H    ... ligand C29  =  9.95
+   ASP690 OD1  ... ligand H54  =  7.80
+   ASP690 OD1  ... ligand O0   =  8.09
+   ASP690 OD1  ... ligand H52  =  8.35
+   ASP690 OD2  ... ligand O0   =  8.63
+   ASP690 OD2  ... ligand H54  =  8.89
+   ASP690 OD2  ... ligand H32  =  9.30
+   ASP690 O    ... ligand H54  = 12.66
+   ASP690 O    ... ligand O0   = 12.80
+   ASP690 O    ... ligand H52  = 12.80
+
+-- the bromine, which ACCEPTORS = {OA, NA, SA} excludes --
+   ligand Br13: six nearest receptor atoms
+      GLN 640 OE1  (type OA) =  3.67
+      GLN 640 CD   (type C ) =  3.87
+      GLN 640 NE2  (type N ) =  4.20
+      GLN 640 HE22 (type HD) =  4.34
+      GLN 640 CG   (type C ) =  4.40
+      GLN 640 HE21 (type HD) =  4.70
+

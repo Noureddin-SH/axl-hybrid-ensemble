@@ -1,0 +1,16 @@
+step,n_in,n_out
+raw records pulled,,539312
+after target metadata merge,539312.0,539312
+"drop ALL AXL records (3,391 removed)",539312.0,535921
+"keep activity types ['IC50', 'Ki', 'Kd', 'EC50']",535921.0,519370
+drop ChEMBL data_validity flags,519370.0,519370
+keep exact relations only ('='),519370.0,519370
+keep units nM,519370.0,519370
+drop non-positive / unparseable values,519370.0,519370
+drop missing SMILES,519370.0,518800
+pchembl cross-check differ>0.01,518800.0,0
+drop unparseable / empty after salt strip,518800.0,518800
+"after median dedup (target, structure, type)",518800.0,364481
+"drop PAINS (15,607 rows, 4.28%)",364481.0,348874
+"HEADLINE: IC50 only, PAINS-free",348874.0,261453
+RTK subset of the headline,261453.0,68765

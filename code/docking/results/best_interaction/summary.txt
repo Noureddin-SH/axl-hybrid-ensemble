@@ -1,0 +1,13 @@
+pose selected by interaction quality, not by Vina score
+
+tier        MODEL 1 only   best interaction
+Active                 9                 21
+Moderate               2                  9
+Inactive              35                 16
+
+variants whose tier improves: 19 of 46
+affinity given up, median +0.439, worst +1.116 kcal/mol
+within 0.25 kcal/mol of MODEL 1: 4 of 19
+
+The affinity of a compound is still MODEL 1's. affinity_selected is the
+cost disclosure for the pose shown, and is not that compound's docking score.

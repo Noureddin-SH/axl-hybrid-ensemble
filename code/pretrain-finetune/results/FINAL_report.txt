@@ -1,0 +1,72 @@
+AXL KINASE INHIBITOR ENSEMBLE -- FINAL REPORTED MODELS
+======================================================================
+
+Two models are reported because ranking and accuracy are not
+maximized by the same configuration. That is a finding of the
+programme, not an inability to choose.
+
+MODEL R -- reported for RANKING (the shortlist)
+----------------------------------------------------------------------
+  arm tag          big   blend: graph only
+  encoder          checkpoints/encoder_pretrained_big.pt
+  graph hparams    {'init': 'pretrained', 'hidden_dim': 384, 'heads': 8, 'num_layers': 4, 'enc_lr_mult': 0.8466497006085941, 'dropout': 0.0922510199070993, 'lr': 0.004559649666889995, 'weight_decay': 0.007354139985647295, 'batch_size': 128}
+  effective enc lr 0.003860426
+  tabular warm     n/a
+
+  EXTERNAL 73 published compounds (out of domain, never in any split)
+    Spearman 0.5027 +/- 0.0612   RMSE 0.9178 +/- 0.1208
+    MAE      0.7815 +/- 0.1363   R2   -2.4199 +/- 0.9121
+    bias     -0.7571   ROC-AUC 0.9676
+  HELD-OUT TEST SPLIT of the 3,797 master (in domain, ~380 cpds)
+    R2       0.7428 +/- 0.0622   RMSE 0.5456 +/- 0.0449
+    MAE      0.3705 +/- 0.0364   ROC-AUC 0.9206
+
+MODEL A -- reported for ACCURACY (the error tables)
+----------------------------------------------------------------------
+  arm tag          384tuned   blend: 25% tabular
+  encoder          checkpoints/encoder_pretrained_big.pt
+  graph hparams    {'init': 'pretrained', 'hidden_dim': 384, 'heads': 8, 'num_layers': 4, 'enc_lr_mult': 0.11357017613595116, 'dropout': 0.0946603830045121, 'lr': 0.0009510996162077286, 'weight_decay': 0.00019424123772699643, 'batch_size': 128}
+  effective enc lr 0.000108017
+  tabular warm     n/a
+
+  EXTERNAL 73 published compounds (out of domain, never in any split)
+    Spearman 0.3818 +/- 0.0548   RMSE 0.8651 +/- 0.0534
+    MAE      0.6884 +/- 0.0410   R2   -1.9981 +/- 0.3675
+    bias     -0.6535   ROC-AUC 0.9792
+  HELD-OUT TEST SPLIT of the 3,797 master (in domain, ~380 cpds)
+    R2       0.7829 +/- 0.0410   RMSE 0.5029 +/- 0.0374
+    MAE      0.3447 +/- 0.0327   ROC-AUC 0.9355
+
+REFERENCE: the previous model of record scored Spearman 0.3955
+and RMSE 0.9652 on the same 73 compounds.
+
+WHY R2 IS NEGATIVE ON THE 73, AND IT IS NOT AN ERROR
+----------------------------------------------------------------------
+  R2 measures error against the VARIANCE OF THE TARGET. The 73
+  are all potent published inhibitors (mean pIC50 8.35, 80.8%
+  above 8.0), so their variance is small, while the model
+  under-predicts them by a systematic 0.65 to 0.76 log units.
+  A small denominator with a constant offset gives R2 < 0. RMSE,
+  MAE and Spearman are the meaningful metrics on this set; R2 is
+  reported for completeness and should not be read as a fit.
+
+WHY ROC-AUC ON THE 73 LOOKS HIGH
+----------------------------------------------------------------------
+  Almost every one of the 73 is active at the pIC50 >= 7.0
+  threshold, so the negative class is tiny and the AUC rests on
+  very few compounds. Do not present it as a classification
+  result on this set. The test-split AUC is the usable one.
+
+RESERVATION THAT MUST TRAVEL WITH THE RANKING NUMBER
+----------------------------------------------------------------------
+  graph-only replicates (arms differing only in the TABULAR branch): 0.5027, 0.4837, 0.4564 -> mean 0.4809, population sd 0.0190
+  GAT training here is non-deterministic. The best single draw is
+  the top of that distribution, not a stable point estimate.
+
+  Test-split numbers are NOT comparable with the published paper:
+  the 3,797-compound master creates new partitions. The 73 and the
+  44 novel compounds are comparable across runs because they are
+  external to every split.
+
+FULL GRID: results/FINAL_report_metrics.csv
+FULL CONFIG: results/FINAL_report_config.json

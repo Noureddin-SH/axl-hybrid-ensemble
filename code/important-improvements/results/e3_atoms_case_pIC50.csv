@@ -1,0 +1,2197 @@
+molecule,regime,seed,baseline,atom_idx,symbol,ig_atom
+Br-8,random,42,zero,0,O,0.5436094999313354
+Br-8,random,42,zero,1,C,-0.06142542138695717
+Br-8,random,42,zero,2,N,0.2536834478378296
+Br-8,random,42,zero,3,N,-0.21886537969112396
+Br-8,random,42,zero,4,C,0.14812630414962769
+Br-8,random,42,zero,5,C,0.29389846324920654
+Br-8,random,42,zero,6,O,0.6435398459434509
+Br-8,random,42,zero,7,N,0.5478345155715942
+Br-8,random,42,zero,8,C,-0.23246672749519348
+Br-8,random,42,zero,9,C,-0.22384756803512573
+Br-8,random,42,zero,10,C,0.1491754949092865
+Br-8,random,42,zero,11,N,0.03689510375261307
+Br-8,random,42,zero,12,C,0.13736101984977722
+Br-8,random,42,zero,13,C,0.06118788197636604
+Br-8,random,42,zero,14,C,0.04555904120206833
+Br-8,random,42,zero,15,C,0.0625336617231369
+Br-8,random,42,zero,16,F,0.020099282264709473
+Br-8,random,42,zero,17,C,0.05615461245179176
+Br-8,random,42,zero,18,Cl,-0.24245671927928925
+Br-8,random,42,zero,19,C,0.043641190975904465
+Br-8,random,42,zero,20,N,-0.34697380661964417
+Br-8,random,42,zero,21,N,-0.37614038586616516
+Br-8,random,42,zero,22,C,0.17163482308387756
+Br-8,random,42,zero,23,C,-0.020589647814631462
+Br-8,random,42,zero,24,C,0.0026555857621133327
+Br-8,random,42,zero,25,C,0.13207131624221802
+Br-8,random,42,zero,26,Br,-0.07740660011768341
+Br-8,random,42,zero,27,C,-0.0033358572982251644
+Br-8,random,42,zero,28,C,0.15330536663532257
+Br-8,random,42,zero,29,C,-0.006395056843757629
+Br-8,random,42,zero,30,C,0.07214640080928802
+Br-8,random,42,zero,31,C,0.02191505953669548
+Br-8,random,42,zero,32,N,0.2109047919511795
+Br-8,random,42,zero,33,C,0.021538399159908295
+Br-8,random,42,zero,34,C,0.07176070660352707
+Br-9,random,42,zero,0,O,0.5239886045455933
+Br-9,random,42,zero,1,C,-0.07281230390071869
+Br-9,random,42,zero,2,N,0.2595160901546478
+Br-9,random,42,zero,3,N,-0.17751647531986237
+Br-9,random,42,zero,4,C,0.14763383567333221
+Br-9,random,42,zero,5,C,0.2737656831741333
+Br-9,random,42,zero,6,O,0.5452138781547546
+Br-9,random,42,zero,7,N,0.4625970423221588
+Br-9,random,42,zero,8,C,-0.18174982070922852
+Br-9,random,42,zero,9,C,-0.22793622314929962
+Br-9,random,42,zero,10,C,0.1597427874803543
+Br-9,random,42,zero,11,N,0.01926679164171219
+Br-9,random,42,zero,12,C,0.20979341864585876
+Br-9,random,42,zero,13,C,0.10178180783987045
+Br-9,random,42,zero,14,C,0.06387212127447128
+Br-9,random,42,zero,15,C,0.04497026652097702
+Br-9,random,42,zero,16,F,-0.040487393736839294
+Br-9,random,42,zero,17,C,0.032543715089559555
+Br-9,random,42,zero,18,F,-0.030604586005210876
+Br-9,random,42,zero,19,C,0.06818021088838577
+Br-9,random,42,zero,20,N,-0.3896348476409912
+Br-9,random,42,zero,21,N,-0.40459978580474854
+Br-9,random,42,zero,22,C,0.18990908563137054
+Br-9,random,42,zero,23,C,-0.008822979405522346
+Br-9,random,42,zero,24,C,-0.0075920578092336655
+Br-9,random,42,zero,25,C,0.17135067284107208
+Br-9,random,42,zero,26,Br,-0.07671193033456802
+Br-9,random,42,zero,27,C,0.0022086813114583492
+Br-9,random,42,zero,28,C,0.168451726436615
+Br-9,random,42,zero,29,C,-0.007789508439600468
+Br-9,random,42,zero,30,C,0.0839201882481575
+Br-9,random,42,zero,31,C,0.025131620466709137
+Br-9,random,42,zero,32,N,0.2232939898967743
+Br-9,random,42,zero,33,C,0.022748954594135284
+Br-9,random,42,zero,34,C,0.08154432475566864
+Br-1,random,42,zero,0,C,0.014324821531772614
+Br-1,random,42,zero,1,C,0.0322919636964798
+Br-1,random,42,zero,2,C,-0.03940877318382263
+Br-1,random,42,zero,3,N,0.20078331232070923
+Br-1,random,42,zero,4,C,-0.11319737881422043
+Br-1,random,42,zero,5,O,0.7087345123291016
+Br-1,random,42,zero,6,C,-0.05157093331217766
+Br-1,random,42,zero,7,O,0.7416780591011047
+Br-1,random,42,zero,8,C,-0.07068882882595062
+Br-1,random,42,zero,9,C,-0.23330101370811462
+Br-1,random,42,zero,10,C,0.06761780381202698
+Br-1,random,42,zero,11,Br,0.22781848907470703
+Br-1,random,42,zero,12,C,-0.11421488225460052
+Br-1,random,42,zero,13,C,0.03604087606072426
+Br-1,random,42,zero,14,C,-0.03552539646625519
+Start 0 (B-series),random,42,zero,0,N,0.47723233699798584
+Start 0 (B-series),random,42,zero,1,N,1.0717453956604004
+Start 0 (B-series),random,42,zero,2,C,0.1275477409362793
+Start 0 (B-series),random,42,zero,3,O,0.5878564119338989
+Start 0 (B-series),random,42,zero,4,C,-0.4520806670188904
+Start 0 (B-series),random,42,zero,5,C,-0.10767347365617752
+Start 0 (B-series),random,42,zero,6,N,0.26357147097587585
+Start 0 (B-series),random,42,zero,7,N,-0.697425901889801
+Start 0 (B-series),random,42,zero,8,C,-0.1851254254579544
+Start 0 (B-series),random,42,zero,9,C,-0.09239955246448517
+Start 0 (B-series),random,42,zero,10,O,0.27361777424812317
+Start 0 (B-series),random,42,zero,11,C,0.054647885262966156
+Start 0 (B-series),random,42,zero,12,C,-0.14375169575214386
+Start 0 (B-series),random,42,zero,13,C,0.005482601001858711
+Start 0 (B-series),random,42,zero,14,C,0.0508296824991703
+Start 0 (B-series),random,42,zero,15,Br,0.06975894421339035
+Start 0 (B-series),random,42,zero,16,C,0.006384843960404396
+Start 0 (B-series),random,42,zero,17,C,-0.14282356202602386
+Start 0 (B-series),random,42,zero,18,N,0.008506141602993011
+Start 0 (B-series),random,42,zero,19,C,0.08257322758436203
+Start 0 (B-series),random,42,zero,20,C,0.018645014613866806
+Start 0 (B-series),random,42,zero,21,C,0.055189501494169235
+Start 0 (B-series),random,42,zero,22,C,0.06468136608600616
+Start 0 (B-series),random,42,zero,23,C,0.05373365432024002
+Start 0 (B-series),random,42,zero,24,C,0.017207903787493706
+Start 0 (B-series),random,42,zero,25,C,0.44497328996658325
+Start 0 (B-series),random,42,zero,26,S,0.2603030800819397
+B4,random,42,zero,0,O,0.9566246271133423
+B4,random,42,zero,1,C,0.1628052294254303
+B4,random,42,zero,2,C,-0.3505696952342987
+B4,random,42,zero,3,C,0.13967500627040863
+B4,random,42,zero,4,N,0.3534194827079773
+B4,random,42,zero,5,N,-0.7721962332725525
+B4,random,42,zero,6,C,-0.4442899227142334
+B4,random,42,zero,7,C,0.03660285100340843
+B4,random,42,zero,8,O,0.3283681571483612
+B4,random,42,zero,9,C,0.03384367376565933
+B4,random,42,zero,10,C,-0.11066069453954697
+B4,random,42,zero,11,C,0.005373083986341953
+B4,random,42,zero,12,C,0.06281347572803497
+B4,random,42,zero,13,Br,0.021914059296250343
+B4,random,42,zero,14,C,0.007612970657646656
+B4,random,42,zero,15,C,-0.1084197387099266
+B4,random,42,zero,16,N,-0.10514222830533981
+B4,random,42,zero,17,C,-0.04011024907231331
+B4,random,42,zero,18,C,0.0025704882573336363
+B4,random,42,zero,19,C,0.007192093878984451
+B4,random,42,zero,20,C,0.01593197137117386
+B4,random,42,zero,21,C,0.006769968196749687
+B4,random,42,zero,22,C,0.0021521402522921562
+B4,random,42,zero,23,C,0.10280495882034302
+B4,random,42,zero,24,S,0.2622808814048767
+B4,random,42,zero,25,N,0.6233157515525818
+B4,random,42,zero,26,C,0.23180833458900452
+B4,random,42,zero,27,C,-0.10052796453237534
+B4,random,42,zero,28,C,-0.008966189809143543
+B4,random,42,zero,29,C,0.044794291257858276
+B4,random,42,zero,30,C,-0.008534958586096764
+B4,random,42,zero,31,C,-0.10007009655237198
+oxindole-control,random,42,zero,0,C,0.3315865397453308
+oxindole-control,random,42,zero,1,C,0.16693462431430817
+oxindole-control,random,42,zero,2,N,0.6649946570396423
+oxindole-control,random,42,zero,3,C,-0.011337599717080593
+oxindole-control,random,42,zero,4,C,-0.05851472169160843
+oxindole-control,random,42,zero,5,N,0.23409442603588104
+oxindole-control,random,42,zero,6,C,0.2558561861515045
+oxindole-control,random,42,zero,7,C,-0.029275834560394287
+oxindole-control,random,42,zero,8,C,0.023269684985280037
+oxindole-control,random,42,zero,9,O,0.30332598090171814
+oxindole-control,random,42,zero,10,N,-0.06933537125587463
+oxindole-control,random,42,zero,11,C,-0.11768768727779388
+oxindole-control,random,42,zero,12,C,-0.06476250290870667
+oxindole-control,random,42,zero,13,C,-0.0822920948266983
+oxindole-control,random,42,zero,14,C,-0.027884591370821
+oxindole-control,random,42,zero,15,C,-0.03211887553334236
+oxindole-control,random,42,zero,16,N,0.301004022359848
+oxindole-control,random,42,zero,17,C,0.054088711738586426
+oxindole-control,random,42,zero,18,C,0.1029958724975586
+oxindole-control,random,42,zero,19,C,0.2918972074985504
+oxindole-control,random,42,zero,20,O,0.6874353289604187
+oxindole-control,random,42,zero,21,N,-0.21802476048469543
+oxindole-control,random,42,zero,22,C,-0.06192618981003761
+oxindole-control,random,42,zero,23,C,0.27245357632637024
+oxindole-control,random,42,zero,24,C,0.12371654063463211
+oxindole-control,random,42,zero,25,Cl,0.14529554545879364
+oxindole-control,random,42,zero,26,C,0.06999959796667099
+oxindole-control,random,42,zero,27,C,-0.003843444399535656
+oxindole-control,random,42,zero,28,C,0.16378924250602722
+oxindole-control,random,42,zero,29,C,0.007928227074444294
+oxindole-control,random,42,zero,30,C,0.0670868456363678
+oxindole-control,random,42,zero,31,C,0.13893519341945648
+oxindole-control,random,42,zero,32,C,0.18828405439853668
+oxindole-control,random,42,zero,33,C,0.13737590610980988
+oxindole-control,random,42,zero,34,C,0.0655207633972168
+oxindole-control,random,42,zero,35,C,-0.02381967380642891
+oxindole-control,random,42,zero,36,C,-0.07824674993753433
+oxindole-control,random,42,zero,37,C,-0.05654997006058693
+oxindole-control,random,42,zero,38,C,-0.009402669034898281
+Br-8,random,42,train-mean,0,O,0.5166304111480713
+Br-8,random,42,train-mean,1,C,0.021142294630408287
+Br-8,random,42,train-mean,2,N,0.384769469499588
+Br-8,random,42,train-mean,3,N,-0.29067596793174744
+Br-8,random,42,train-mean,4,C,0.18459443747997284
+Br-8,random,42,train-mean,5,C,0.36335158348083496
+Br-8,random,42,train-mean,6,O,0.7049565315246582
+Br-8,random,42,train-mean,7,N,0.7904290556907654
+Br-8,random,42,train-mean,8,C,-0.1687251627445221
+Br-8,random,42,train-mean,9,C,-0.24394746124744415
+Br-8,random,42,train-mean,10,C,0.16203486919403076
+Br-8,random,42,train-mean,11,N,0.19549420475959778
+Br-8,random,42,train-mean,12,C,0.20845617353916168
+Br-8,random,42,train-mean,13,C,0.045471519231796265
+Br-8,random,42,train-mean,14,C,0.03201866149902344
+Br-8,random,42,train-mean,15,C,0.06541147828102112
+Br-8,random,42,train-mean,16,F,0.08982735127210617
+Br-8,random,42,train-mean,17,C,0.05020809918642044
+Br-8,random,42,train-mean,18,Cl,-0.29625996947288513
+Br-8,random,42,train-mean,19,C,0.03870750591158867
+Br-8,random,42,train-mean,20,N,-0.279848575592041
+Br-8,random,42,train-mean,21,N,-0.26440197229385376
+Br-8,random,42,train-mean,22,C,0.22779017686843872
+Br-8,random,42,train-mean,23,C,-0.03890193998813629
+Br-8,random,42,train-mean,24,C,-0.04689999297261238
+Br-8,random,42,train-mean,25,C,0.15680906176567078
+Br-8,random,42,train-mean,26,Br,-0.05406532809138298
+Br-8,random,42,train-mean,27,C,-0.08892696350812912
+Br-8,random,42,train-mean,28,C,0.17554789781570435
+Br-8,random,42,train-mean,29,C,-0.03189501166343689
+Br-8,random,42,train-mean,30,C,0.08509839326143265
+Br-8,random,42,train-mean,31,C,0.04715989530086517
+Br-8,random,42,train-mean,32,N,0.18644292652606964
+Br-8,random,42,train-mean,33,C,0.04732709750533104
+Br-8,random,42,train-mean,34,C,0.08522979170084
+Br-9,random,42,train-mean,0,O,0.4967421889305115
+Br-9,random,42,train-mean,1,C,0.008017593063414097
+Br-9,random,42,train-mean,2,N,0.39464280009269714
+Br-9,random,42,train-mean,3,N,-0.25299739837646484
+Br-9,random,42,train-mean,4,C,0.1869809627532959
+Br-9,random,42,train-mean,5,C,0.35186877846717834
+Br-9,random,42,train-mean,6,O,0.5983538627624512
+Br-9,random,42,train-mean,7,N,0.7121585011482239
+Br-9,random,42,train-mean,8,C,-0.1404404491186142
+Br-9,random,42,train-mean,9,C,-0.2490966022014618
+Br-9,random,42,train-mean,10,C,0.17359328269958496
+Br-9,random,42,train-mean,11,N,0.1867169588804245
+Br-9,random,42,train-mean,12,C,0.2818474769592285
+Br-9,random,42,train-mean,13,C,0.07931501418352127
+Br-9,random,42,train-mean,14,C,0.050251852720975876
+Br-9,random,42,train-mean,15,C,0.02860151045024395
+Br-9,random,42,train-mean,16,F,-0.0090854587033391
+Br-9,random,42,train-mean,17,C,0.03064228966832161
+Br-9,random,42,train-mean,18,F,0.0522661991417408
+Br-9,random,42,train-mean,19,C,0.05567845702171326
+Br-9,random,42,train-mean,20,N,-0.3356165885925293
+Br-9,random,42,train-mean,21,N,-0.30593180656433105
+Br-9,random,42,train-mean,22,C,0.25698840618133545
+Br-9,random,42,train-mean,23,C,-0.038436565548181534
+Br-9,random,42,train-mean,24,C,-0.0664069652557373
+Br-9,random,42,train-mean,25,C,0.19200167059898376
+Br-9,random,42,train-mean,26,Br,-0.10154251009225845
+Br-9,random,42,train-mean,27,C,-0.09297246485948563
+Br-9,random,42,train-mean,28,C,0.18650740385055542
+Br-9,random,42,train-mean,29,C,-0.04113167151808739
+Br-9,random,42,train-mean,30,C,0.09862808138132095
+Br-9,random,42,train-mean,31,C,0.05610724911093712
+Br-9,random,42,train-mean,32,N,0.21443778276443481
+Br-9,random,42,train-mean,33,C,0.05511536821722984
+Br-9,random,42,train-mean,34,C,0.09764829277992249
+Br-1,random,42,train-mean,0,C,0.06163976714015007
+Br-1,random,42,train-mean,1,C,0.06487072259187698
+Br-1,random,42,train-mean,2,C,0.07902276515960693
+Br-1,random,42,train-mean,3,N,0.3050345480442047
+Br-1,random,42,train-mean,4,C,-0.16613540053367615
+Br-1,random,42,train-mean,5,O,0.9014472961425781
+Br-1,random,42,train-mean,6,C,0.04308272898197174
+Br-1,random,42,train-mean,7,O,1.0177828073501587
+Br-1,random,42,train-mean,8,C,-0.026105795055627823
+Br-1,random,42,train-mean,9,C,-0.25427258014678955
+Br-1,random,42,train-mean,10,C,0.1053917333483696
+Br-1,random,42,train-mean,11,Br,0.28813520073890686
+Br-1,random,42,train-mean,12,C,-0.10208491235971451
+Br-1,random,42,train-mean,13,C,0.06018703058362007
+Br-1,random,42,train-mean,14,C,0.01107090525329113
+Start 0 (B-series),random,42,train-mean,0,N,0.5414260625839233
+Start 0 (B-series),random,42,train-mean,1,N,1.296665906906128
+Start 0 (B-series),random,42,train-mean,2,C,0.23743651807308197
+Start 0 (B-series),random,42,train-mean,3,O,0.5124654769897461
+Start 0 (B-series),random,42,train-mean,4,C,-0.383649617433548
+Start 0 (B-series),random,42,train-mean,5,C,-0.14093439280986786
+Start 0 (B-series),random,42,train-mean,6,N,0.35736900568008423
+Start 0 (B-series),random,42,train-mean,7,N,-0.6311221718788147
+Start 0 (B-series),random,42,train-mean,8,C,-0.1825096309185028
+Start 0 (B-series),random,42,train-mean,9,C,-0.08767468482255936
+Start 0 (B-series),random,42,train-mean,10,O,0.3446475565433502
+Start 0 (B-series),random,42,train-mean,11,C,0.07131202518939972
+Start 0 (B-series),random,42,train-mean,12,C,-0.14238107204437256
+Start 0 (B-series),random,42,train-mean,13,C,0.026220906525850296
+Start 0 (B-series),random,42,train-mean,14,C,0.0735853984951973
+Start 0 (B-series),random,42,train-mean,15,Br,0.10756131261587143
+Start 0 (B-series),random,42,train-mean,16,C,0.02763957902789116
+Start 0 (B-series),random,42,train-mean,17,C,-0.14098556339740753
+Start 0 (B-series),random,42,train-mean,18,N,0.00828734040260315
+Start 0 (B-series),random,42,train-mean,19,C,0.1362277865409851
+Start 0 (B-series),random,42,train-mean,20,C,0.020184047520160675
+Start 0 (B-series),random,42,train-mean,21,C,0.054136551916599274
+Start 0 (B-series),random,42,train-mean,22,C,0.08178070932626724
+Start 0 (B-series),random,42,train-mean,23,C,0.05504463613033295
+Start 0 (B-series),random,42,train-mean,24,C,0.021105729043483734
+Start 0 (B-series),random,42,train-mean,25,C,0.6147023439407349
+Start 0 (B-series),random,42,train-mean,26,S,0.2588333785533905
+B4,random,42,train-mean,0,O,0.8874130249023438
+B4,random,42,train-mean,1,C,0.11733757704496384
+B4,random,42,train-mean,2,C,-0.18177124857902527
+B4,random,42,train-mean,3,C,0.1972372829914093
+B4,random,42,train-mean,4,N,0.6534870266914368
+B4,random,42,train-mean,5,N,-0.6789368391036987
+B4,random,42,train-mean,6,C,-0.5020101070404053
+B4,random,42,train-mean,7,C,-0.008171469904482365
+B4,random,42,train-mean,8,O,0.44140782952308655
+B4,random,42,train-mean,9,C,0.024329978972673416
+B4,random,42,train-mean,10,C,-0.07690714299678802
+B4,random,42,train-mean,11,C,0.03241210803389549
+B4,random,42,train-mean,12,C,0.06541485339403152
+B4,random,42,train-mean,13,Br,-0.08305667340755463
+B4,random,42,train-mean,14,C,0.031060736626386642
+B4,random,42,train-mean,15,C,-0.07826555520296097
+B4,random,42,train-mean,16,N,-0.1123163253068924
+B4,random,42,train-mean,17,C,-0.03040546551346779
+B4,random,42,train-mean,18,C,0.049008239060640335
+B4,random,42,train-mean,19,C,0.07331176102161407
+B4,random,42,train-mean,20,C,0.10127240419387817
+B4,random,42,train-mean,21,C,0.07385767996311188
+B4,random,42,train-mean,22,C,0.04956676810979843
+B4,random,42,train-mean,23,C,0.18466044962406158
+B4,random,42,train-mean,24,S,0.2814042270183563
+B4,random,42,train-mean,25,N,0.6454916000366211
+B4,random,42,train-mean,26,C,0.25783082842826843
+B4,random,42,train-mean,27,C,-0.09830448776483536
+B4,random,42,train-mean,28,C,-0.03504450246691704
+B4,random,42,train-mean,29,C,0.012521998956799507
+B4,random,42,train-mean,30,C,-0.03618622571229935
+B4,random,42,train-mean,31,C,-0.09947086125612259
+oxindole-control,random,42,train-mean,0,C,0.5330963134765625
+oxindole-control,random,42,train-mean,1,C,0.2361551970243454
+oxindole-control,random,42,train-mean,2,N,0.9318102598190308
+oxindole-control,random,42,train-mean,3,C,0.03210628405213356
+oxindole-control,random,42,train-mean,4,C,-0.03199503570795059
+oxindole-control,random,42,train-mean,5,N,0.29994720220565796
+oxindole-control,random,42,train-mean,6,C,0.3655211329460144
+oxindole-control,random,42,train-mean,7,C,-0.13978570699691772
+oxindole-control,random,42,train-mean,8,C,0.03858138993382454
+oxindole-control,random,42,train-mean,9,O,0.2643285393714905
+oxindole-control,random,42,train-mean,10,N,-0.04951857402920723
+oxindole-control,random,42,train-mean,11,C,-0.15714357793331146
+oxindole-control,random,42,train-mean,12,C,-0.06396456062793732
+oxindole-control,random,42,train-mean,13,C,-0.037744224071502686
+oxindole-control,random,42,train-mean,14,C,-0.059006042778491974
+oxindole-control,random,42,train-mean,15,C,-0.016339020803570747
+oxindole-control,random,42,train-mean,16,N,0.47235336899757385
+oxindole-control,random,42,train-mean,17,C,0.04734477773308754
+oxindole-control,random,42,train-mean,18,C,0.08523496240377426
+oxindole-control,random,42,train-mean,19,C,0.3375282883644104
+oxindole-control,random,42,train-mean,20,O,0.6956087350845337
+oxindole-control,random,42,train-mean,21,N,-0.13580723106861115
+oxindole-control,random,42,train-mean,22,C,0.07059227675199509
+oxindole-control,random,42,train-mean,23,C,0.15060560405254364
+oxindole-control,random,42,train-mean,24,C,0.1885325163602829
+oxindole-control,random,42,train-mean,25,Cl,0.09006351232528687
+oxindole-control,random,42,train-mean,26,C,-0.03370323032140732
+oxindole-control,random,42,train-mean,27,C,-0.12456455826759338
+oxindole-control,random,42,train-mean,28,C,0.26848283410072327
+oxindole-control,random,42,train-mean,29,C,-0.04041476547718048
+oxindole-control,random,42,train-mean,30,C,0.07520277798175812
+oxindole-control,random,42,train-mean,31,C,0.15484429895877838
+oxindole-control,random,42,train-mean,32,C,0.21357078850269318
+oxindole-control,random,42,train-mean,33,C,0.15519937872886658
+oxindole-control,random,42,train-mean,34,C,0.07557148486375809
+oxindole-control,random,42,train-mean,35,C,-0.057076483964920044
+oxindole-control,random,42,train-mean,36,C,-0.0357993058860302
+oxindole-control,random,42,train-mean,37,C,-0.031138833612203598
+oxindole-control,random,42,train-mean,38,C,0.03299029543995857
+Br-8,random,79,zero,0,O,0.07549847662448883
+Br-8,random,79,zero,1,C,0.08887425065040588
+Br-8,random,79,zero,2,N,1.1268372535705566
+Br-8,random,79,zero,3,N,0.08099160343408585
+Br-8,random,79,zero,4,C,0.2612035572528839
+Br-8,random,79,zero,5,C,0.5340083241462708
+Br-8,random,79,zero,6,O,0.3605988621711731
+Br-8,random,79,zero,7,N,0.10541824996471405
+Br-8,random,79,zero,8,C,-0.046995557844638824
+Br-8,random,79,zero,9,C,-0.02639816515147686
+Br-8,random,79,zero,10,C,0.04444681107997894
+Br-8,random,79,zero,11,N,0.09099869430065155
+Br-8,random,79,zero,12,C,0.16024813055992126
+Br-8,random,79,zero,13,C,0.034137528389692307
+Br-8,random,79,zero,14,C,0.040242861956357956
+Br-8,random,79,zero,15,C,0.15950532257556915
+Br-8,random,79,zero,16,F,0.05579422414302826
+Br-8,random,79,zero,17,C,0.14090824127197266
+Br-8,random,79,zero,18,Cl,-0.05945742875337601
+Br-8,random,79,zero,19,C,0.02749980427324772
+Br-8,random,79,zero,20,N,-0.20220713317394257
+Br-8,random,79,zero,21,N,-0.15195757150650024
+Br-8,random,79,zero,22,C,0.4314235746860504
+Br-8,random,79,zero,23,C,0.15524005889892578
+Br-8,random,79,zero,24,C,0.23586700856685638
+Br-8,random,79,zero,25,C,-0.03596622124314308
+Br-8,random,79,zero,26,Br,-0.36717668175697327
+Br-8,random,79,zero,27,C,0.14297373592853546
+Br-8,random,79,zero,28,C,0.31085145473480225
+Br-8,random,79,zero,29,C,0.026788683608174324
+Br-8,random,79,zero,30,C,0.071592777967453
+Br-8,random,79,zero,31,C,0.0888812392950058
+Br-8,random,79,zero,32,N,0.1312333196401596
+Br-8,random,79,zero,33,C,0.0897175669670105
+Br-8,random,79,zero,34,C,0.07243656367063522
+Br-9,random,79,zero,0,O,0.1011829674243927
+Br-9,random,79,zero,1,C,0.08204301446676254
+Br-9,random,79,zero,2,N,1.0288504362106323
+Br-9,random,79,zero,3,N,0.06714291125535965
+Br-9,random,79,zero,4,C,0.2965812683105469
+Br-9,random,79,zero,5,C,0.5700291395187378
+Br-9,random,79,zero,6,O,0.3254597783088684
+Br-9,random,79,zero,7,N,0.12673598527908325
+Br-9,random,79,zero,8,C,-0.045124802738428116
+Br-9,random,79,zero,9,C,-0.03228706493973732
+Br-9,random,79,zero,10,C,0.03952327370643616
+Br-9,random,79,zero,11,N,0.11041596531867981
+Br-9,random,79,zero,12,C,0.24184688925743103
+Br-9,random,79,zero,13,C,0.04239869490265846
+Br-9,random,79,zero,14,C,0.04414784535765648
+Br-9,random,79,zero,15,C,0.13674059510231018
+Br-9,random,79,zero,16,F,0.0048567489720880985
+Br-9,random,79,zero,17,C,0.11978911608457565
+Br-9,random,79,zero,18,F,0.044932227581739426
+Br-9,random,79,zero,19,C,0.039435263723134995
+Br-9,random,79,zero,20,N,-0.24258428812026978
+Br-9,random,79,zero,21,N,-0.17181308567523956
+Br-9,random,79,zero,22,C,0.4680565893650055
+Br-9,random,79,zero,23,C,0.1859382539987564
+Br-9,random,79,zero,24,C,0.30792495608329773
+Br-9,random,79,zero,25,C,0.030385971069335938
+Br-9,random,79,zero,26,Br,-0.20217841863632202
+Br-9,random,79,zero,27,C,0.20273959636688232
+Br-9,random,79,zero,28,C,0.358221173286438
+Br-9,random,79,zero,29,C,0.022985441610217094
+Br-9,random,79,zero,30,C,0.08572978526353836
+Br-9,random,79,zero,31,C,0.08253257721662521
+Br-9,random,79,zero,32,N,0.12585288286209106
+Br-9,random,79,zero,33,C,0.08254390954971313
+Br-9,random,79,zero,34,C,0.0857347622513771
+Br-1,random,79,zero,0,C,-0.050305888056755066
+Br-1,random,79,zero,1,C,-0.05691945180296898
+Br-1,random,79,zero,2,C,-0.2777133882045746
+Br-1,random,79,zero,3,N,0.08789753168821335
+Br-1,random,79,zero,4,C,0.5415923595428467
+Br-1,random,79,zero,5,O,0.546455979347229
+Br-1,random,79,zero,6,C,0.7189462184906006
+Br-1,random,79,zero,7,O,0.559551477432251
+Br-1,random,79,zero,8,C,0.3540702164173126
+Br-1,random,79,zero,9,C,0.13791722059249878
+Br-1,random,79,zero,10,C,0.20302698016166687
+Br-1,random,79,zero,11,Br,-0.3761428892612457
+Br-1,random,79,zero,12,C,0.17663951218128204
+Br-1,random,79,zero,13,C,0.13447535037994385
+Br-1,random,79,zero,14,C,0.4768480360507965
+Start 0 (B-series),random,79,zero,0,N,0.7087768912315369
+Start 0 (B-series),random,79,zero,1,N,1.1249079704284668
+Start 0 (B-series),random,79,zero,2,C,0.2342505007982254
+Start 0 (B-series),random,79,zero,3,O,0.12638923525810242
+Start 0 (B-series),random,79,zero,4,C,-0.08577905595302582
+Start 0 (B-series),random,79,zero,5,C,0.06883653998374939
+Start 0 (B-series),random,79,zero,6,N,0.4205665588378906
+Start 0 (B-series),random,79,zero,7,N,0.0021157460287213326
+Start 0 (B-series),random,79,zero,8,C,0.1272580325603485
+Start 0 (B-series),random,79,zero,9,C,-0.16639965772628784
+Start 0 (B-series),random,79,zero,10,O,0.14903441071510315
+Start 0 (B-series),random,79,zero,11,C,0.06435134261846542
+Start 0 (B-series),random,79,zero,12,C,-0.1134050041437149
+Start 0 (B-series),random,79,zero,13,C,-0.03369717672467232
+Start 0 (B-series),random,79,zero,14,C,-0.00742490217089653
+Start 0 (B-series),random,79,zero,15,Br,-0.3544122278690338
+Start 0 (B-series),random,79,zero,16,C,-0.03508361428976059
+Start 0 (B-series),random,79,zero,17,C,-0.11478646844625473
+Start 0 (B-series),random,79,zero,18,N,0.5148419737815857
+Start 0 (B-series),random,79,zero,19,C,0.1272788792848587
+Start 0 (B-series),random,79,zero,20,C,-0.043537937104701996
+Start 0 (B-series),random,79,zero,21,C,0.11114940792322159
+Start 0 (B-series),random,79,zero,22,C,0.10990358144044876
+Start 0 (B-series),random,79,zero,23,C,0.1099439412355423
+Start 0 (B-series),random,79,zero,24,C,-0.04473085701465607
+Start 0 (B-series),random,79,zero,25,C,0.31808486580848694
+Start 0 (B-series),random,79,zero,26,S,0.045788299292325974
+B4,random,79,zero,0,O,0.1702539175748825
+B4,random,79,zero,1,C,0.109329454600811
+B4,random,79,zero,2,C,-0.06200406700372696
+B4,random,79,zero,3,C,0.1967385709285736
+B4,random,79,zero,4,N,0.26674512028694153
+B4,random,79,zero,5,N,-0.10399290174245834
+B4,random,79,zero,6,C,0.07540930807590485
+B4,random,79,zero,7,C,0.030605580657720566
+B4,random,79,zero,8,O,0.19641689956188202
+B4,random,79,zero,9,C,0.060071803629398346
+B4,random,79,zero,10,C,-0.03022311069071293
+B4,random,79,zero,11,C,-0.029539480805397034
+B4,random,79,zero,12,C,0.020593011751770973
+B4,random,79,zero,13,Br,-0.13930769264698029
+B4,random,79,zero,14,C,-0.02950967475771904
+B4,random,79,zero,15,C,-0.03019043430685997
+B4,random,79,zero,16,N,0.24194881319999695
+B4,random,79,zero,17,C,0.04840794578194618
+B4,random,79,zero,18,C,0.012044556438922882
+B4,random,79,zero,19,C,0.16935719549655914
+B4,random,79,zero,20,C,0.19728758931159973
+B4,random,79,zero,21,C,0.1683434247970581
+B4,random,79,zero,22,C,0.011033453047275543
+B4,random,79,zero,23,C,0.0954606905579567
+B4,random,79,zero,24,S,-0.18501752614974976
+B4,random,79,zero,25,N,0.3332218527793884
+B4,random,79,zero,26,C,0.15305885672569275
+B4,random,79,zero,27,C,0.008157886564731598
+B4,random,79,zero,28,C,0.051325391978025436
+B4,random,79,zero,29,C,0.06704341620206833
+B4,random,79,zero,30,C,0.05062573403120041
+B4,random,79,zero,31,C,0.007463184185326099
+oxindole-control,random,79,zero,0,C,0.23240621387958527
+oxindole-control,random,79,zero,1,C,0.10947732627391815
+oxindole-control,random,79,zero,2,N,0.3700416088104248
+oxindole-control,random,79,zero,3,C,0.012264848686754704
+oxindole-control,random,79,zero,4,C,0.02394312061369419
+oxindole-control,random,79,zero,5,N,0.12030940502882004
+oxindole-control,random,79,zero,6,C,0.38550740480422974
+oxindole-control,random,79,zero,7,C,-0.21373510360717773
+oxindole-control,random,79,zero,8,C,0.08000682294368744
+oxindole-control,random,79,zero,9,O,0.14341747760772705
+oxindole-control,random,79,zero,10,N,-0.06330563127994537
+oxindole-control,random,79,zero,11,C,-0.13628298044204712
+oxindole-control,random,79,zero,12,C,-0.019699763506650925
+oxindole-control,random,79,zero,13,C,-0.03775879740715027
+oxindole-control,random,79,zero,14,C,-0.04426012933254242
+oxindole-control,random,79,zero,15,C,0.10978537797927856
+oxindole-control,random,79,zero,16,N,0.3952726721763611
+oxindole-control,random,79,zero,17,C,0.11276260018348694
+oxindole-control,random,79,zero,18,C,0.31864356994628906
+oxindole-control,random,79,zero,19,C,0.3198856711387634
+oxindole-control,random,79,zero,20,O,0.3581472635269165
+oxindole-control,random,79,zero,21,N,0.8137468099594116
+oxindole-control,random,79,zero,22,C,0.3740555942058563
+oxindole-control,random,79,zero,23,C,-0.055577609688043594
+oxindole-control,random,79,zero,24,C,0.24943073093891144
+oxindole-control,random,79,zero,25,Cl,0.3812587261199951
+oxindole-control,random,79,zero,26,C,0.13172703981399536
+oxindole-control,random,79,zero,27,C,0.12513823807239532
+oxindole-control,random,79,zero,28,C,0.3779980540275574
+oxindole-control,random,79,zero,29,C,0.13136813044548035
+oxindole-control,random,79,zero,30,C,0.01865924894809723
+oxindole-control,random,79,zero,31,C,0.19284041225910187
+oxindole-control,random,79,zero,32,C,0.23588116466999054
+oxindole-control,random,79,zero,33,C,0.18884575366973877
+oxindole-control,random,79,zero,34,C,0.014708351343870163
+oxindole-control,random,79,zero,35,C,-0.04458341747522354
+oxindole-control,random,79,zero,36,C,-0.038078200072050095
+oxindole-control,random,79,zero,37,C,0.023479433730244637
+oxindole-control,random,79,zero,38,C,0.011781045235693455
+Br-8,random,79,train-mean,0,O,0.06392210721969604
+Br-8,random,79,train-mean,1,C,0.047669004648923874
+Br-8,random,79,train-mean,2,N,1.2700656652450562
+Br-8,random,79,train-mean,3,N,0.0914132297039032
+Br-8,random,79,train-mean,4,C,0.29874733090400696
+Br-8,random,79,train-mean,5,C,0.6662746071815491
+Br-8,random,79,train-mean,6,O,0.4735816717147827
+Br-8,random,79,train-mean,7,N,0.17116689682006836
+Br-8,random,79,train-mean,8,C,-0.29855260252952576
+Br-8,random,79,train-mean,9,C,-0.050984859466552734
+Br-8,random,79,train-mean,10,C,0.07838953286409378
+Br-8,random,79,train-mean,11,N,0.1508079171180725
+Br-8,random,79,train-mean,12,C,0.14104719460010529
+Br-8,random,79,train-mean,13,C,-0.02666354738175869
+Br-8,random,79,train-mean,14,C,-0.030657829716801643
+Br-8,random,79,train-mean,15,C,0.1467825174331665
+Br-8,random,79,train-mean,16,F,0.07182711362838745
+Br-8,random,79,train-mean,17,C,0.12749531865119934
+Br-8,random,79,train-mean,18,Cl,-0.2359044849872589
+Br-8,random,79,train-mean,19,C,-0.01592392474412918
+Br-8,random,79,train-mean,20,N,-0.2567997872829437
+Br-8,random,79,train-mean,21,N,-0.177780881524086
+Br-8,random,79,train-mean,22,C,0.5264074802398682
+Br-8,random,79,train-mean,23,C,0.05248378589749336
+Br-8,random,79,train-mean,24,C,0.21807600557804108
+Br-8,random,79,train-mean,25,C,-0.06942467391490936
+Br-8,random,79,train-mean,26,Br,-0.3891686499118805
+Br-8,random,79,train-mean,27,C,0.10415814071893692
+Br-8,random,79,train-mean,28,C,0.3433500826358795
+Br-8,random,79,train-mean,29,C,0.008583858609199524
+Br-8,random,79,train-mean,30,C,0.057322122156620026
+Br-8,random,79,train-mean,31,C,0.08568985015153885
+Br-8,random,79,train-mean,32,N,0.13585397601127625
+Br-8,random,79,train-mean,33,C,0.08536882698535919
+Br-8,random,79,train-mean,34,C,0.056999899446964264
+Br-9,random,79,train-mean,0,O,0.07459753006696701
+Br-9,random,79,train-mean,1,C,0.021363431587815285
+Br-9,random,79,train-mean,2,N,1.067305564880371
+Br-9,random,79,train-mean,3,N,0.000939925026614219
+Br-9,random,79,train-mean,4,C,0.3396218419075012
+Br-9,random,79,train-mean,5,C,0.7644635438919067
+Br-9,random,79,train-mean,6,O,0.4624388813972473
+Br-9,random,79,train-mean,7,N,0.185067281126976
+Br-9,random,79,train-mean,8,C,-0.38407784700393677
+Br-9,random,79,train-mean,9,C,-0.038880012929439545
+Br-9,random,79,train-mean,10,C,0.09139830619096756
+Br-9,random,79,train-mean,11,N,0.1549912840127945
+Br-9,random,79,train-mean,12,C,0.2522621750831604
+Br-9,random,79,train-mean,13,C,-0.025079481303691864
+Br-9,random,79,train-mean,14,C,-0.028223486617207527
+Br-9,random,79,train-mean,15,C,0.15073221921920776
+Br-9,random,79,train-mean,16,F,0.020577557384967804
+Br-9,random,79,train-mean,17,C,0.11884473264217377
+Br-9,random,79,train-mean,18,F,0.10995946079492569
+Br-9,random,79,train-mean,19,C,-0.003429876873269677
+Br-9,random,79,train-mean,20,N,-0.347425252199173
+Br-9,random,79,train-mean,21,N,-0.22677786648273468
+Br-9,random,79,train-mean,22,C,0.5635981559753418
+Br-9,random,79,train-mean,23,C,0.056931354105472565
+Br-9,random,79,train-mean,24,C,0.269804984331131
+Br-9,random,79,train-mean,25,C,-0.01745709963142872
+Br-9,random,79,train-mean,26,Br,-0.18812042474746704
+Br-9,random,79,train-mean,27,C,0.17106260359287262
+Br-9,random,79,train-mean,28,C,0.3806435167789459
+Br-9,random,79,train-mean,29,C,0.00936472974717617
+Br-9,random,79,train-mean,30,C,0.061010103672742844
+Br-9,random,79,train-mean,31,C,0.06872709840536118
+Br-9,random,79,train-mean,32,N,0.16638821363449097
+Br-9,random,79,train-mean,33,C,0.06871489435434341
+Br-9,random,79,train-mean,34,C,0.06099892035126686
+Br-1,random,79,train-mean,0,C,-0.06223757937550545
+Br-1,random,79,train-mean,1,C,-0.06784957647323608
+Br-1,random,79,train-mean,2,C,-0.4010913372039795
+Br-1,random,79,train-mean,3,N,-0.08644595742225647
+Br-1,random,79,train-mean,4,C,0.5349009037017822
+Br-1,random,79,train-mean,5,O,0.6001980900764465
+Br-1,random,79,train-mean,6,C,0.7347249388694763
+Br-1,random,79,train-mean,7,O,0.6294927597045898
+Br-1,random,79,train-mean,8,C,0.44264984130859375
+Br-1,random,79,train-mean,9,C,-0.0710897445678711
+Br-1,random,79,train-mean,10,C,0.2553218603134155
+Br-1,random,79,train-mean,11,Br,-0.37642979621887207
+Br-1,random,79,train-mean,12,C,0.13384069502353668
+Br-1,random,79,train-mean,13,C,0.07505084574222565
+Br-1,random,79,train-mean,14,C,0.6157442927360535
+Start 0 (B-series),random,79,train-mean,0,N,0.6561951637268066
+Start 0 (B-series),random,79,train-mean,1,N,1.210015892982483
+Start 0 (B-series),random,79,train-mean,2,C,0.34987667202949524
+Start 0 (B-series),random,79,train-mean,3,O,0.15644173324108124
+Start 0 (B-series),random,79,train-mean,4,C,-0.17943210899829865
+Start 0 (B-series),random,79,train-mean,5,C,-0.016317764297127724
+Start 0 (B-series),random,79,train-mean,6,N,0.42974114418029785
+Start 0 (B-series),random,79,train-mean,7,N,-0.14460185170173645
+Start 0 (B-series),random,79,train-mean,8,C,0.16071152687072754
+Start 0 (B-series),random,79,train-mean,9,C,-0.20166508853435516
+Start 0 (B-series),random,79,train-mean,10,O,0.13576652109622955
+Start 0 (B-series),random,79,train-mean,11,C,0.11876808106899261
+Start 0 (B-series),random,79,train-mean,12,C,-0.13383641839027405
+Start 0 (B-series),random,79,train-mean,13,C,-0.04729282483458519
+Start 0 (B-series),random,79,train-mean,14,C,0.08139845728874207
+Start 0 (B-series),random,79,train-mean,15,Br,-0.36444178223609924
+Start 0 (B-series),random,79,train-mean,16,C,-0.04829148203134537
+Start 0 (B-series),random,79,train-mean,17,C,-0.13483522832393646
+Start 0 (B-series),random,79,train-mean,18,N,0.5230924487113953
+Start 0 (B-series),random,79,train-mean,19,C,0.12326829880475998
+Start 0 (B-series),random,79,train-mean,20,C,-0.06581845134496689
+Start 0 (B-series),random,79,train-mean,21,C,0.04771612584590912
+Start 0 (B-series),random,79,train-mean,22,C,0.027622295543551445
+Start 0 (B-series),random,79,train-mean,23,C,0.04885268583893776
+Start 0 (B-series),random,79,train-mean,24,C,-0.06469469517469406
+Start 0 (B-series),random,79,train-mean,25,C,0.5139392614364624
+Start 0 (B-series),random,79,train-mean,26,S,-0.14128468930721283
+B4,random,79,train-mean,0,O,0.22357171773910522
+B4,random,79,train-mean,1,C,0.17263054847717285
+B4,random,79,train-mean,2,C,-0.11617134511470795
+B4,random,79,train-mean,3,C,0.10858829319477081
+B4,random,79,train-mean,4,N,0.2750968933105469
+B4,random,79,train-mean,5,N,-0.14464344084262848
+B4,random,79,train-mean,6,C,0.100587859749794
+B4,random,79,train-mean,7,C,-0.08366142958402634
+B4,random,79,train-mean,8,O,0.22997093200683594
+B4,random,79,train-mean,9,C,0.07094912976026535
+B4,random,79,train-mean,10,C,-0.045567404478788376
+B4,random,79,train-mean,11,C,-0.041253022849559784
+B4,random,79,train-mean,12,C,0.061253104358911514
+B4,random,79,train-mean,13,Br,-0.16374899446964264
+B4,random,79,train-mean,14,C,-0.041348569095134735
+B4,random,79,train-mean,15,C,-0.04566458240151405
+B4,random,79,train-mean,16,N,0.21312567591667175
+B4,random,79,train-mean,17,C,0.06542900204658508
+B4,random,79,train-mean,18,C,0.006737418472766876
+B4,random,79,train-mean,19,C,0.14255961775779724
+B4,random,79,train-mean,20,C,0.16147620975971222
+B4,random,79,train-mean,21,C,0.14196890592575073
+B4,random,79,train-mean,22,C,0.006144942250102758
+B4,random,79,train-mean,23,C,0.2875944674015045
+B4,random,79,train-mean,24,S,-0.2567332983016968
+B4,random,79,train-mean,25,N,0.3330971598625183
+B4,random,79,train-mean,26,C,0.23344199359416962
+B4,random,79,train-mean,27,C,-0.05292654410004616
+B4,random,79,train-mean,28,C,-0.0020428746938705444
+B4,random,79,train-mean,29,C,0.017133289948105812
+B4,random,79,train-mean,30,C,-0.0018617985770106316
+B4,random,79,train-mean,31,C,-0.05274107679724693
+oxindole-control,random,79,train-mean,0,C,0.2491787225008011
+oxindole-control,random,79,train-mean,1,C,0.07348185777664185
+oxindole-control,random,79,train-mean,2,N,0.590682864189148
+oxindole-control,random,79,train-mean,3,C,0.0188211090862751
+oxindole-control,random,79,train-mean,4,C,0.018478944897651672
+oxindole-control,random,79,train-mean,5,N,0.14330630004405975
+oxindole-control,random,79,train-mean,6,C,0.45238614082336426
+oxindole-control,random,79,train-mean,7,C,-0.3556044399738312
+oxindole-control,random,79,train-mean,8,C,0.21259428560733795
+oxindole-control,random,79,train-mean,9,O,0.11008600890636444
+oxindole-control,random,79,train-mean,10,N,0.025914277881383896
+oxindole-control,random,79,train-mean,11,C,-0.19163508713245392
+oxindole-control,random,79,train-mean,12,C,-0.018117638304829597
+oxindole-control,random,79,train-mean,13,C,-0.026854626834392548
+oxindole-control,random,79,train-mean,14,C,-0.053259480744600296
+oxindole-control,random,79,train-mean,15,C,0.10612215846776962
+oxindole-control,random,79,train-mean,16,N,0.5408647060394287
+oxindole-control,random,79,train-mean,17,C,0.07649228721857071
+oxindole-control,random,79,train-mean,18,C,0.2266489714384079
+oxindole-control,random,79,train-mean,19,C,0.32063883543014526
+oxindole-control,random,79,train-mean,20,O,0.4083437919616699
+oxindole-control,random,79,train-mean,21,N,0.6532354354858398
+oxindole-control,random,79,train-mean,22,C,0.4175829589366913
+oxindole-control,random,79,train-mean,23,C,-0.1509903520345688
+oxindole-control,random,79,train-mean,24,C,0.27696406841278076
+oxindole-control,random,79,train-mean,25,Cl,0.3013452887535095
+oxindole-control,random,79,train-mean,26,C,-0.022017791867256165
+oxindole-control,random,79,train-mean,27,C,-0.07176771014928818
+oxindole-control,random,79,train-mean,28,C,0.39902248978614807
+oxindole-control,random,79,train-mean,29,C,0.09739384055137634
+oxindole-control,random,79,train-mean,30,C,0.021923251450061798
+oxindole-control,random,79,train-mean,31,C,0.16928628087043762
+oxindole-control,random,79,train-mean,32,C,0.2089022845029831
+oxindole-control,random,79,train-mean,33,C,0.1692010760307312
+oxindole-control,random,79,train-mean,34,C,0.02184048295021057
+oxindole-control,random,79,train-mean,35,C,-0.05301675572991371
+oxindole-control,random,79,train-mean,36,C,-0.026610450819134712
+oxindole-control,random,79,train-mean,37,C,0.01754947565495968
+oxindole-control,random,79,train-mean,38,C,0.017901036888360977
+Br-8,random,137,zero,0,O,0.022986315190792084
+Br-8,random,137,zero,1,C,0.022250518202781677
+Br-8,random,137,zero,2,N,0.9675950407981873
+Br-8,random,137,zero,3,N,0.2229737639427185
+Br-8,random,137,zero,4,C,0.40411844849586487
+Br-8,random,137,zero,5,C,0.12602795660495758
+Br-8,random,137,zero,6,O,0.04134216904640198
+Br-8,random,137,zero,7,N,0.009276356548070908
+Br-8,random,137,zero,8,C,-0.05634510889649391
+Br-8,random,137,zero,9,C,-0.02298283763229847
+Br-8,random,137,zero,10,C,0.06914675980806351
+Br-8,random,137,zero,11,N,-0.1570204496383667
+Br-8,random,137,zero,12,C,-0.03647157549858093
+Br-8,random,137,zero,13,C,0.08234915137290955
+Br-8,random,137,zero,14,C,0.10529160499572754
+Br-8,random,137,zero,15,C,0.04361483454704285
+Br-8,random,137,zero,16,F,-0.24681280553340912
+Br-8,random,137,zero,17,C,0.12285148352384567
+Br-8,random,137,zero,18,Cl,0.16590756177902222
+Br-8,random,137,zero,19,C,0.09109199047088623
+Br-8,random,137,zero,20,N,-0.13861724734306335
+Br-8,random,137,zero,21,N,-0.07389241456985474
+Br-8,random,137,zero,22,C,0.03606423735618591
+Br-8,random,137,zero,23,C,0.0585639514029026
+Br-8,random,137,zero,24,C,0.12455621361732483
+Br-8,random,137,zero,25,C,0.013333339244127274
+Br-8,random,137,zero,26,Br,-0.02621050365269184
+Br-8,random,137,zero,27,C,0.043113257735967636
+Br-8,random,137,zero,28,C,0.19023552536964417
+Br-8,random,137,zero,29,C,0.016520848497748375
+Br-8,random,137,zero,30,C,0.05103186517953873
+Br-8,random,137,zero,31,C,0.026870978996157646
+Br-8,random,137,zero,32,N,-0.04015636071562767
+Br-8,random,137,zero,33,C,0.026316983625292778
+Br-8,random,137,zero,34,C,0.05055281147360802
+Br-9,random,137,zero,0,O,0.03013075888156891
+Br-9,random,137,zero,1,C,0.02175106853246689
+Br-9,random,137,zero,2,N,1.0537258386611938
+Br-9,random,137,zero,3,N,0.23343251645565033
+Br-9,random,137,zero,4,C,0.42339038848876953
+Br-9,random,137,zero,5,C,0.22038719058036804
+Br-9,random,137,zero,6,O,0.05902496725320816
+Br-9,random,137,zero,7,N,-0.01001669093966484
+Br-9,random,137,zero,8,C,-0.14408394694328308
+Br-9,random,137,zero,9,C,-0.019603265449404716
+Br-9,random,137,zero,10,C,0.07291276752948761
+Br-9,random,137,zero,11,N,-0.17686237394809723
+Br-9,random,137,zero,12,C,-0.06957560032606125
+Br-9,random,137,zero,13,C,0.08956636488437653
+Br-9,random,137,zero,14,C,0.08103673160076141
+Br-9,random,137,zero,15,C,0.04735884815454483
+Br-9,random,137,zero,16,F,-0.12271138280630112
+Br-9,random,137,zero,17,C,0.02099551633000374
+Br-9,random,137,zero,18,F,-0.17044708132743835
+Br-9,random,137,zero,19,C,0.061486393213272095
+Br-9,random,137,zero,20,N,-0.13770908117294312
+Br-9,random,137,zero,21,N,-0.08350374549627304
+Br-9,random,137,zero,22,C,0.05269975960254669
+Br-9,random,137,zero,23,C,0.07974496483802795
+Br-9,random,137,zero,24,C,0.18611855804920197
+Br-9,random,137,zero,25,C,0.04720752686262131
+Br-9,random,137,zero,26,Br,0.1650906652212143
+Br-9,random,137,zero,27,C,0.205206036567688
+Br-9,random,137,zero,28,C,0.27405160665512085
+Br-9,random,137,zero,29,C,0.013875141739845276
+Br-9,random,137,zero,30,C,0.06047280132770538
+Br-9,random,137,zero,31,C,0.0293717198073864
+Br-9,random,137,zero,32,N,-0.04195958748459816
+Br-9,random,137,zero,33,C,0.028330329805612564
+Br-9,random,137,zero,34,C,0.0593516044318676
+Br-1,random,137,zero,0,C,-0.022808682173490524
+Br-1,random,137,zero,1,C,-0.0356534868478775
+Br-1,random,137,zero,2,C,0.10063854604959488
+Br-1,random,137,zero,3,N,0.19876225292682648
+Br-1,random,137,zero,4,C,0.26832279562950134
+Br-1,random,137,zero,5,O,0.003994735889136791
+Br-1,random,137,zero,6,C,0.2592182159423828
+Br-1,random,137,zero,7,O,0.01370299980044365
+Br-1,random,137,zero,8,C,0.16312599182128906
+Br-1,random,137,zero,9,C,0.2017745077610016
+Br-1,random,137,zero,10,C,0.12846191227436066
+Br-1,random,137,zero,11,Br,0.03958971053361893
+Br-1,random,137,zero,12,C,0.15739350020885468
+Br-1,random,137,zero,13,C,0.03707195073366165
+Br-1,random,137,zero,14,C,0.04889824613928795
+Start 0 (B-series),random,137,zero,0,N,0.4485674202442169
+Start 0 (B-series),random,137,zero,1,N,0.17667630314826965
+Start 0 (B-series),random,137,zero,2,C,0.07281772047281265
+Start 0 (B-series),random,137,zero,3,O,0.021959083154797554
+Start 0 (B-series),random,137,zero,4,C,-0.03875092789530754
+Start 0 (B-series),random,137,zero,5,C,-0.11271393299102783
+Start 0 (B-series),random,137,zero,6,N,0.16340117156505585
+Start 0 (B-series),random,137,zero,7,N,0.034557443112134933
+Start 0 (B-series),random,137,zero,8,C,0.06616462022066116
+Start 0 (B-series),random,137,zero,9,C,0.02829023078083992
+Start 0 (B-series),random,137,zero,10,O,0.03563158959150314
+Start 0 (B-series),random,137,zero,11,C,0.04334782063961029
+Start 0 (B-series),random,137,zero,12,C,0.04327092319726944
+Start 0 (B-series),random,137,zero,13,C,0.10295940190553665
+Start 0 (B-series),random,137,zero,14,C,0.09172745048999786
+Start 0 (B-series),random,137,zero,15,Br,0.17358246445655823
+Start 0 (B-series),random,137,zero,16,C,0.10744626820087433
+Start 0 (B-series),random,137,zero,17,C,0.047822337597608566
+Start 0 (B-series),random,137,zero,18,N,0.1069779321551323
+Start 0 (B-series),random,137,zero,19,C,0.19889453053474426
+Start 0 (B-series),random,137,zero,20,C,0.022213954478502274
+Start 0 (B-series),random,137,zero,21,C,0.12650524079799652
+Start 0 (B-series),random,137,zero,22,C,0.13349440693855286
+Start 0 (B-series),random,137,zero,23,C,0.12727667391300201
+Start 0 (B-series),random,137,zero,24,C,0.023012686520814896
+Start 0 (B-series),random,137,zero,25,C,0.19618138670921326
+Start 0 (B-series),random,137,zero,26,S,0.23114162683486938
+B4,random,137,zero,0,O,0.030721865594387054
+B4,random,137,zero,1,C,-0.039128467440605164
+B4,random,137,zero,2,C,0.025784175843000412
+B4,random,137,zero,3,C,0.05987822264432907
+B4,random,137,zero,4,N,0.35605064034461975
+B4,random,137,zero,5,N,0.08345341682434082
+B4,random,137,zero,6,C,0.056883662939071655
+B4,random,137,zero,7,C,0.07263056933879852
+B4,random,137,zero,8,O,0.05856750160455704
+B4,random,137,zero,9,C,0.05442408472299576
+B4,random,137,zero,10,C,0.02384466491639614
+B4,random,137,zero,11,C,0.06739924848079681
+B4,random,137,zero,12,C,0.043995317071676254
+B4,random,137,zero,13,Br,-0.03742576390504837
+B4,random,137,zero,14,C,0.07213416695594788
+B4,random,137,zero,15,C,0.028706543147563934
+B4,random,137,zero,16,N,0.1307392567396164
+B4,random,137,zero,17,C,0.09445471316576004
+B4,random,137,zero,18,C,0.005434301681816578
+B4,random,137,zero,19,C,0.03258084878325462
+B4,random,137,zero,20,C,0.01937614195048809
+B4,random,137,zero,21,C,0.03256962075829506
+B4,random,137,zero,22,C,0.0054252794943749905
+B4,random,137,zero,23,C,0.10803049057722092
+B4,random,137,zero,24,S,0.021437913179397583
+B4,random,137,zero,25,N,-0.09092310816049576
+B4,random,137,zero,26,C,0.07244029641151428
+B4,random,137,zero,27,C,0.02474779449403286
+B4,random,137,zero,28,C,-0.0025729499757289886
+B4,random,137,zero,29,C,-0.014531255699694157
+B4,random,137,zero,30,C,-0.0019348086789250374
+B4,random,137,zero,31,C,0.02537120133638382
+oxindole-control,random,137,zero,0,C,0.23195280134677887
+oxindole-control,random,137,zero,1,C,0.057857271283864975
+oxindole-control,random,137,zero,2,N,0.19979998469352722
+oxindole-control,random,137,zero,3,C,0.04877480864524841
+oxindole-control,random,137,zero,4,C,0.060208845883607864
+oxindole-control,random,137,zero,5,N,0.14412829279899597
+oxindole-control,random,137,zero,6,C,0.45341625809669495
+oxindole-control,random,137,zero,7,C,0.07122763246297836
+oxindole-control,random,137,zero,8,C,0.08511222153902054
+oxindole-control,random,137,zero,9,O,-0.0010372973047196865
+oxindole-control,random,137,zero,10,N,0.0657811164855957
+oxindole-control,random,137,zero,11,C,-0.08338028937578201
+oxindole-control,random,137,zero,12,C,0.04158256575465202
+oxindole-control,random,137,zero,13,C,0.012102050706744194
+oxindole-control,random,137,zero,14,C,0.01668894849717617
+oxindole-control,random,137,zero,15,C,0.04394357651472092
+oxindole-control,random,137,zero,16,N,0.07580678910017014
+oxindole-control,random,137,zero,17,C,0.05760248377919197
+oxindole-control,random,137,zero,18,C,0.16004161536693573
+oxindole-control,random,137,zero,19,C,0.19184529781341553
+oxindole-control,random,137,zero,20,O,0.05563368275761604
+oxindole-control,random,137,zero,21,N,1.2788711786270142
+oxindole-control,random,137,zero,22,C,0.09030010551214218
+oxindole-control,random,137,zero,23,C,0.12360544502735138
+oxindole-control,random,137,zero,24,C,0.15104691684246063
+oxindole-control,random,137,zero,25,Cl,0.08540208637714386
+oxindole-control,random,137,zero,26,C,0.24132287502288818
+oxindole-control,random,137,zero,27,C,0.15617847442626953
+oxindole-control,random,137,zero,28,C,0.1621437668800354
+oxindole-control,random,137,zero,29,C,0.022792015224695206
+oxindole-control,random,137,zero,30,C,0.009773011319339275
+oxindole-control,random,137,zero,31,C,-0.04853673279285431
+oxindole-control,random,137,zero,32,C,-0.08288393914699554
+oxindole-control,random,137,zero,33,C,-0.04850059002637863
+oxindole-control,random,137,zero,34,C,0.009821286424994469
+oxindole-control,random,137,zero,35,C,0.016740228980779648
+oxindole-control,random,137,zero,36,C,0.012177536264061928
+oxindole-control,random,137,zero,37,C,0.06146376207470894
+oxindole-control,random,137,zero,38,C,0.05007920786738396
+Br-8,random,137,train-mean,0,O,0.011248353868722916
+Br-8,random,137,train-mean,1,C,-0.03644606098532677
+Br-8,random,137,train-mean,2,N,1.215498447418213
+Br-8,random,137,train-mean,3,N,0.2692791223526001
+Br-8,random,137,train-mean,4,C,0.3338247835636139
+Br-8,random,137,train-mean,5,C,0.01586361974477768
+Br-8,random,137,train-mean,6,O,0.07026563584804535
+Br-8,random,137,train-mean,7,N,0.2696835398674011
+Br-8,random,137,train-mean,8,C,-0.049523938447237015
+Br-8,random,137,train-mean,9,C,-0.03928273171186447
+Br-8,random,137,train-mean,10,C,0.06443487107753754
+Br-8,random,137,train-mean,11,N,-0.09232382476329803
+Br-8,random,137,train-mean,12,C,0.019663404673337936
+Br-8,random,137,train-mean,13,C,0.027717962861061096
+Br-8,random,137,train-mean,14,C,0.05596565455198288
+Br-8,random,137,train-mean,15,C,0.039273060858249664
+Br-8,random,137,train-mean,16,F,-0.38352179527282715
+Br-8,random,137,train-mean,17,C,0.08085031062364578
+Br-8,random,137,train-mean,18,Cl,0.18781262636184692
+Br-8,random,137,train-mean,19,C,0.00316952308639884
+Br-8,random,137,train-mean,20,N,-0.09286261349916458
+Br-8,random,137,train-mean,21,N,-0.07428626716136932
+Br-8,random,137,train-mean,22,C,0.12869960069656372
+Br-8,random,137,train-mean,23,C,0.023558996617794037
+Br-8,random,137,train-mean,24,C,0.07179071754217148
+Br-8,random,137,train-mean,25,C,-0.008603033609688282
+Br-8,random,137,train-mean,26,Br,-0.11783263832330704
+Br-8,random,137,train-mean,27,C,0.008683904074132442
+Br-8,random,137,train-mean,28,C,0.13395771384239197
+Br-8,random,137,train-mean,29,C,-0.0028435203712433577
+Br-8,random,137,train-mean,30,C,0.05099320784211159
+Br-8,random,137,train-mean,31,C,0.04237433150410652
+Br-8,random,137,train-mean,32,N,-0.04088253527879715
+Br-8,random,137,train-mean,33,C,0.04125717654824257
+Br-8,random,137,train-mean,34,C,0.04993588104844093
+Br-9,random,137,train-mean,0,O,0.015034995973110199
+Br-9,random,137,train-mean,1,C,-0.03587016463279724
+Br-9,random,137,train-mean,2,N,1.290633201599121
+Br-9,random,137,train-mean,3,N,0.27011775970458984
+Br-9,random,137,train-mean,4,C,0.3312150537967682
+Br-9,random,137,train-mean,5,C,0.08241689950227737
+Br-9,random,137,train-mean,6,O,0.08890832960605621
+Br-9,random,137,train-mean,7,N,0.25849413871765137
+Br-9,random,137,train-mean,8,C,-0.16202031075954437
+Br-9,random,137,train-mean,9,C,-0.035801175981760025
+Br-9,random,137,train-mean,10,C,0.07156550139188766
+Br-9,random,137,train-mean,11,N,-0.10628984868526459
+Br-9,random,137,train-mean,12,C,-0.024583617225289345
+Br-9,random,137,train-mean,13,C,0.03571426868438721
+Br-9,random,137,train-mean,14,C,0.020578457042574883
+Br-9,random,137,train-mean,15,C,0.07132123410701752
+Br-9,random,137,train-mean,16,F,-0.16025978326797485
+Br-9,random,137,train-mean,17,C,0.01656842604279518
+Br-9,random,137,train-mean,18,F,-0.1878422349691391
+Br-9,random,137,train-mean,19,C,0.03649899736046791
+Br-9,random,137,train-mean,20,N,-0.0847567543387413
+Br-9,random,137,train-mean,21,N,-0.09989693760871887
+Br-9,random,137,train-mean,22,C,0.1415860503911972
+Br-9,random,137,train-mean,23,C,0.03344007581472397
+Br-9,random,137,train-mean,24,C,0.11796452850103378
+Br-9,random,137,train-mean,25,C,0.029430320486426353
+Br-9,random,137,train-mean,26,Br,0.06757692247629166
+Br-9,random,137,train-mean,27,C,0.11198557913303375
+Br-9,random,137,train-mean,28,C,0.19980621337890625
+Br-9,random,137,train-mean,29,C,-0.011896145530045033
+Br-9,random,137,train-mean,30,C,0.06275907158851624
+Br-9,random,137,train-mean,31,C,0.04708569869399071
+Br-9,random,137,train-mean,32,N,-0.047199100255966187
+Br-9,random,137,train-mean,33,C,0.04650512710213661
+Br-9,random,137,train-mean,34,C,0.06219787895679474
+Br-1,random,137,train-mean,0,C,-0.04212268814444542
+Br-1,random,137,train-mean,1,C,-0.08979716151952744
+Br-1,random,137,train-mean,2,C,0.13290256261825562
+Br-1,random,137,train-mean,3,N,0.3774992823600769
+Br-1,random,137,train-mean,4,C,0.26237884163856506
+Br-1,random,137,train-mean,5,O,-0.0027562163304537535
+Br-1,random,137,train-mean,6,C,0.21625350415706635
+Br-1,random,137,train-mean,7,O,-0.03457838296890259
+Br-1,random,137,train-mean,8,C,0.12560340762138367
+Br-1,random,137,train-mean,9,C,0.14239515364170074
+Br-1,random,137,train-mean,10,C,0.15517030656337738
+Br-1,random,137,train-mean,11,Br,0.1367858648300171
+Br-1,random,137,train-mean,12,C,0.00026179716223850846
+Br-1,random,137,train-mean,13,C,-0.07129764556884766
+Br-1,random,137,train-mean,14,C,0.15525437891483307
+Start 0 (B-series),random,137,train-mean,0,N,0.5992071032524109
+Start 0 (B-series),random,137,train-mean,1,N,0.26996615529060364
+Start 0 (B-series),random,137,train-mean,2,C,0.0751311257481575
+Start 0 (B-series),random,137,train-mean,3,O,0.029573548585176468
+Start 0 (B-series),random,137,train-mean,4,C,-0.008059600368142128
+Start 0 (B-series),random,137,train-mean,5,C,-0.14446388185024261
+Start 0 (B-series),random,137,train-mean,6,N,0.262488454580307
+Start 0 (B-series),random,137,train-mean,7,N,-0.0014427336864173412
+Start 0 (B-series),random,137,train-mean,8,C,0.09369928389787674
+Start 0 (B-series),random,137,train-mean,9,C,-0.00957519095391035
+Start 0 (B-series),random,137,train-mean,10,O,-0.032317355275154114
+Start 0 (B-series),random,137,train-mean,11,C,0.07593600451946259
+Start 0 (B-series),random,137,train-mean,12,C,-0.020063228905200958
+Start 0 (B-series),random,137,train-mean,13,C,0.04445303976535797
+Start 0 (B-series),random,137,train-mean,14,C,0.07762106508016586
+Start 0 (B-series),random,137,train-mean,15,Br,0.25989213585853577
+Start 0 (B-series),random,137,train-mean,16,C,0.04298163950443268
+Start 0 (B-series),random,137,train-mean,17,C,-0.021511899307370186
+Start 0 (B-series),random,137,train-mean,18,N,0.04788067936897278
+Start 0 (B-series),random,137,train-mean,19,C,0.24315179884433746
+Start 0 (B-series),random,137,train-mean,20,C,-0.021050073206424713
+Start 0 (B-series),random,137,train-mean,21,C,0.09361310303211212
+Start 0 (B-series),random,137,train-mean,22,C,0.09575905650854111
+Start 0 (B-series),random,137,train-mean,23,C,0.0961560308933258
+Start 0 (B-series),random,137,train-mean,24,C,-0.01850311830639839
+Start 0 (B-series),random,137,train-mean,25,C,0.26805633306503296
+Start 0 (B-series),random,137,train-mean,26,S,0.20103339850902557
+B4,random,137,train-mean,0,O,0.05088420212268829
+B4,random,137,train-mean,1,C,-0.10022126883268356
+B4,random,137,train-mean,2,C,0.058185964822769165
+B4,random,137,train-mean,3,C,0.07434426248073578
+B4,random,137,train-mean,4,N,0.5207473039627075
+B4,random,137,train-mean,5,N,0.08882150799036026
+B4,random,137,train-mean,6,C,0.07426390796899796
+B4,random,137,train-mean,7,C,0.060728780925273895
+B4,random,137,train-mean,8,O,0.019080517813563347
+B4,random,137,train-mean,9,C,0.09925206005573273
+B4,random,137,train-mean,10,C,-0.04274905472993851
+B4,random,137,train-mean,11,C,0.03579673171043396
+B4,random,137,train-mean,12,C,0.04662705585360527
+B4,random,137,train-mean,13,Br,0.09171447157859802
+B4,random,137,train-mean,14,C,0.033882029354572296
+B4,random,137,train-mean,15,C,-0.044700589030981064
+B4,random,137,train-mean,16,N,0.14094758033752441
+B4,random,137,train-mean,17,C,0.12212274223566055
+B4,random,137,train-mean,18,C,-0.025566715747117996
+B4,random,137,train-mean,19,C,0.0461026094853878
+B4,random,137,train-mean,20,C,0.0433662086725235
+B4,random,137,train-mean,21,C,0.04600263014435768
+B4,random,137,train-mean,22,C,-0.025675592944025993
+B4,random,137,train-mean,23,C,0.12450849264860153
+B4,random,137,train-mean,24,S,0.035990484058856964
+B4,random,137,train-mean,25,N,-0.1711447387933731
+B4,random,137,train-mean,26,C,0.06728579849004745
+B4,random,137,train-mean,27,C,-0.005171978380531073
+B4,random,137,train-mean,28,C,-0.03072383441030979
+B4,random,137,train-mean,29,C,-0.050704509019851685
+B4,random,137,train-mean,30,C,-0.03165866434574127
+B4,random,137,train-mean,31,C,-0.00610347231850028
+oxindole-control,random,137,train-mean,0,C,0.29420140385627747
+oxindole-control,random,137,train-mean,1,C,0.0070069702342152596
+oxindole-control,random,137,train-mean,2,N,0.3091825246810913
+oxindole-control,random,137,train-mean,3,C,0.05259838327765465
+oxindole-control,random,137,train-mean,4,C,0.057963598519563675
+oxindole-control,random,137,train-mean,5,N,0.2011178880929947
+oxindole-control,random,137,train-mean,6,C,0.5581105351448059
+oxindole-control,random,137,train-mean,7,C,-0.01896592043340206
+oxindole-control,random,137,train-mean,8,C,0.14077140390872955
+oxindole-control,random,137,train-mean,9,O,-0.028820648789405823
+oxindole-control,random,137,train-mean,10,N,0.1375470608472824
+oxindole-control,random,137,train-mean,11,C,-0.23139512538909912
+oxindole-control,random,137,train-mean,12,C,0.05068378895521164
+oxindole-control,random,137,train-mean,13,C,-0.01771591417491436
+oxindole-control,random,137,train-mean,14,C,-0.00355136557482183
+oxindole-control,random,137,train-mean,15,C,0.04833099991083145
+oxindole-control,random,137,train-mean,16,N,0.24234963953495026
+oxindole-control,random,137,train-mean,17,C,0.05387352779507637
+oxindole-control,random,137,train-mean,18,C,0.08113215118646622
+oxindole-control,random,137,train-mean,19,C,-0.043083418160676956
+oxindole-control,random,137,train-mean,20,O,0.00619162805378437
+oxindole-control,random,137,train-mean,21,N,2.1691908836364746
+oxindole-control,random,137,train-mean,22,C,-0.10626034438610077
+oxindole-control,random,137,train-mean,23,C,0.11614862829446793
+oxindole-control,random,137,train-mean,24,C,0.18278564512729645
+oxindole-control,random,137,train-mean,25,Cl,0.057683803141117096
+oxindole-control,random,137,train-mean,26,C,0.044688880443573
+oxindole-control,random,137,train-mean,27,C,-0.0017178793204948306
+oxindole-control,random,137,train-mean,28,C,0.14835691452026367
+oxindole-control,random,137,train-mean,29,C,-0.004451037384569645
+oxindole-control,random,137,train-mean,30,C,-0.029229771345853806
+oxindole-control,random,137,train-mean,31,C,-0.08805470913648605
+oxindole-control,random,137,train-mean,32,C,-0.1300712525844574
+oxindole-control,random,137,train-mean,33,C,-0.08676330000162125
+oxindole-control,random,137,train-mean,34,C,-0.02791496179997921
+oxindole-control,random,137,train-mean,35,C,-0.003809819696471095
+oxindole-control,random,137,train-mean,36,C,-0.017976008355617523
+oxindole-control,random,137,train-mean,37,C,0.0574658177793026
+oxindole-control,random,137,train-mean,38,C,0.051975496113300323
+Br-8,scaffold,42,zero,0,O,0.09511876851320267
+Br-8,scaffold,42,zero,1,C,0.15246932208538055
+Br-8,scaffold,42,zero,2,N,0.2471984624862671
+Br-8,scaffold,42,zero,3,N,-0.03456247225403786
+Br-8,scaffold,42,zero,4,C,0.09120433032512665
+Br-8,scaffold,42,zero,5,C,0.0058573405258357525
+Br-8,scaffold,42,zero,6,O,0.11109697073698044
+Br-8,scaffold,42,zero,7,N,-0.10070652514696121
+Br-8,scaffold,42,zero,8,C,-0.06980427354574203
+Br-8,scaffold,42,zero,9,C,-0.016130242496728897
+Br-8,scaffold,42,zero,10,C,0.10852183401584625
+Br-8,scaffold,42,zero,11,N,0.020490998402237892
+Br-8,scaffold,42,zero,12,C,0.06308679282665253
+Br-8,scaffold,42,zero,13,C,0.09070887416601181
+Br-8,scaffold,42,zero,14,C,0.14983274042606354
+Br-8,scaffold,42,zero,15,C,0.05777258425951004
+Br-8,scaffold,42,zero,16,F,0.02789626270532608
+Br-8,scaffold,42,zero,17,C,0.0752001479268074
+Br-8,scaffold,42,zero,18,Cl,0.2838064730167389
+Br-8,scaffold,42,zero,19,C,0.003296859096735716
+Br-8,scaffold,42,zero,20,N,-0.056661684066057205
+Br-8,scaffold,42,zero,21,N,-0.02442551963031292
+Br-8,scaffold,42,zero,22,C,-0.008788051083683968
+Br-8,scaffold,42,zero,23,C,-0.029783494770526886
+Br-8,scaffold,42,zero,24,C,0.020183570683002472
+Br-8,scaffold,42,zero,25,C,-0.10186006873846054
+Br-8,scaffold,42,zero,26,Br,0.24641481041908264
+Br-8,scaffold,42,zero,27,C,0.08310604840517044
+Br-8,scaffold,42,zero,28,C,-0.00079326331615448
+Br-8,scaffold,42,zero,29,C,0.031208530068397522
+Br-8,scaffold,42,zero,30,C,0.16363239288330078
+Br-8,scaffold,42,zero,31,C,0.24284222722053528
+Br-8,scaffold,42,zero,32,N,0.10330858826637268
+Br-8,scaffold,42,zero,33,C,0.24631506204605103
+Br-8,scaffold,42,zero,34,C,0.1672660857439041
+Br-9,scaffold,42,zero,0,O,0.10804032534360886
+Br-9,scaffold,42,zero,1,C,0.19030022621154785
+Br-9,scaffold,42,zero,2,N,0.20515598356723785
+Br-9,scaffold,42,zero,3,N,-0.0713217705488205
+Br-9,scaffold,42,zero,4,C,0.11471515893936157
+Br-9,scaffold,42,zero,5,C,0.01697450876235962
+Br-9,scaffold,42,zero,6,O,0.12672477960586548
+Br-9,scaffold,42,zero,7,N,-0.1247301772236824
+Br-9,scaffold,42,zero,8,C,-0.06127938628196716
+Br-9,scaffold,42,zero,9,C,-0.022859927266836166
+Br-9,scaffold,42,zero,10,C,0.12089131027460098
+Br-9,scaffold,42,zero,11,N,-0.01289317011833191
+Br-9,scaffold,42,zero,12,C,0.06411765515804291
+Br-9,scaffold,42,zero,13,C,0.1036243811249733
+Br-9,scaffold,42,zero,14,C,0.15618647634983063
+Br-9,scaffold,42,zero,15,C,0.017319492995738983
+Br-9,scaffold,42,zero,16,F,-0.01259734109044075
+Br-9,scaffold,42,zero,17,C,0.0769890621304512
+Br-9,scaffold,42,zero,18,F,0.16509725153446198
+Br-9,scaffold,42,zero,19,C,0.04516329616308212
+Br-9,scaffold,42,zero,20,N,-0.10783039033412933
+Br-9,scaffold,42,zero,21,N,-0.07436507195234299
+Br-9,scaffold,42,zero,22,C,-0.005137103144079447
+Br-9,scaffold,42,zero,23,C,-0.03918616101145744
+Br-9,scaffold,42,zero,24,C,0.01563447155058384
+Br-9,scaffold,42,zero,25,C,-0.06734412163496017
+Br-9,scaffold,42,zero,26,Br,0.3673185408115387
+Br-9,scaffold,42,zero,27,C,0.08494018763303757
+Br-9,scaffold,42,zero,28,C,0.004523553419858217
+Br-9,scaffold,42,zero,29,C,0.043116986751556396
+Br-9,scaffold,42,zero,30,C,0.15125782787799835
+Br-9,scaffold,42,zero,31,C,0.22251377999782562
+Br-9,scaffold,42,zero,32,N,0.11462048441171646
+Br-9,scaffold,42,zero,33,C,0.22583700716495514
+Br-9,scaffold,42,zero,34,C,0.154695063829422
+Br-1,scaffold,42,zero,0,C,0.13936002552509308
+Br-1,scaffold,42,zero,1,C,0.11372163891792297
+Br-1,scaffold,42,zero,2,C,0.22069448232650757
+Br-1,scaffold,42,zero,3,N,-0.23162667453289032
+Br-1,scaffold,42,zero,4,C,-0.02316996455192566
+Br-1,scaffold,42,zero,5,O,0.05683372914791107
+Br-1,scaffold,42,zero,6,C,0.2799893915653229
+Br-1,scaffold,42,zero,7,O,0.0002598976716399193
+Br-1,scaffold,42,zero,8,C,-0.07199981063604355
+Br-1,scaffold,42,zero,9,C,0.010921373963356018
+Br-1,scaffold,42,zero,10,C,-0.15078558027744293
+Br-1,scaffold,42,zero,11,Br,0.1511887013912201
+Br-1,scaffold,42,zero,12,C,0.08062092214822769
+Br-1,scaffold,42,zero,13,C,0.011138229630887508
+Br-1,scaffold,42,zero,14,C,-0.02072644792497158
+Start 0 (B-series),scaffold,42,zero,0,N,0.7209471464157104
+Start 0 (B-series),scaffold,42,zero,1,N,1.064526915550232
+Start 0 (B-series),scaffold,42,zero,2,C,-0.11161995679140091
+Start 0 (B-series),scaffold,42,zero,3,O,-0.02155604213476181
+Start 0 (B-series),scaffold,42,zero,4,C,0.049107182770967484
+Start 0 (B-series),scaffold,42,zero,5,C,-0.0170234814286232
+Start 0 (B-series),scaffold,42,zero,6,N,-0.1038101315498352
+Start 0 (B-series),scaffold,42,zero,7,N,-0.16442665457725525
+Start 0 (B-series),scaffold,42,zero,8,C,0.054174527525901794
+Start 0 (B-series),scaffold,42,zero,9,C,0.07598059624433517
+Start 0 (B-series),scaffold,42,zero,10,O,0.36949408054351807
+Start 0 (B-series),scaffold,42,zero,11,C,0.03001585230231285
+Start 0 (B-series),scaffold,42,zero,12,C,0.02955988422036171
+Start 0 (B-series),scaffold,42,zero,13,C,0.10126468539237976
+Start 0 (B-series),scaffold,42,zero,14,C,0.05476028472185135
+Start 0 (B-series),scaffold,42,zero,15,Br,-0.030312635004520416
+Start 0 (B-series),scaffold,42,zero,16,C,0.0989324226975441
+Start 0 (B-series),scaffold,42,zero,17,C,0.02727942354977131
+Start 0 (B-series),scaffold,42,zero,18,N,0.19175474345684052
+Start 0 (B-series),scaffold,42,zero,19,C,0.21068620681762695
+Start 0 (B-series),scaffold,42,zero,20,C,0.1452152580022812
+Start 0 (B-series),scaffold,42,zero,21,C,0.3347727656364441
+Start 0 (B-series),scaffold,42,zero,22,C,0.46622031927108765
+Start 0 (B-series),scaffold,42,zero,23,C,0.3354547619819641
+Start 0 (B-series),scaffold,42,zero,24,C,0.1458854079246521
+Start 0 (B-series),scaffold,42,zero,25,C,-0.008031581528484821
+Start 0 (B-series),scaffold,42,zero,26,S,-0.009130757302045822
+B4,scaffold,42,zero,0,O,-0.111768938601017
+B4,scaffold,42,zero,1,C,-0.0034528758842498064
+B4,scaffold,42,zero,2,C,0.0028417555149644613
+B4,scaffold,42,zero,3,C,-0.03667682409286499
+B4,scaffold,42,zero,4,N,0.22951240837574005
+B4,scaffold,42,zero,5,N,0.19172203540802002
+B4,scaffold,42,zero,6,C,0.07169186323881149
+B4,scaffold,42,zero,7,C,-0.028176341205835342
+B4,scaffold,42,zero,8,O,0.45582589507102966
+B4,scaffold,42,zero,9,C,0.018910452723503113
+B4,scaffold,42,zero,10,C,0.010789627209305763
+B4,scaffold,42,zero,11,C,0.05181784927845001
+B4,scaffold,42,zero,12,C,-0.09660734981298447
+B4,scaffold,42,zero,13,Br,0.1895730048418045
+B4,scaffold,42,zero,14,C,0.05492067709565163
+B4,scaffold,42,zero,15,C,0.01382879912853241
+B4,scaffold,42,zero,16,N,0.2383076250553131
+B4,scaffold,42,zero,17,C,0.10186894237995148
+B4,scaffold,42,zero,18,C,0.05456816405057907
+B4,scaffold,42,zero,19,C,0.2690269947052002
+B4,scaffold,42,zero,20,C,0.36370164155960083
+B4,scaffold,42,zero,21,C,0.27141624689102173
+B4,scaffold,42,zero,22,C,0.0570094995200634
+B4,scaffold,42,zero,23,C,0.1059805154800415
+B4,scaffold,42,zero,24,S,-0.07453663647174835
+B4,scaffold,42,zero,25,N,-0.013430333696305752
+B4,scaffold,42,zero,26,C,0.33188074827194214
+B4,scaffold,42,zero,27,C,0.017383133992552757
+B4,scaffold,42,zero,28,C,-0.041843231767416
+B4,scaffold,42,zero,29,C,-0.095161072909832
+B4,scaffold,42,zero,30,C,-0.04401528462767601
+B4,scaffold,42,zero,31,C,0.015153292566537857
+oxindole-control,scaffold,42,zero,0,C,0.4319562315940857
+oxindole-control,scaffold,42,zero,1,C,0.20930540561676025
+oxindole-control,scaffold,42,zero,2,N,0.1264294981956482
+oxindole-control,scaffold,42,zero,3,C,-0.012012134306132793
+oxindole-control,scaffold,42,zero,4,C,0.03800296038389206
+oxindole-control,scaffold,42,zero,5,N,-0.19753582775592804
+oxindole-control,scaffold,42,zero,6,C,0.6752903461456299
+oxindole-control,scaffold,42,zero,7,C,0.1874035745859146
+oxindole-control,scaffold,42,zero,8,C,0.16925767064094543
+oxindole-control,scaffold,42,zero,9,O,0.03665546327829361
+oxindole-control,scaffold,42,zero,10,N,-0.02724018692970276
+oxindole-control,scaffold,42,zero,11,C,-0.08749543875455856
+oxindole-control,scaffold,42,zero,12,C,0.006165266968309879
+oxindole-control,scaffold,42,zero,13,C,0.013677267357707024
+oxindole-control,scaffold,42,zero,14,C,-0.03716843202710152
+oxindole-control,scaffold,42,zero,15,C,-0.014865275472402573
+oxindole-control,scaffold,42,zero,16,N,0.1524333655834198
+oxindole-control,scaffold,42,zero,17,C,0.09641887992620468
+oxindole-control,scaffold,42,zero,18,C,0.12593892216682434
+oxindole-control,scaffold,42,zero,19,C,0.19917450845241547
+oxindole-control,scaffold,42,zero,20,O,0.08231867849826813
+oxindole-control,scaffold,42,zero,21,N,1.5161374807357788
+oxindole-control,scaffold,42,zero,22,C,-0.03522629290819168
+oxindole-control,scaffold,42,zero,23,C,-0.021146683022379875
+oxindole-control,scaffold,42,zero,24,C,-0.004675877746194601
+oxindole-control,scaffold,42,zero,25,Cl,0.4115968942642212
+oxindole-control,scaffold,42,zero,26,C,0.14160655438899994
+oxindole-control,scaffold,42,zero,27,C,0.11632668972015381
+oxindole-control,scaffold,42,zero,28,C,0.06457977741956711
+oxindole-control,scaffold,42,zero,29,C,0.05312041565775871
+oxindole-control,scaffold,42,zero,30,C,0.07211491465568542
+oxindole-control,scaffold,42,zero,31,C,0.19312019646167755
+oxindole-control,scaffold,42,zero,32,C,0.25892335176467896
+oxindole-control,scaffold,42,zero,33,C,0.1927693486213684
+oxindole-control,scaffold,42,zero,34,C,0.0717899277806282
+oxindole-control,scaffold,42,zero,35,C,-0.03776488080620766
+oxindole-control,scaffold,42,zero,36,C,0.01308971457183361
+oxindole-control,scaffold,42,zero,37,C,0.03748767822980881
+oxindole-control,scaffold,42,zero,38,C,-0.01246761903166771
+Br-8,scaffold,42,train-mean,0,O,0.11820626258850098
+Br-8,scaffold,42,train-mean,1,C,0.19200399518013
+Br-8,scaffold,42,train-mean,2,N,0.2943628430366516
+Br-8,scaffold,42,train-mean,3,N,-0.023143725469708443
+Br-8,scaffold,42,train-mean,4,C,0.12631727755069733
+Br-8,scaffold,42,train-mean,5,C,0.028979675844311714
+Br-8,scaffold,42,train-mean,6,O,0.22572314739227295
+Br-8,scaffold,42,train-mean,7,N,-0.07537760585546494
+Br-8,scaffold,42,train-mean,8,C,-0.14460410177707672
+Br-8,scaffold,42,train-mean,9,C,-0.03188806399703026
+Br-8,scaffold,42,train-mean,10,C,0.12178860604763031
+Br-8,scaffold,42,train-mean,11,N,0.02697760798037052
+Br-8,scaffold,42,train-mean,12,C,0.009649294428527355
+Br-8,scaffold,42,train-mean,13,C,0.0385010801255703
+Br-8,scaffold,42,train-mean,14,C,0.07587786763906479
+Br-8,scaffold,42,train-mean,15,C,0.008505409583449364
+Br-8,scaffold,42,train-mean,16,F,0.14315594732761383
+Br-8,scaffold,42,train-mean,17,C,0.048818204551935196
+Br-8,scaffold,42,train-mean,18,Cl,0.26152798533439636
+Br-8,scaffold,42,train-mean,19,C,0.01993430219590664
+Br-8,scaffold,42,train-mean,20,N,-0.056506674736738205
+Br-8,scaffold,42,train-mean,21,N,-0.015203327871859074
+Br-8,scaffold,42,train-mean,22,C,0.006597439292818308
+Br-8,scaffold,42,train-mean,23,C,0.07396788150072098
+Br-8,scaffold,42,train-mean,24,C,0.09615384042263031
+Br-8,scaffold,42,train-mean,25,C,-0.0336822085082531
+Br-8,scaffold,42,train-mean,26,Br,0.6383200883865356
+Br-8,scaffold,42,train-mean,27,C,0.07507918030023575
+Br-8,scaffold,42,train-mean,28,C,-0.0043378788977861404
+Br-8,scaffold,42,train-mean,29,C,-0.0327073372900486
+Br-8,scaffold,42,train-mean,30,C,0.08921387791633606
+Br-8,scaffold,42,train-mean,31,C,0.1327333152294159
+Br-8,scaffold,42,train-mean,32,N,-0.054470244795084
+Br-8,scaffold,42,train-mean,33,C,0.12792882323265076
+Br-8,scaffold,42,train-mean,34,C,0.08444489538669586
+Br-9,scaffold,42,train-mean,0,O,0.12101477384567261
+Br-9,scaffold,42,train-mean,1,C,0.21089498698711395
+Br-9,scaffold,42,train-mean,2,N,0.2525862455368042
+Br-9,scaffold,42,train-mean,3,N,-0.044732145965099335
+Br-9,scaffold,42,train-mean,4,C,0.1435241550207138
+Br-9,scaffold,42,train-mean,5,C,0.03633686900138855
+Br-9,scaffold,42,train-mean,6,O,0.23647749423980713
+Br-9,scaffold,42,train-mean,7,N,-0.11990689486265182
+Br-9,scaffold,42,train-mean,8,C,-0.15590211749076843
+Br-9,scaffold,42,train-mean,9,C,-0.03559473156929016
+Br-9,scaffold,42,train-mean,10,C,0.1337708979845047
+Br-9,scaffold,42,train-mean,11,N,-0.0006172732682898641
+Br-9,scaffold,42,train-mean,12,C,0.019086865708231926
+Br-9,scaffold,42,train-mean,13,C,0.05202898010611534
+Br-9,scaffold,42,train-mean,14,C,0.09032705426216125
+Br-9,scaffold,42,train-mean,15,C,-0.008028361015021801
+Br-9,scaffold,42,train-mean,16,F,0.04959630221128464
+Br-9,scaffold,42,train-mean,17,C,0.016764001920819283
+Br-9,scaffold,42,train-mean,18,F,0.1765393316745758
+Br-9,scaffold,42,train-mean,19,C,-0.008952259086072445
+Br-9,scaffold,42,train-mean,20,N,-0.10024157911539078
+Br-9,scaffold,42,train-mean,21,N,-0.05092553049325943
+Br-9,scaffold,42,train-mean,22,C,0.004547786433249712
+Br-9,scaffold,42,train-mean,23,C,0.06914599239826202
+Br-9,scaffold,42,train-mean,24,C,0.10292170196771622
+Br-9,scaffold,42,train-mean,25,C,0.007523495703935623
+Br-9,scaffold,42,train-mean,26,Br,0.7844843864440918
+Br-9,scaffold,42,train-mean,27,C,0.08069149404764175
+Br-9,scaffold,42,train-mean,28,C,0.002049247268587351
+Br-9,scaffold,42,train-mean,29,C,-0.026246828958392143
+Br-9,scaffold,42,train-mean,30,C,0.08605468273162842
+Br-9,scaffold,42,train-mean,31,C,0.1310196965932846
+Br-9,scaffold,42,train-mean,32,N,-0.025556525215506554
+Br-9,scaffold,42,train-mean,33,C,0.12437796592712402
+Br-9,scaffold,42,train-mean,34,C,0.07939054071903229
+Br-1,scaffold,42,train-mean,0,C,0.21915565431118011
+Br-1,scaffold,42,train-mean,1,C,0.08068694174289703
+Br-1,scaffold,42,train-mean,2,C,-0.02321516163647175
+Br-1,scaffold,42,train-mean,3,N,-0.7191470861434937
+Br-1,scaffold,42,train-mean,4,C,0.04087691754102707
+Br-1,scaffold,42,train-mean,5,O,0.17303787171840668
+Br-1,scaffold,42,train-mean,6,C,0.1855425089597702
+Br-1,scaffold,42,train-mean,7,O,0.029899243265390396
+Br-1,scaffold,42,train-mean,8,C,-0.050441812723875046
+Br-1,scaffold,42,train-mean,9,C,0.02212761715054512
+Br-1,scaffold,42,train-mean,10,C,-0.10558927804231644
+Br-1,scaffold,42,train-mean,11,Br,0.616036593914032
+Br-1,scaffold,42,train-mean,12,C,0.14583951234817505
+Br-1,scaffold,42,train-mean,13,C,0.08834108710289001
+Br-1,scaffold,42,train-mean,14,C,-0.016856081783771515
+Start 0 (B-series),scaffold,42,train-mean,0,N,0.9099894165992737
+Start 0 (B-series),scaffold,42,train-mean,1,N,1.36244797706604
+Start 0 (B-series),scaffold,42,train-mean,2,C,-0.17697738111019135
+Start 0 (B-series),scaffold,42,train-mean,3,O,0.06973373144865036
+Start 0 (B-series),scaffold,42,train-mean,4,C,0.07048902660608292
+Start 0 (B-series),scaffold,42,train-mean,5,C,-0.03309410810470581
+Start 0 (B-series),scaffold,42,train-mean,6,N,-0.17101818323135376
+Start 0 (B-series),scaffold,42,train-mean,7,N,-0.2958700954914093
+Start 0 (B-series),scaffold,42,train-mean,8,C,0.026314640417695045
+Start 0 (B-series),scaffold,42,train-mean,9,C,-0.006129791960120201
+Start 0 (B-series),scaffold,42,train-mean,10,O,0.6108283400535583
+Start 0 (B-series),scaffold,42,train-mean,11,C,0.03488169237971306
+Start 0 (B-series),scaffold,42,train-mean,12,C,0.07824225723743439
+Start 0 (B-series),scaffold,42,train-mean,13,C,0.11707190424203873
+Start 0 (B-series),scaffold,42,train-mean,14,C,0.022014645859599113
+Start 0 (B-series),scaffold,42,train-mean,15,Br,0.18860241770744324
+Start 0 (B-series),scaffold,42,train-mean,16,C,0.11864253133535385
+Start 0 (B-series),scaffold,42,train-mean,17,C,0.07980906218290329
+Start 0 (B-series),scaffold,42,train-mean,18,N,0.2564694583415985
+Start 0 (B-series),scaffold,42,train-mean,19,C,0.16247889399528503
+Start 0 (B-series),scaffold,42,train-mean,20,C,0.04596702381968498
+Start 0 (B-series),scaffold,42,train-mean,21,C,0.17130210995674133
+Start 0 (B-series),scaffold,42,train-mean,22,C,0.23814332485198975
+Start 0 (B-series),scaffold,42,train-mean,23,C,0.16024336218833923
+Start 0 (B-series),scaffold,42,train-mean,24,C,0.0348878912627697
+Start 0 (B-series),scaffold,42,train-mean,25,C,0.044106241315603256
+Start 0 (B-series),scaffold,42,train-mean,26,S,0.10060196369886398
+B4,scaffold,42,train-mean,0,O,-0.1383059173822403
+B4,scaffold,42,train-mean,1,C,-0.006386113353073597
+B4,scaffold,42,train-mean,2,C,0.029666638001799583
+B4,scaffold,42,train-mean,3,C,0.03288263455033302
+B4,scaffold,42,train-mean,4,N,0.2651492953300476
+B4,scaffold,42,train-mean,5,N,0.3424035310745239
+B4,scaffold,42,train-mean,6,C,0.04213010519742966
+B4,scaffold,42,train-mean,7,C,0.05491204559803009
+B4,scaffold,42,train-mean,8,O,0.5188475251197815
+B4,scaffold,42,train-mean,9,C,0.002293526893481612
+B4,scaffold,42,train-mean,10,C,0.03928478807210922
+B4,scaffold,42,train-mean,11,C,0.07305783778429031
+B4,scaffold,42,train-mean,12,C,-0.049486223608255386
+B4,scaffold,42,train-mean,13,Br,0.3497048318386078
+B4,scaffold,42,train-mean,14,C,0.07212235778570175
+B4,scaffold,42,train-mean,15,C,0.038346413522958755
+B4,scaffold,42,train-mean,16,N,0.22229816019535065
+B4,scaffold,42,train-mean,17,C,-0.008234534412622452
+B4,scaffold,42,train-mean,18,C,-0.0014905272983014584
+B4,scaffold,42,train-mean,19,C,0.11638475954532623
+B4,scaffold,42,train-mean,20,C,0.16301505267620087
+B4,scaffold,42,train-mean,21,C,0.11464900523424149
+B4,scaffold,42,train-mean,22,C,-0.0032105802092701197
+B4,scaffold,42,train-mean,23,C,0.21856091916561127
+B4,scaffold,42,train-mean,24,S,-0.17652861773967743
+B4,scaffold,42,train-mean,25,N,-0.006324576213955879
+B4,scaffold,42,train-mean,26,C,0.35641759634017944
+B4,scaffold,42,train-mean,27,C,0.056408271193504333
+B4,scaffold,42,train-mean,28,C,-0.010000715032219887
+B4,scaffold,42,train-mean,29,C,-0.06048500910401344
+B4,scaffold,42,train-mean,30,C,-0.0081076230853796
+B4,scaffold,42,train-mean,31,C,0.05831596627831459
+oxindole-control,scaffold,42,train-mean,0,C,0.47696858644485474
+oxindole-control,scaffold,42,train-mean,1,C,0.16477523744106293
+oxindole-control,scaffold,42,train-mean,2,N,0.26408323645591736
+oxindole-control,scaffold,42,train-mean,3,C,-0.026296021416783333
+oxindole-control,scaffold,42,train-mean,4,C,0.023660117760300636
+oxindole-control,scaffold,42,train-mean,5,N,-0.2380514144897461
+oxindole-control,scaffold,42,train-mean,6,C,0.636881411075592
+oxindole-control,scaffold,42,train-mean,7,C,0.2453782856464386
+oxindole-control,scaffold,42,train-mean,8,C,0.18707264959812164
+oxindole-control,scaffold,42,train-mean,9,O,0.08254598081111908
+oxindole-control,scaffold,42,train-mean,10,N,-0.013316566124558449
+oxindole-control,scaffold,42,train-mean,11,C,-0.0210584606975317
+oxindole-control,scaffold,42,train-mean,12,C,-0.0022852339316159487
+oxindole-control,scaffold,42,train-mean,13,C,0.01434176042675972
+oxindole-control,scaffold,42,train-mean,14,C,-0.016932586207985878
+oxindole-control,scaffold,42,train-mean,15,C,-0.0050428989343345165
+oxindole-control,scaffold,42,train-mean,16,N,0.20981478691101074
+oxindole-control,scaffold,42,train-mean,17,C,0.0409131720662117
+oxindole-control,scaffold,42,train-mean,18,C,0.10401013493537903
+oxindole-control,scaffold,42,train-mean,19,C,0.20810967683792114
+oxindole-control,scaffold,42,train-mean,20,O,0.23479527235031128
+oxindole-control,scaffold,42,train-mean,21,N,1.7221914529800415
+oxindole-control,scaffold,42,train-mean,22,C,-0.01391324121505022
+oxindole-control,scaffold,42,train-mean,23,C,0.004718388896435499
+oxindole-control,scaffold,42,train-mean,24,C,0.011555478908121586
+oxindole-control,scaffold,42,train-mean,25,Cl,0.5455246567726135
+oxindole-control,scaffold,42,train-mean,26,C,0.07918331772089005
+oxindole-control,scaffold,42,train-mean,27,C,0.054946426302194595
+oxindole-control,scaffold,42,train-mean,28,C,0.06717947125434875
+oxindole-control,scaffold,42,train-mean,29,C,-0.011072558350861073
+oxindole-control,scaffold,42,train-mean,30,C,0.030384792014956474
+oxindole-control,scaffold,42,train-mean,31,C,0.08250226825475693
+oxindole-control,scaffold,42,train-mean,32,C,0.12316829711198807
+oxindole-control,scaffold,42,train-mean,33,C,0.07972709834575653
+oxindole-control,scaffold,42,train-mean,34,C,0.027605421841144562
+oxindole-control,scaffold,42,train-mean,35,C,-0.0164180975407362
+oxindole-control,scaffold,42,train-mean,36,C,0.014856547117233276
+oxindole-control,scaffold,42,train-mean,37,C,0.02383606508374214
+oxindole-control,scaffold,42,train-mean,38,C,-0.02625751495361328
+Br-8,scaffold,79,zero,0,O,0.03700072690844536
+Br-8,scaffold,79,zero,1,C,0.08641938120126724
+Br-8,scaffold,79,zero,2,N,0.5086111426353455
+Br-8,scaffold,79,zero,3,N,0.04114587977528572
+Br-8,scaffold,79,zero,4,C,0.29155731201171875
+Br-8,scaffold,79,zero,5,C,0.1881938874721527
+Br-8,scaffold,79,zero,6,O,0.009565357118844986
+Br-8,scaffold,79,zero,7,N,0.11163810640573502
+Br-8,scaffold,79,zero,8,C,-0.27278971672058105
+Br-8,scaffold,79,zero,9,C,-0.04447249323129654
+Br-8,scaffold,79,zero,10,C,0.01547187939286232
+Br-8,scaffold,79,zero,11,N,-0.10036955028772354
+Br-8,scaffold,79,zero,12,C,-0.03901916742324829
+Br-8,scaffold,79,zero,13,C,0.04546404257416725
+Br-8,scaffold,79,zero,14,C,0.07949389517307281
+Br-8,scaffold,79,zero,15,C,0.05031074211001396
+Br-8,scaffold,79,zero,16,F,0.5663538575172424
+Br-8,scaffold,79,zero,17,C,0.05434519797563553
+Br-8,scaffold,79,zero,18,Cl,-0.20309995114803314
+Br-8,scaffold,79,zero,19,C,0.03278448432683945
+Br-8,scaffold,79,zero,20,N,-0.17040538787841797
+Br-8,scaffold,79,zero,21,N,-0.5194705128669739
+Br-8,scaffold,79,zero,22,C,0.12022970616817474
+Br-8,scaffold,79,zero,23,C,0.07225718349218369
+Br-8,scaffold,79,zero,24,C,0.09000670909881592
+Br-8,scaffold,79,zero,25,C,-0.0032973892521113157
+Br-8,scaffold,79,zero,26,Br,0.39015015959739685
+Br-8,scaffold,79,zero,27,C,0.05422716587781906
+Br-8,scaffold,79,zero,28,C,0.17027536034584045
+Br-8,scaffold,79,zero,29,C,-0.01895902305841446
+Br-8,scaffold,79,zero,30,C,0.05079947039484978
+Br-8,scaffold,79,zero,31,C,0.13164345920085907
+Br-8,scaffold,79,zero,32,N,0.09690649062395096
+Br-8,scaffold,79,zero,33,C,0.1361272782087326
+Br-8,scaffold,79,zero,34,C,0.05519868806004524
+Br-9,scaffold,79,zero,0,O,0.03821153566241264
+Br-9,scaffold,79,zero,1,C,0.11989814788103104
+Br-9,scaffold,79,zero,2,N,0.47343119978904724
+Br-9,scaffold,79,zero,3,N,0.04885192587971687
+Br-9,scaffold,79,zero,4,C,0.29402026534080505
+Br-9,scaffold,79,zero,5,C,0.2033996284008026
+Br-9,scaffold,79,zero,6,O,0.03126375377178192
+Br-9,scaffold,79,zero,7,N,0.10742580890655518
+Br-9,scaffold,79,zero,8,C,-0.2696087956428528
+Br-9,scaffold,79,zero,9,C,-0.029682179912924767
+Br-9,scaffold,79,zero,10,C,0.008269177749752998
+Br-9,scaffold,79,zero,11,N,-0.09291940927505493
+Br-9,scaffold,79,zero,12,C,-0.05496358498930931
+Br-9,scaffold,79,zero,13,C,0.041020140051841736
+Br-9,scaffold,79,zero,14,C,0.06204579770565033
+Br-9,scaffold,79,zero,15,C,0.033874932676553726
+Br-9,scaffold,79,zero,16,F,0.0972181037068367
+Br-9,scaffold,79,zero,17,C,0.08860186487436295
+Br-9,scaffold,79,zero,18,F,0.4293396770954132
+Br-9,scaffold,79,zero,19,C,0.04052634537220001
+Br-9,scaffold,79,zero,20,N,-0.166549414396286
+Br-9,scaffold,79,zero,21,N,-0.5278873443603516
+Br-9,scaffold,79,zero,22,C,0.12698780000209808
+Br-9,scaffold,79,zero,23,C,0.07428755611181259
+Br-9,scaffold,79,zero,24,C,0.11054307967424393
+Br-9,scaffold,79,zero,25,C,-0.03117900900542736
+Br-9,scaffold,79,zero,26,Br,0.16115155816078186
+Br-9,scaffold,79,zero,27,C,0.07129639387130737
+Br-9,scaffold,79,zero,28,C,0.16842994093894958
+Br-9,scaffold,79,zero,29,C,-0.01681198552250862
+Br-9,scaffold,79,zero,30,C,0.04544918239116669
+Br-9,scaffold,79,zero,31,C,0.1335524618625641
+Br-9,scaffold,79,zero,32,N,0.08434706926345825
+Br-9,scaffold,79,zero,33,C,0.13345830142498016
+Br-9,scaffold,79,zero,34,C,0.045343849807977676
+Br-1,scaffold,79,zero,0,C,0.061029862612485886
+Br-1,scaffold,79,zero,1,C,-0.11756279319524765
+Br-1,scaffold,79,zero,2,C,-0.09444358944892883
+Br-1,scaffold,79,zero,3,N,0.2001591920852661
+Br-1,scaffold,79,zero,4,C,0.2535995543003082
+Br-1,scaffold,79,zero,5,O,0.06405170261859894
+Br-1,scaffold,79,zero,6,C,0.1948419213294983
+Br-1,scaffold,79,zero,7,O,-0.05950513854622841
+Br-1,scaffold,79,zero,8,C,0.3552776575088501
+Br-1,scaffold,79,zero,9,C,0.014417346566915512
+Br-1,scaffold,79,zero,10,C,-0.03184538707137108
+Br-1,scaffold,79,zero,11,Br,0.434733510017395
+Br-1,scaffold,79,zero,12,C,0.11097010225057602
+Br-1,scaffold,79,zero,13,C,0.09111206978559494
+Br-1,scaffold,79,zero,14,C,0.04171298071742058
+Start 0 (B-series),scaffold,79,zero,0,N,0.47548937797546387
+Start 0 (B-series),scaffold,79,zero,1,N,0.2392495572566986
+Start 0 (B-series),scaffold,79,zero,2,C,-0.019433116540312767
+Start 0 (B-series),scaffold,79,zero,3,O,0.025474587455391884
+Start 0 (B-series),scaffold,79,zero,4,C,0.00900536123663187
+Start 0 (B-series),scaffold,79,zero,5,C,-0.14601749181747437
+Start 0 (B-series),scaffold,79,zero,6,N,0.031097883358597755
+Start 0 (B-series),scaffold,79,zero,7,N,-0.024441532790660858
+Start 0 (B-series),scaffold,79,zero,8,C,0.061847396194934845
+Start 0 (B-series),scaffold,79,zero,9,C,-0.05891513451933861
+Start 0 (B-series),scaffold,79,zero,10,O,0.08405214548110962
+Start 0 (B-series),scaffold,79,zero,11,C,0.05150299519300461
+Start 0 (B-series),scaffold,79,zero,12,C,0.030632037669420242
+Start 0 (B-series),scaffold,79,zero,13,C,0.07163486629724503
+Start 0 (B-series),scaffold,79,zero,14,C,0.01493624784052372
+Start 0 (B-series),scaffold,79,zero,15,Br,-0.25840482115745544
+Start 0 (B-series),scaffold,79,zero,16,C,0.06972910463809967
+Start 0 (B-series),scaffold,79,zero,17,C,0.028737880289554596
+Start 0 (B-series),scaffold,79,zero,18,N,0.17672808468341827
+Start 0 (B-series),scaffold,79,zero,19,C,0.29273584485054016
+Start 0 (B-series),scaffold,79,zero,20,C,0.17256993055343628
+Start 0 (B-series),scaffold,79,zero,21,C,0.2331899106502533
+Start 0 (B-series),scaffold,79,zero,22,C,0.2567615509033203
+Start 0 (B-series),scaffold,79,zero,23,C,0.23267023265361786
+Start 0 (B-series),scaffold,79,zero,24,C,0.17203660309314728
+Start 0 (B-series),scaffold,79,zero,25,C,0.2945851981639862
+Start 0 (B-series),scaffold,79,zero,26,S,-0.02242598682641983
+B4,scaffold,79,zero,0,O,0.042446523904800415
+B4,scaffold,79,zero,1,C,-0.14369285106658936
+B4,scaffold,79,zero,2,C,-0.05198453366756439
+B4,scaffold,79,zero,3,C,-0.06717238575220108
+B4,scaffold,79,zero,4,N,0.18783655762672424
+B4,scaffold,79,zero,5,N,0.056218478828668594
+B4,scaffold,79,zero,6,C,0.09538161754608154
+B4,scaffold,79,zero,7,C,0.04778975620865822
+B4,scaffold,79,zero,8,O,0.14808589220046997
+B4,scaffold,79,zero,9,C,0.03424220532178879
+B4,scaffold,79,zero,10,C,0.007591359782963991
+B4,scaffold,79,zero,11,C,0.03067600727081299
+B4,scaffold,79,zero,12,C,-0.0025701208505779505
+B4,scaffold,79,zero,13,Br,-0.14690692722797394
+B4,scaffold,79,zero,14,C,0.030629198998212814
+B4,scaffold,79,zero,15,C,0.007555474527180195
+B4,scaffold,79,zero,16,N,0.26815032958984375
+B4,scaffold,79,zero,17,C,0.23070459067821503
+B4,scaffold,79,zero,18,C,0.11491678655147552
+B4,scaffold,79,zero,19,C,0.15204213559627533
+B4,scaffold,79,zero,20,C,0.15772956609725952
+B4,scaffold,79,zero,21,C,0.15167991816997528
+B4,scaffold,79,zero,22,C,0.11454406380653381
+B4,scaffold,79,zero,23,C,0.18337437510490417
+B4,scaffold,79,zero,24,S,-0.06394750624895096
+B4,scaffold,79,zero,25,N,0.18746213614940643
+B4,scaffold,79,zero,26,C,0.08776432275772095
+B4,scaffold,79,zero,27,C,0.01774720661342144
+B4,scaffold,79,zero,28,C,0.07415535300970078
+B4,scaffold,79,zero,29,C,0.09568492323160172
+B4,scaffold,79,zero,30,C,0.07446914166212082
+B4,scaffold,79,zero,31,C,0.018080204725265503
+oxindole-control,scaffold,79,zero,0,C,0.1953309327363968
+oxindole-control,scaffold,79,zero,1,C,0.056883055716753006
+oxindole-control,scaffold,79,zero,2,N,0.2529792785644531
+oxindole-control,scaffold,79,zero,3,C,0.002885017078369856
+oxindole-control,scaffold,79,zero,4,C,-0.023248760029673576
+oxindole-control,scaffold,79,zero,5,N,-0.009192238561809063
+oxindole-control,scaffold,79,zero,6,C,0.19955629110336304
+oxindole-control,scaffold,79,zero,7,C,-0.013728913851082325
+oxindole-control,scaffold,79,zero,8,C,0.028018033131957054
+oxindole-control,scaffold,79,zero,9,O,0.04476114735007286
+oxindole-control,scaffold,79,zero,10,N,0.0024899207055568695
+oxindole-control,scaffold,79,zero,11,C,-0.0951748937368393
+oxindole-control,scaffold,79,zero,12,C,0.02310284413397312
+oxindole-control,scaffold,79,zero,13,C,0.05774668976664543
+oxindole-control,scaffold,79,zero,14,C,0.0757448822259903
+oxindole-control,scaffold,79,zero,15,C,0.025735419243574142
+oxindole-control,scaffold,79,zero,16,N,-0.1341346949338913
+oxindole-control,scaffold,79,zero,17,C,0.05434384196996689
+oxindole-control,scaffold,79,zero,18,C,0.3088372051715851
+oxindole-control,scaffold,79,zero,19,C,0.39606040716171265
+oxindole-control,scaffold,79,zero,20,O,0.10123026371002197
+oxindole-control,scaffold,79,zero,21,N,1.2540498971939087
+oxindole-control,scaffold,79,zero,22,C,0.060322463512420654
+oxindole-control,scaffold,79,zero,23,C,0.10671256482601166
+oxindole-control,scaffold,79,zero,24,C,0.054572999477386475
+oxindole-control,scaffold,79,zero,25,Cl,0.42304372787475586
+oxindole-control,scaffold,79,zero,26,C,0.1878627985715866
+oxindole-control,scaffold,79,zero,27,C,0.14940758049488068
+oxindole-control,scaffold,79,zero,28,C,0.45622801780700684
+oxindole-control,scaffold,79,zero,29,C,0.029328759759664536
+oxindole-control,scaffold,79,zero,30,C,0.09093383699655533
+oxindole-control,scaffold,79,zero,31,C,0.14536833763122559
+oxindole-control,scaffold,79,zero,32,C,0.17565837502479553
+oxindole-control,scaffold,79,zero,33,C,0.14240191876888275
+oxindole-control,scaffold,79,zero,34,C,0.08795738965272903
+oxindole-control,scaffold,79,zero,35,C,0.0748940259218216
+oxindole-control,scaffold,79,zero,36,C,0.056887637823820114
+oxindole-control,scaffold,79,zero,37,C,-0.023697838187217712
+oxindole-control,scaffold,79,zero,38,C,0.0024817860685288906
+Br-8,scaffold,79,train-mean,0,O,0.04490496590733528
+Br-8,scaffold,79,train-mean,1,C,-0.03354501351714134
+Br-8,scaffold,79,train-mean,2,N,1.0802185535430908
+Br-8,scaffold,79,train-mean,3,N,-0.03506268188357353
+Br-8,scaffold,79,train-mean,4,C,0.30057886242866516
+Br-8,scaffold,79,train-mean,5,C,0.20923954248428345
+Br-8,scaffold,79,train-mean,6,O,0.05607164651155472
+Br-8,scaffold,79,train-mean,7,N,0.23654326796531677
+Br-8,scaffold,79,train-mean,8,C,-0.20687001943588257
+Br-8,scaffold,79,train-mean,9,C,-0.04856497421860695
+Br-8,scaffold,79,train-mean,10,C,-0.00967123918235302
+Br-8,scaffold,79,train-mean,11,N,-0.04017500951886177
+Br-8,scaffold,79,train-mean,12,C,0.025027554482221603
+Br-8,scaffold,79,train-mean,13,C,0.0121393958106637
+Br-8,scaffold,79,train-mean,14,C,0.03430071473121643
+Br-8,scaffold,79,train-mean,15,C,0.006974903400987387
+Br-8,scaffold,79,train-mean,16,F,0.5222681164741516
+Br-8,scaffold,79,train-mean,17,C,0.011698630638420582
+Br-8,scaffold,79,train-mean,18,Cl,-0.1592172533273697
+Br-8,scaffold,79,train-mean,19,C,0.006872698199003935
+Br-8,scaffold,79,train-mean,20,N,-0.10274311155080795
+Br-8,scaffold,79,train-mean,21,N,-0.4353403151035309
+Br-8,scaffold,79,train-mean,22,C,0.06560671329498291
+Br-8,scaffold,79,train-mean,23,C,0.03299348056316376
+Br-8,scaffold,79,train-mean,24,C,0.034924380481243134
+Br-8,scaffold,79,train-mean,25,C,-0.012530450709164143
+Br-8,scaffold,79,train-mean,26,Br,0.22537590563297272
+Br-8,scaffold,79,train-mean,27,C,0.03292606770992279
+Br-8,scaffold,79,train-mean,28,C,0.20675644278526306
+Br-8,scaffold,79,train-mean,29,C,-0.08253215998411179
+Br-8,scaffold,79,train-mean,30,C,-0.006587686948478222
+Br-8,scaffold,79,train-mean,31,C,0.07884998619556427
+Br-8,scaffold,79,train-mean,32,N,0.09510421752929688
+Br-8,scaffold,79,train-mean,33,C,0.07622384279966354
+Br-8,scaffold,79,train-mean,34,C,-0.009168731980025768
+Br-9,scaffold,79,train-mean,0,O,0.038926977664232254
+Br-9,scaffold,79,train-mean,1,C,0.04397859051823616
+Br-9,scaffold,79,train-mean,2,N,0.983452320098877
+Br-9,scaffold,79,train-mean,3,N,-0.04955936223268509
+Br-9,scaffold,79,train-mean,4,C,0.3199692666530609
+Br-9,scaffold,79,train-mean,5,C,0.2437961995601654
+Br-9,scaffold,79,train-mean,6,O,0.08925756067037582
+Br-9,scaffold,79,train-mean,7,N,0.23471666872501373
+Br-9,scaffold,79,train-mean,8,C,-0.1923220008611679
+Br-9,scaffold,79,train-mean,9,C,-0.04102010279893875
+Br-9,scaffold,79,train-mean,10,C,-0.013995406217873096
+Br-9,scaffold,79,train-mean,11,N,-0.04729587584733963
+Br-9,scaffold,79,train-mean,12,C,0.025058066472411156
+Br-9,scaffold,79,train-mean,13,C,-0.014846152625977993
+Br-9,scaffold,79,train-mean,14,C,0.01898687519133091
+Br-9,scaffold,79,train-mean,15,C,-0.02056814916431904
+Br-9,scaffold,79,train-mean,16,F,0.22085416316986084
+Br-9,scaffold,79,train-mean,17,C,0.03495140001177788
+Br-9,scaffold,79,train-mean,18,F,0.32236650586128235
+Br-9,scaffold,79,train-mean,19,C,0.012357506901025772
+Br-9,scaffold,79,train-mean,20,N,-0.10440637171268463
+Br-9,scaffold,79,train-mean,21,N,-0.45996513962745667
+Br-9,scaffold,79,train-mean,22,C,0.07178007066249847
+Br-9,scaffold,79,train-mean,23,C,0.03568233177065849
+Br-9,scaffold,79,train-mean,24,C,0.05638128146529198
+Br-9,scaffold,79,train-mean,25,C,-0.03731187433004379
+Br-9,scaffold,79,train-mean,26,Br,0.0048533217050135136
+Br-9,scaffold,79,train-mean,27,C,0.04836602136492729
+Br-9,scaffold,79,train-mean,28,C,0.21610775589942932
+Br-9,scaffold,79,train-mean,29,C,-0.07200402766466141
+Br-9,scaffold,79,train-mean,30,C,-0.016105039045214653
+Br-9,scaffold,79,train-mean,31,C,0.08560610562562943
+Br-9,scaffold,79,train-mean,32,N,0.08411992341279984
+Br-9,scaffold,79,train-mean,33,C,0.08422157913446426
+Br-9,scaffold,79,train-mean,34,C,-0.01736823096871376
+Br-1,scaffold,79,train-mean,0,C,0.21562232077121735
+Br-1,scaffold,79,train-mean,1,C,-0.11543910205364227
+Br-1,scaffold,79,train-mean,2,C,-0.08040732890367508
+Br-1,scaffold,79,train-mean,3,N,0.24399273097515106
+Br-1,scaffold,79,train-mean,4,C,0.19896948337554932
+Br-1,scaffold,79,train-mean,5,O,0.13769184052944183
+Br-1,scaffold,79,train-mean,6,C,0.17127832770347595
+Br-1,scaffold,79,train-mean,7,O,-0.0798402726650238
+Br-1,scaffold,79,train-mean,8,C,0.32413825392723083
+Br-1,scaffold,79,train-mean,9,C,-0.08187977969646454
+Br-1,scaffold,79,train-mean,10,C,-0.047477491199970245
+Br-1,scaffold,79,train-mean,11,Br,0.678265392780304
+Br-1,scaffold,79,train-mean,12,C,0.055352918803691864
+Br-1,scaffold,79,train-mean,13,C,0.039747580885887146
+Br-1,scaffold,79,train-mean,14,C,0.004221497103571892
+Start 0 (B-series),scaffold,79,train-mean,0,N,0.778347909450531
+Start 0 (B-series),scaffold,79,train-mean,1,N,0.705732524394989
+Start 0 (B-series),scaffold,79,train-mean,2,C,-0.009113974869251251
+Start 0 (B-series),scaffold,79,train-mean,3,O,0.04313898831605911
+Start 0 (B-series),scaffold,79,train-mean,4,C,0.06233268231153488
+Start 0 (B-series),scaffold,79,train-mean,5,C,-0.15419113636016846
+Start 0 (B-series),scaffold,79,train-mean,6,N,0.02420485019683838
+Start 0 (B-series),scaffold,79,train-mean,7,N,-0.12340062111616135
+Start 0 (B-series),scaffold,79,train-mean,8,C,-0.006887960247695446
+Start 0 (B-series),scaffold,79,train-mean,9,C,-0.0948578342795372
+Start 0 (B-series),scaffold,79,train-mean,10,O,0.08353420346975327
+Start 0 (B-series),scaffold,79,train-mean,11,C,0.03411797061562538
+Start 0 (B-series),scaffold,79,train-mean,12,C,-0.012137300334870815
+Start 0 (B-series),scaffold,79,train-mean,13,C,0.029605448246002197
+Start 0 (B-series),scaffold,79,train-mean,14,C,0.028793640434741974
+Start 0 (B-series),scaffold,79,train-mean,15,Br,-0.27184903621673584
+Start 0 (B-series),scaffold,79,train-mean,16,C,0.030812948942184448
+Start 0 (B-series),scaffold,79,train-mean,17,C,-0.010947114787995815
+Start 0 (B-series),scaffold,79,train-mean,18,N,0.129225954413414
+Start 0 (B-series),scaffold,79,train-mean,19,C,0.21095211803913116
+Start 0 (B-series),scaffold,79,train-mean,20,C,0.1264575570821762
+Start 0 (B-series),scaffold,79,train-mean,21,C,0.19252382218837738
+Start 0 (B-series),scaffold,79,train-mean,22,C,0.22002044320106506
+Start 0 (B-series),scaffold,79,train-mean,23,C,0.191839799284935
+Start 0 (B-series),scaffold,79,train-mean,24,C,0.1257798820734024
+Start 0 (B-series),scaffold,79,train-mean,25,C,0.3540249466896057
+Start 0 (B-series),scaffold,79,train-mean,26,S,-0.10192950814962387
+B4,scaffold,79,train-mean,0,O,0.09429625421762466
+B4,scaffold,79,train-mean,1,C,-0.1085604578256607
+B4,scaffold,79,train-mean,2,C,-0.0018629470141604543
+B4,scaffold,79,train-mean,3,C,-0.04896783083677292
+B4,scaffold,79,train-mean,4,N,0.20112764835357666
+B4,scaffold,79,train-mean,5,N,0.06822045892477036
+B4,scaffold,79,train-mean,6,C,0.029030639678239822
+B4,scaffold,79,train-mean,7,C,0.01812880113720894
+B4,scaffold,79,train-mean,8,O,0.12984181940555573
+B4,scaffold,79,train-mean,9,C,0.025456763803958893
+B4,scaffold,79,train-mean,10,C,-0.018591640517115593
+B4,scaffold,79,train-mean,11,C,0.005076938774436712
+B4,scaffold,79,train-mean,12,C,-0.003997100982815027
+B4,scaffold,79,train-mean,13,Br,0.07765977829694748
+B4,scaffold,79,train-mean,14,C,0.004900154657661915
+B4,scaffold,79,train-mean,15,C,-0.018765483051538467
+B4,scaffold,79,train-mean,16,N,0.23633846640586853
+B4,scaffold,79,train-mean,17,C,0.16304220259189606
+B4,scaffold,79,train-mean,18,C,0.0806322917342186
+B4,scaffold,79,train-mean,19,C,0.13283374905586243
+B4,scaffold,79,train-mean,20,C,0.1549653708934784
+B4,scaffold,79,train-mean,21,C,0.13432510197162628
+B4,scaffold,79,train-mean,22,C,0.08211925625801086
+B4,scaffold,79,train-mean,23,C,0.2183169424533844
+B4,scaffold,79,train-mean,24,S,-0.1594775915145874
+B4,scaffold,79,train-mean,25,N,0.255215585231781
+B4,scaffold,79,train-mean,26,C,0.06285985559225082
+B4,scaffold,79,train-mean,27,C,0.032873135060071945
+B4,scaffold,79,train-mean,28,C,0.09993597865104675
+B4,scaffold,79,train-mean,29,C,0.12817230820655823
+B4,scaffold,79,train-mean,30,C,0.09985392540693283
+B4,scaffold,79,train-mean,31,C,0.032793737947940826
+oxindole-control,scaffold,79,train-mean,0,C,0.30775612592697144
+oxindole-control,scaffold,79,train-mean,1,C,0.04801289364695549
+oxindole-control,scaffold,79,train-mean,2,N,0.2956989109516144
+oxindole-control,scaffold,79,train-mean,3,C,0.0050782570615410805
+oxindole-control,scaffold,79,train-mean,4,C,-0.032561589032411575
+oxindole-control,scaffold,79,train-mean,5,N,-0.018464285880327225
+oxindole-control,scaffold,79,train-mean,6,C,0.1737482100725174
+oxindole-control,scaffold,79,train-mean,7,C,-0.035787925124168396
+oxindole-control,scaffold,79,train-mean,8,C,0.013600287958979607
+oxindole-control,scaffold,79,train-mean,9,O,0.08570792526006699
+oxindole-control,scaffold,79,train-mean,10,N,0.15385638177394867
+oxindole-control,scaffold,79,train-mean,11,C,-0.048270512372255325
+oxindole-control,scaffold,79,train-mean,12,C,0.016903558745980263
+oxindole-control,scaffold,79,train-mean,13,C,0.028739916160702705
+oxindole-control,scaffold,79,train-mean,14,C,0.043614741414785385
+oxindole-control,scaffold,79,train-mean,15,C,0.013816039077937603
+oxindole-control,scaffold,79,train-mean,16,N,-0.09483186155557632
+oxindole-control,scaffold,79,train-mean,17,C,0.057707834988832474
+oxindole-control,scaffold,79,train-mean,18,C,0.26433753967285156
+oxindole-control,scaffold,79,train-mean,19,C,0.3304421007633209
+oxindole-control,scaffold,79,train-mean,20,O,0.09484225511550903
+oxindole-control,scaffold,79,train-mean,21,N,1.6187465190887451
+oxindole-control,scaffold,79,train-mean,22,C,0.024049043655395508
+oxindole-control,scaffold,79,train-mean,23,C,0.13824205100536346
+oxindole-control,scaffold,79,train-mean,24,C,0.015260914340615273
+oxindole-control,scaffold,79,train-mean,25,Cl,0.5786901116371155
+oxindole-control,scaffold,79,train-mean,26,C,0.09338153898715973
+oxindole-control,scaffold,79,train-mean,27,C,0.04787297919392586
+oxindole-control,scaffold,79,train-mean,28,C,0.43197518587112427
+oxindole-control,scaffold,79,train-mean,29,C,0.0036391897592693567
+oxindole-control,scaffold,79,train-mean,30,C,0.03471905738115311
+oxindole-control,scaffold,79,train-mean,31,C,0.10443966835737228
+oxindole-control,scaffold,79,train-mean,32,C,0.12537698447704315
+oxindole-control,scaffold,79,train-mean,33,C,0.10404229164123535
+oxindole-control,scaffold,79,train-mean,34,C,0.034320466220378876
+oxindole-control,scaffold,79,train-mean,35,C,0.04664575681090355
+oxindole-control,scaffold,79,train-mean,36,C,0.0317872129380703
+oxindole-control,scaffold,79,train-mean,37,C,-0.03377822786569595
+oxindole-control,scaffold,79,train-mean,38,C,0.003907910082489252
+Br-8,scaffold,137,zero,0,O,0.3678654730319977
+Br-8,scaffold,137,zero,1,C,0.18402054905891418
+Br-8,scaffold,137,zero,2,N,-0.0825839415192604
+Br-8,scaffold,137,zero,3,N,-0.047039877623319626
+Br-8,scaffold,137,zero,4,C,0.40096554160118103
+Br-8,scaffold,137,zero,5,C,0.5346899032592773
+Br-8,scaffold,137,zero,6,O,0.48765695095062256
+Br-8,scaffold,137,zero,7,N,0.17736224830150604
+Br-8,scaffold,137,zero,8,C,0.06211446225643158
+Br-8,scaffold,137,zero,9,C,0.002140337135642767
+Br-8,scaffold,137,zero,10,C,0.03645971044898033
+Br-8,scaffold,137,zero,11,N,0.12382537871599197
+Br-8,scaffold,137,zero,12,C,0.08432456851005554
+Br-8,scaffold,137,zero,13,C,0.062367308884859085
+Br-8,scaffold,137,zero,14,C,-0.05736974999308586
+Br-8,scaffold,137,zero,15,C,0.1466023474931717
+Br-8,scaffold,137,zero,16,F,-0.03620867058634758
+Br-8,scaffold,137,zero,17,C,0.07959765195846558
+Br-8,scaffold,137,zero,18,Cl,-0.07760438323020935
+Br-8,scaffold,137,zero,19,C,0.005014289170503616
+Br-8,scaffold,137,zero,20,N,-0.0763050764799118
+Br-8,scaffold,137,zero,21,N,-0.12719686329364777
+Br-8,scaffold,137,zero,22,C,0.27655741572380066
+Br-8,scaffold,137,zero,23,C,0.09926820546388626
+Br-8,scaffold,137,zero,24,C,0.1342722475528717
+Br-8,scaffold,137,zero,25,C,0.03141896799206734
+Br-8,scaffold,137,zero,26,Br,-0.29003995656967163
+Br-8,scaffold,137,zero,27,C,0.25264406204223633
+Br-8,scaffold,137,zero,28,C,0.12723715603351593
+Br-8,scaffold,137,zero,29,C,0.08928728103637695
+Br-8,scaffold,137,zero,30,C,-0.07417258620262146
+Br-8,scaffold,137,zero,31,C,0.0592571496963501
+Br-8,scaffold,137,zero,32,N,0.2578776776790619
+Br-8,scaffold,137,zero,33,C,0.057644303888082504
+Br-8,scaffold,137,zero,34,C,-0.0757291316986084
+Br-9,scaffold,137,zero,0,O,0.3332632780075073
+Br-9,scaffold,137,zero,1,C,0.15990221500396729
+Br-9,scaffold,137,zero,2,N,-0.0842137411236763
+Br-9,scaffold,137,zero,3,N,-0.05342042073607445
+Br-9,scaffold,137,zero,4,C,0.38810333609580994
+Br-9,scaffold,137,zero,5,C,0.5362942218780518
+Br-9,scaffold,137,zero,6,O,0.4735407531261444
+Br-9,scaffold,137,zero,7,N,0.16020311415195465
+Br-9,scaffold,137,zero,8,C,0.09192875772714615
+Br-9,scaffold,137,zero,9,C,0.005633169319480658
+Br-9,scaffold,137,zero,10,C,0.06995392590761185
+Br-9,scaffold,137,zero,11,N,0.11760178953409195
+Br-9,scaffold,137,zero,12,C,0.08290919661521912
+Br-9,scaffold,137,zero,13,C,0.06422467529773712
+Br-9,scaffold,137,zero,14,C,-0.008847499266266823
+Br-9,scaffold,137,zero,15,C,0.0952581837773323
+Br-9,scaffold,137,zero,16,F,-0.17044419050216675
+Br-9,scaffold,137,zero,17,C,0.09940066933631897
+Br-9,scaffold,137,zero,18,F,0.08300219476222992
+Br-9,scaffold,137,zero,19,C,0.03134297579526901
+Br-9,scaffold,137,zero,20,N,-0.06780336052179337
+Br-9,scaffold,137,zero,21,N,-0.13721343874931335
+Br-9,scaffold,137,zero,22,C,0.2941247820854187
+Br-9,scaffold,137,zero,23,C,0.09611501544713974
+Br-9,scaffold,137,zero,24,C,0.12596052885055542
+Br-9,scaffold,137,zero,25,C,0.05085045099258423
+Br-9,scaffold,137,zero,26,Br,-0.15520325303077698
+Br-9,scaffold,137,zero,27,C,0.24084138870239258
+Br-9,scaffold,137,zero,28,C,0.14568814635276794
+Br-9,scaffold,137,zero,29,C,0.08679849654436111
+Br-9,scaffold,137,zero,30,C,-0.09704570472240448
+Br-9,scaffold,137,zero,31,C,0.054554931819438934
+Br-9,scaffold,137,zero,32,N,0.2694326341152191
+Br-9,scaffold,137,zero,33,C,0.05476763844490051
+Br-9,scaffold,137,zero,34,C,-0.09674534946680069
+Br-1,scaffold,137,zero,0,C,-0.01710483618080616
+Br-1,scaffold,137,zero,1,C,0.07611115276813507
+Br-1,scaffold,137,zero,2,C,-0.022663718089461327
+Br-1,scaffold,137,zero,3,N,0.08103391528129578
+Br-1,scaffold,137,zero,4,C,0.07490570843219757
+Br-1,scaffold,137,zero,5,O,0.23695170879364014
+Br-1,scaffold,137,zero,6,C,0.2819700837135315
+Br-1,scaffold,137,zero,7,O,0.34396466612815857
+Br-1,scaffold,137,zero,8,C,0.20956876873970032
+Br-1,scaffold,137,zero,9,C,-0.03376263380050659
+Br-1,scaffold,137,zero,10,C,0.17401868104934692
+Br-1,scaffold,137,zero,11,Br,0.238456130027771
+Br-1,scaffold,137,zero,12,C,0.005554983392357826
+Br-1,scaffold,137,zero,13,C,0.044963013380765915
+Br-1,scaffold,137,zero,14,C,0.28319329023361206
+Start 0 (B-series),scaffold,137,zero,0,N,0.37061217427253723
+Start 0 (B-series),scaffold,137,zero,1,N,0.3182145655155182
+Start 0 (B-series),scaffold,137,zero,2,C,0.3202565610408783
+Start 0 (B-series),scaffold,137,zero,3,O,0.24417713284492493
+Start 0 (B-series),scaffold,137,zero,4,C,0.09000123292207718
+Start 0 (B-series),scaffold,137,zero,5,C,0.10908923298120499
+Start 0 (B-series),scaffold,137,zero,6,N,0.022399425506591797
+Start 0 (B-series),scaffold,137,zero,7,N,-0.8375996947288513
+Start 0 (B-series),scaffold,137,zero,8,C,0.12903213500976562
+Start 0 (B-series),scaffold,137,zero,9,C,-0.10299868136644363
+Start 0 (B-series),scaffold,137,zero,10,O,0.29998165369033813
+Start 0 (B-series),scaffold,137,zero,11,C,0.07638777047395706
+Start 0 (B-series),scaffold,137,zero,12,C,-0.03023025020956993
+Start 0 (B-series),scaffold,137,zero,13,C,-0.051887985318899155
+Start 0 (B-series),scaffold,137,zero,14,C,0.018073294311761856
+Start 0 (B-series),scaffold,137,zero,15,Br,0.02861647494137287
+Start 0 (B-series),scaffold,137,zero,16,C,-0.05356023833155632
+Start 0 (B-series),scaffold,137,zero,17,C,-0.031913213431835175
+Start 0 (B-series),scaffold,137,zero,18,N,0.08472615480422974
+Start 0 (B-series),scaffold,137,zero,19,C,0.06470733880996704
+Start 0 (B-series),scaffold,137,zero,20,C,0.12533007562160492
+Start 0 (B-series),scaffold,137,zero,21,C,0.14777104556560516
+Start 0 (B-series),scaffold,137,zero,22,C,0.12059148401021957
+Start 0 (B-series),scaffold,137,zero,23,C,0.14588986337184906
+Start 0 (B-series),scaffold,137,zero,24,C,0.12339657545089722
+Start 0 (B-series),scaffold,137,zero,25,C,0.0495491661131382
+Start 0 (B-series),scaffold,137,zero,26,S,0.20432627201080322
+B4,scaffold,137,zero,0,O,0.11062980443239212
+B4,scaffold,137,zero,1,C,0.2150023877620697
+B4,scaffold,137,zero,2,C,0.06720590591430664
+B4,scaffold,137,zero,3,C,0.05397714674472809
+B4,scaffold,137,zero,4,N,0.09258648753166199
+B4,scaffold,137,zero,5,N,-0.558445394039154
+B4,scaffold,137,zero,6,C,0.08314163982868195
+B4,scaffold,137,zero,7,C,-0.06887541711330414
+B4,scaffold,137,zero,8,O,0.3326374590396881
+B4,scaffold,137,zero,9,C,0.06266952306032181
+B4,scaffold,137,zero,10,C,-0.027977315708994865
+B4,scaffold,137,zero,11,C,-0.05320630222558975
+B4,scaffold,137,zero,12,C,-0.019432639703154564
+B4,scaffold,137,zero,13,Br,0.13851463794708252
+B4,scaffold,137,zero,14,C,-0.05312801152467728
+B4,scaffold,137,zero,15,C,-0.02792162075638771
+B4,scaffold,137,zero,16,N,0.061328135430812836
+B4,scaffold,137,zero,17,C,0.04342220723628998
+B4,scaffold,137,zero,18,C,0.13620109856128693
+B4,scaffold,137,zero,19,C,0.1639680564403534
+B4,scaffold,137,zero,20,C,0.17437468469142914
+B4,scaffold,137,zero,21,C,0.16536298394203186
+B4,scaffold,137,zero,22,C,0.13760621845722198
+B4,scaffold,137,zero,23,C,-0.09159231185913086
+B4,scaffold,137,zero,24,S,0.23030908405780792
+B4,scaffold,137,zero,25,N,0.02117609977722168
+B4,scaffold,137,zero,26,C,0.001778899459168315
+B4,scaffold,137,zero,27,C,-0.018391815945506096
+B4,scaffold,137,zero,28,C,-0.02968382090330124
+B4,scaffold,137,zero,29,C,-0.03525608777999878
+B4,scaffold,137,zero,30,C,-0.029495209455490112
+B4,scaffold,137,zero,31,C,-0.018204111605882645
+oxindole-control,scaffold,137,zero,0,C,-0.022615045309066772
+oxindole-control,scaffold,137,zero,1,C,-0.050465766340494156
+oxindole-control,scaffold,137,zero,2,N,0.2746310532093048
+oxindole-control,scaffold,137,zero,3,C,0.03123866580426693
+oxindole-control,scaffold,137,zero,4,C,0.022333592176437378
+oxindole-control,scaffold,137,zero,5,N,0.10732615739107132
+oxindole-control,scaffold,137,zero,6,C,-0.004327535629272461
+oxindole-control,scaffold,137,zero,7,C,0.03601537272334099
+oxindole-control,scaffold,137,zero,8,C,0.11250849068164825
+oxindole-control,scaffold,137,zero,9,O,0.38095179200172424
+oxindole-control,scaffold,137,zero,10,N,-0.028078828006982803
+oxindole-control,scaffold,137,zero,11,C,-0.18841300904750824
+oxindole-control,scaffold,137,zero,12,C,-0.0026488620787858963
+oxindole-control,scaffold,137,zero,13,C,-0.0665934607386589
+oxindole-control,scaffold,137,zero,14,C,0.09242630004882812
+oxindole-control,scaffold,137,zero,15,C,0.027504589408636093
+oxindole-control,scaffold,137,zero,16,N,0.2849721312522888
+oxindole-control,scaffold,137,zero,17,C,0.24883976578712463
+oxindole-control,scaffold,137,zero,18,C,0.9304865598678589
+oxindole-control,scaffold,137,zero,19,C,0.3672436773777008
+oxindole-control,scaffold,137,zero,20,O,0.15790392458438873
+oxindole-control,scaffold,137,zero,21,N,0.03758617863059044
+oxindole-control,scaffold,137,zero,22,C,0.03414664790034294
+oxindole-control,scaffold,137,zero,23,C,-0.011168749071657658
+oxindole-control,scaffold,137,zero,24,C,0.08664245903491974
+oxindole-control,scaffold,137,zero,25,Cl,0.48377060890197754
+oxindole-control,scaffold,137,zero,26,C,-0.05305693671107292
+oxindole-control,scaffold,137,zero,27,C,-0.07896324247121811
+oxindole-control,scaffold,137,zero,28,C,0.32082247734069824
+oxindole-control,scaffold,137,zero,29,C,-0.04696149751543999
+oxindole-control,scaffold,137,zero,30,C,0.168326273560524
+oxindole-control,scaffold,137,zero,31,C,0.08483389765024185
+oxindole-control,scaffold,137,zero,32,C,0.09934817999601364
+oxindole-control,scaffold,137,zero,33,C,0.08276518434286118
+oxindole-control,scaffold,137,zero,34,C,0.16626378893852234
+oxindole-control,scaffold,137,zero,35,C,0.09154728800058365
+oxindole-control,scaffold,137,zero,36,C,-0.06747932732105255
+oxindole-control,scaffold,137,zero,37,C,0.021820418536663055
+oxindole-control,scaffold,137,zero,38,C,0.03073374554514885
+Br-8,scaffold,137,train-mean,0,O,0.5736135244369507
+Br-8,scaffold,137,train-mean,1,C,0.05673269182443619
+Br-8,scaffold,137,train-mean,2,N,-0.06472975760698318
+Br-8,scaffold,137,train-mean,3,N,-0.0425548255443573
+Br-8,scaffold,137,train-mean,4,C,0.34105899930000305
+Br-8,scaffold,137,train-mean,5,C,0.4873867630958557
+Br-8,scaffold,137,train-mean,6,O,0.13983216881752014
+Br-8,scaffold,137,train-mean,7,N,0.21430113911628723
+Br-8,scaffold,137,train-mean,8,C,0.1776924729347229
+Br-8,scaffold,137,train-mean,9,C,-0.02011481113731861
+Br-8,scaffold,137,train-mean,10,C,0.13484258949756622
+Br-8,scaffold,137,train-mean,11,N,0.13942594826221466
+Br-8,scaffold,137,train-mean,12,C,0.03306795656681061
+Br-8,scaffold,137,train-mean,13,C,0.06551404297351837
+Br-8,scaffold,137,train-mean,14,C,-0.08103776723146439
+Br-8,scaffold,137,train-mean,15,C,0.10740049183368683
+Br-8,scaffold,137,train-mean,16,F,0.0391753725707531
+Br-8,scaffold,137,train-mean,17,C,0.10094936192035675
+Br-8,scaffold,137,train-mean,18,Cl,-0.14481450617313385
+Br-8,scaffold,137,train-mean,19,C,0.00948944129049778
+Br-8,scaffold,137,train-mean,20,N,-0.09684716165065765
+Br-8,scaffold,137,train-mean,21,N,-0.10571449995040894
+Br-8,scaffold,137,train-mean,22,C,0.24127310514450073
+Br-8,scaffold,137,train-mean,23,C,0.051412876695394516
+Br-8,scaffold,137,train-mean,24,C,0.18711216747760773
+Br-8,scaffold,137,train-mean,25,C,0.004838880617171526
+Br-8,scaffold,137,train-mean,26,Br,-0.18479517102241516
+Br-8,scaffold,137,train-mean,27,C,0.3253510296344757
+Br-8,scaffold,137,train-mean,28,C,0.05569499731063843
+Br-8,scaffold,137,train-mean,29,C,0.012207628227770329
+Br-8,scaffold,137,train-mean,30,C,-0.05914594605565071
+Br-8,scaffold,137,train-mean,31,C,0.1034780889749527
+Br-8,scaffold,137,train-mean,32,N,0.28294017910957336
+Br-8,scaffold,137,train-mean,33,C,0.10212067514657974
+Br-8,scaffold,137,train-mean,34,C,-0.06055476516485214
+Br-9,scaffold,137,train-mean,0,O,0.543829619884491
+Br-9,scaffold,137,train-mean,1,C,0.027089394629001617
+Br-9,scaffold,137,train-mean,2,N,-0.053832247853279114
+Br-9,scaffold,137,train-mean,3,N,-0.06100034713745117
+Br-9,scaffold,137,train-mean,4,C,0.32508111000061035
+Br-9,scaffold,137,train-mean,5,C,0.4637475907802582
+Br-9,scaffold,137,train-mean,6,O,0.13651825487613678
+Br-9,scaffold,137,train-mean,7,N,0.1529988795518875
+Br-9,scaffold,137,train-mean,8,C,0.2483789622783661
+Br-9,scaffold,137,train-mean,9,C,-0.018286099657416344
+Br-9,scaffold,137,train-mean,10,C,0.17760249972343445
+Br-9,scaffold,137,train-mean,11,N,0.11301128566265106
+Br-9,scaffold,137,train-mean,12,C,0.03565565124154091
+Br-9,scaffold,137,train-mean,13,C,0.06907764822244644
+Br-9,scaffold,137,train-mean,14,C,-0.02192382700741291
+Br-9,scaffold,137,train-mean,15,C,0.08622031658887863
+Br-9,scaffold,137,train-mean,16,F,-0.13437744975090027
+Br-9,scaffold,137,train-mean,17,C,0.1122126504778862
+Br-9,scaffold,137,train-mean,18,F,0.11564362049102783
+Br-9,scaffold,137,train-mean,19,C,0.03317897021770477
+Br-9,scaffold,137,train-mean,20,N,-0.08132801204919815
+Br-9,scaffold,137,train-mean,21,N,-0.10871438682079315
+Br-9,scaffold,137,train-mean,22,C,0.2326560914516449
+Br-9,scaffold,137,train-mean,23,C,0.0425773449242115
+Br-9,scaffold,137,train-mean,24,C,0.15056607127189636
+Br-9,scaffold,137,train-mean,25,C,0.025544915348291397
+Br-9,scaffold,137,train-mean,26,Br,-0.03743644058704376
+Br-9,scaffold,137,train-mean,27,C,0.27552229166030884
+Br-9,scaffold,137,train-mean,28,C,0.06649178266525269
+Br-9,scaffold,137,train-mean,29,C,0.010441618971526623
+Br-9,scaffold,137,train-mean,30,C,-0.0773906260728836
+Br-9,scaffold,137,train-mean,31,C,0.0987325981259346
+Br-9,scaffold,137,train-mean,32,N,0.3087153434753418
+Br-9,scaffold,137,train-mean,33,C,0.09984013438224792
+Br-9,scaffold,137,train-mean,34,C,-0.07625807076692581
+Br-1,scaffold,137,train-mean,0,C,0.10212966799736023
+Br-1,scaffold,137,train-mean,1,C,-8.20691348053515e-05
+Br-1,scaffold,137,train-mean,2,C,-0.05965903028845787
+Br-1,scaffold,137,train-mean,3,N,-0.04532235115766525
+Br-1,scaffold,137,train-mean,4,C,0.0648462176322937
+Br-1,scaffold,137,train-mean,5,O,0.4233055114746094
+Br-1,scaffold,137,train-mean,6,C,0.24762633442878723
+Br-1,scaffold,137,train-mean,7,O,0.23398560285568237
+Br-1,scaffold,137,train-mean,8,C,0.15555210411548615
+Br-1,scaffold,137,train-mean,9,C,-0.013790923170745373
+Br-1,scaffold,137,train-mean,10,C,0.19404371082782745
+Br-1,scaffold,137,train-mean,11,Br,0.3362884521484375
+Br-1,scaffold,137,train-mean,12,C,0.014676668681204319
+Br-1,scaffold,137,train-mean,13,C,0.05728611350059509
+Br-1,scaffold,137,train-mean,14,C,0.20901085436344147
+Start 0 (B-series),scaffold,137,train-mean,0,N,0.5737026929855347
+Start 0 (B-series),scaffold,137,train-mean,1,N,0.5552540421485901
+Start 0 (B-series),scaffold,137,train-mean,2,C,0.3371376395225525
+Start 0 (B-series),scaffold,137,train-mean,3,O,0.2613579034805298
+Start 0 (B-series),scaffold,137,train-mean,4,C,0.06304214149713516
+Start 0 (B-series),scaffold,137,train-mean,5,C,0.1766590029001236
+Start 0 (B-series),scaffold,137,train-mean,6,N,-0.07937006652355194
+Start 0 (B-series),scaffold,137,train-mean,7,N,-1.0684938430786133
+Start 0 (B-series),scaffold,137,train-mean,8,C,0.08497350662946701
+Start 0 (B-series),scaffold,137,train-mean,9,C,-0.21741122007369995
+Start 0 (B-series),scaffold,137,train-mean,10,O,0.38084590435028076
+Start 0 (B-series),scaffold,137,train-mean,11,C,0.026644449681043625
+Start 0 (B-series),scaffold,137,train-mean,12,C,0.03468845784664154
+Start 0 (B-series),scaffold,137,train-mean,13,C,-0.04154478758573532
+Start 0 (B-series),scaffold,137,train-mean,14,C,0.019730105996131897
+Start 0 (B-series),scaffold,137,train-mean,15,Br,0.011688176542520523
+Start 0 (B-series),scaffold,137,train-mean,16,C,-0.0432557575404644
+Start 0 (B-series),scaffold,137,train-mean,17,C,0.03296790271997452
+Start 0 (B-series),scaffold,137,train-mean,18,N,-0.06638164818286896
+Start 0 (B-series),scaffold,137,train-mean,19,C,-0.007416020147502422
+Start 0 (B-series),scaffold,137,train-mean,20,C,0.1112404614686966
+Start 0 (B-series),scaffold,137,train-mean,21,C,0.18298345804214478
+Start 0 (B-series),scaffold,137,train-mean,22,C,0.1398618221282959
+Start 0 (B-series),scaffold,137,train-mean,23,C,0.18204204738140106
+Start 0 (B-series),scaffold,137,train-mean,24,C,0.11029855161905289
+Start 0 (B-series),scaffold,137,train-mean,25,C,0.030365657061338425
+Start 0 (B-series),scaffold,137,train-mean,26,S,0.17064198851585388
+B4,scaffold,137,train-mean,0,O,0.20687246322631836
+B4,scaffold,137,train-mean,1,C,0.2383178025484085
+B4,scaffold,137,train-mean,2,C,0.010351869277656078
+B4,scaffold,137,train-mean,3,C,0.05655055493116379
+B4,scaffold,137,train-mean,4,N,0.06941138952970505
+B4,scaffold,137,train-mean,5,N,-0.5991762280464172
+B4,scaffold,137,train-mean,6,C,0.07968803495168686
+B4,scaffold,137,train-mean,7,C,-0.17036683857440948
+B4,scaffold,137,train-mean,8,O,0.3742000460624695
+B4,scaffold,137,train-mean,9,C,0.02771364524960518
+B4,scaffold,137,train-mean,10,C,0.013606301508843899
+B4,scaffold,137,train-mean,11,C,-0.0028695682995021343
+B4,scaffold,137,train-mean,12,C,-0.007121145725250244
+B4,scaffold,137,train-mean,13,Br,0.3006933629512787
+B4,scaffold,137,train-mean,14,C,-0.0026442178059369326
+B4,scaffold,137,train-mean,15,C,0.013851989060640335
+B4,scaffold,137,train-mean,16,N,0.004567817319184542
+B4,scaffold,137,train-mean,17,C,-0.034330155700445175
+B4,scaffold,137,train-mean,18,C,0.16281814873218536
+B4,scaffold,137,train-mean,19,C,0.25105875730514526
+B4,scaffold,137,train-mean,20,C,0.25027167797088623
+B4,scaffold,137,train-mean,21,C,0.2529987096786499
+B4,scaffold,137,train-mean,22,C,0.1647820919752121
+B4,scaffold,137,train-mean,23,C,-0.09595245867967606
+B4,scaffold,137,train-mean,24,S,0.2624439597129822
+B4,scaffold,137,train-mean,25,N,0.041789788752794266
+B4,scaffold,137,train-mean,26,C,-0.0054756347090005875
+B4,scaffold,137,train-mean,27,C,-0.09737494587898254
+B4,scaffold,137,train-mean,28,C,-0.1459805816411972
+B4,scaffold,137,train-mean,29,C,-0.16834518313407898
+B4,scaffold,137,train-mean,30,C,-0.14625178277492523
+B4,scaffold,137,train-mean,31,C,-0.09765206277370453
+oxindole-control,scaffold,137,train-mean,0,C,0.0036426589358597994
+oxindole-control,scaffold,137,train-mean,1,C,-0.009249120950698853
+oxindole-control,scaffold,137,train-mean,2,N,0.40140241384506226
+oxindole-control,scaffold,137,train-mean,3,C,0.06147870793938637
+oxindole-control,scaffold,137,train-mean,4,C,0.03677495941519737
+oxindole-control,scaffold,137,train-mean,5,N,0.11200032383203506
+oxindole-control,scaffold,137,train-mean,6,C,-0.045607469975948334
+oxindole-control,scaffold,137,train-mean,7,C,-0.004104283172637224
+oxindole-control,scaffold,137,train-mean,8,C,0.07925833016633987
+oxindole-control,scaffold,137,train-mean,9,O,0.3598915934562683
+oxindole-control,scaffold,137,train-mean,10,N,-0.05585244670510292
+oxindole-control,scaffold,137,train-mean,11,C,-0.16350728273391724
+oxindole-control,scaffold,137,train-mean,12,C,-0.026049718260765076
+oxindole-control,scaffold,137,train-mean,13,C,-0.04767714440822601
+oxindole-control,scaffold,137,train-mean,14,C,0.1352258324623108
+oxindole-control,scaffold,137,train-mean,15,C,-0.005581209436058998
+oxindole-control,scaffold,137,train-mean,16,N,0.2719179391860962
+oxindole-control,scaffold,137,train-mean,17,C,0.14806227385997772
+oxindole-control,scaffold,137,train-mean,18,C,0.5612126588821411
+oxindole-control,scaffold,137,train-mean,19,C,0.25758394598960876
+oxindole-control,scaffold,137,train-mean,20,O,0.06013163924217224
+oxindole-control,scaffold,137,train-mean,21,N,0.06053275242447853
+oxindole-control,scaffold,137,train-mean,22,C,0.02370566502213478
+oxindole-control,scaffold,137,train-mean,23,C,0.008789987303316593
+oxindole-control,scaffold,137,train-mean,24,C,0.08308111876249313
+oxindole-control,scaffold,137,train-mean,25,Cl,0.6959070563316345
+oxindole-control,scaffold,137,train-mean,26,C,-0.07023075222969055
+oxindole-control,scaffold,137,train-mean,27,C,-0.13264846801757812
+oxindole-control,scaffold,137,train-mean,28,C,0.2523389160633087
+oxindole-control,scaffold,137,train-mean,29,C,-0.10505858063697815
+oxindole-control,scaffold,137,train-mean,30,C,0.360281765460968
+oxindole-control,scaffold,137,train-mean,31,C,0.0802556574344635
+oxindole-control,scaffold,137,train-mean,32,C,0.08113239705562592
+oxindole-control,scaffold,137,train-mean,33,C,0.0805036649107933
+oxindole-control,scaffold,137,train-mean,34,C,0.3605419993400574
+oxindole-control,scaffold,137,train-mean,35,C,0.133820578455925
+oxindole-control,scaffold,137,train-mean,36,C,-0.04909767210483551
+oxindole-control,scaffold,137,train-mean,37,C,0.03828194737434387
+oxindole-control,scaffold,137,train-mean,38,C,0.06298332661390305

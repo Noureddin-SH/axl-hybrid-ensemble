@@ -1,0 +1,6 @@
+source_md5,set,n_active,n_inactive,auc_raw,p_raw_one_sided,auc_size_corrected,p_size_corrected_one_sided,size_r2_population,size_r2_as_recorded,mean_heavy_gap,mean_affinity_active,mean_affinity_inactive,ties_raw,ties_residual
+86b89c5d0a6ddbe14d4efea1601d6727,"as docked, 20 rows",10,10,0.64,0.1537,0.69,0.081,0.1022,0.1471,-0.2,-8.2278,-7.9429,0,0
+86b89c5d0a6ddbe14d4efea1601d6727,unique by InChIKey (26_audit_corrections.py),8,10,0.6375,0.18,0.7,0.0864,0.1252,0.1738,-0.425,-8.2291,-7.9429,0,0
+86b89c5d0a6ddbe14d4efea1601d6727,"unique by connectivity, keep first",8,9,0.6389,0.1852,0.6944,0.0998,0.1353,0.1862,-0.069,-8.2291,-7.947,0,0
+86b89c5d0a6ddbe14d4efea1601d6727,"unique by connectivity, keep better score",8,9,0.625,0.2117,0.6667,0.1383,0.1433,0.1937,-0.069,-8.2291,-7.9634,0,0
+86b89c5d0a6ddbe14d4efea1601d6727,"unique by connectivity, keep worse score",8,9,0.6389,0.1852,0.6806,0.1179,0.1327,0.1837,-0.069,-8.2185,-7.947,0,0

@@ -1,0 +1,6 @@
+Model,Regime,n_seeds,Spearman_mean,Spearman_std,Spearman_p_mean,Spearman_p_std,Bias_mean,Bias_std,PR_AUC_mean,PR_AUC_std,PR_AUC_base_mean,PR_AUC_base_std,MCC_mean,MCC_std,Pred_std_mean,Pred_std_std,True_std_mean,True_std_std
+Parallel GAT + XGBoost (5-fold stacked),size,3,0.7143,0.0068,0.0,0.0,0.2418,0.0099,0.4402,0.0199,0.0816,0.0,0.3382,0.0731,0.5446,0.012,1.0024,0.0
+"Parallel GAT + XGBoost (5-fold, 50-50)",size,3,0.6978,0.008,0.0,0.0,0.2189,0.0195,0.4226,0.0363,0.0816,0.0,0.3606,0.0529,0.5466,0.0138,1.0024,0.0
+XGBoost branch (ensemble config),size,3,0.6942,0.0097,0.0,0.0,0.2631,0.0059,0.4178,0.0138,0.0816,0.0,0.3307,0.0129,0.5711,0.0046,1.0024,0.0
+GAT branch (ensemble config),size,3,0.59,0.0176,0.0,0.0,0.1746,0.037,0.3146,0.0467,0.0816,0.0,0.231,0.0275,0.6195,0.0124,1.0024,0.0
+Null: train-mean constant,size,3,,,,,1.2167,0.0,,,0.0816,0.0,0.0,0.0,0.0,0.0,1.0024,0.0

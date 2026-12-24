@@ -1,0 +1,80 @@
+Br-series ranking accuracy against the docking report
+source of truth,docking_binding_interactions-Report.pdf
+source of ranking,results\novel_ranking_pIC50_br.csv
+compounds,11 (Br-1 to Br-11; Br-12 was not docked)
+assumption,BY-nn in the report is Br-nn in our files
+
+STEP 1: read the tiers off the docking report
+tier,how many,compounds,docking evidence
+active,4,Br-1 Br-2 Br-5 Br-11,H-bond with Met 623 (hinge) or Asp 690 (DFG motif)
+moderate,5,Br-3 Br-4 Br-6 Br-9 Br-10,H-bond with Asp 627 (near the ATP pocket)
+inactive,2,Br-7 Br-8,no interaction at all
+
+STEP 2: turn the tier sizes into blocks of ranking positions
+tier,how many,allowed positions
+active,4,positions 1 to 4
+moderate,5,positions 5 to 9
+inactive,2,positions 10 to 11
+rule,a compound is correct if its position falls inside its own tier's block; order inside a block does not matter
+
+STEP 3: score each ranking
+
+ranking,consensus
+position,compound,predicted pIC50,docking tier,allowed positions,verdict
+1,Br-10,6.66,moderate,positions 5 to 9,wrong
+2,Br-7,6.552,inactive,positions 10 to 11,wrong
+3,Br-9,6.505,moderate,positions 5 to 9,wrong
+4,Br-11,6.498,active,positions 1 to 4,correct
+5,Br-8,6.461,inactive,positions 10 to 11,wrong
+6,Br-4,6.373,moderate,positions 5 to 9,correct
+7,Br-3,6.299,moderate,positions 5 to 9,correct
+8,Br-6,6.272,moderate,positions 5 to 9,correct
+9,Br-5,6.268,active,positions 1 to 4,wrong
+10,Br-2,6.018,active,positions 1 to 4,wrong
+11,Br-1,5.283,active,positions 1 to 4,wrong
+correct,4
+out of,11
+ACCURACY,36.4%,= 4 / 11
+
+ranking,AXL-only
+position,compound,predicted pIC50,docking tier,allowed positions,verdict
+1,Br-7,6.486,inactive,positions 10 to 11,wrong
+2,Br-10,6.455,moderate,positions 5 to 9,wrong
+3,Br-9,6.417,moderate,positions 5 to 9,wrong
+4,Br-4,6.383,moderate,positions 5 to 9,wrong
+5,Br-8,6.344,inactive,positions 10 to 11,wrong
+6,Br-11,6.334,active,positions 1 to 4,wrong
+7,Br-3,6.21,moderate,positions 5 to 9,correct
+8,Br-6,6.112,moderate,positions 5 to 9,correct
+9,Br-5,6.049,active,positions 1 to 4,wrong
+10,Br-2,5.916,active,positions 1 to 4,wrong
+11,Br-1,5.137,active,positions 1 to 4,wrong
+correct,2
+out of,11
+ACCURACY,18.2%,= 2 / 11
+
+ranking,TAM-family
+position,compound,predicted pIC50,docking tier,allowed positions,verdict
+1,Br-10,6.865,moderate,positions 5 to 9,wrong
+2,Br-11,6.662,active,positions 1 to 4,correct
+3,Br-7,6.619,inactive,positions 10 to 11,wrong
+4,Br-9,6.594,moderate,positions 5 to 9,wrong
+5,Br-8,6.578,inactive,positions 10 to 11,wrong
+6,Br-5,6.486,active,positions 1 to 4,wrong
+7,Br-6,6.432,moderate,positions 5 to 9,correct
+8,Br-3,6.387,moderate,positions 5 to 9,correct
+9,Br-4,6.363,moderate,positions 5 to 9,correct
+10,Br-2,6.121,active,positions 1 to 4,wrong
+11,Br-1,5.43,active,positions 1 to 4,wrong
+correct,4
+out of,11
+ACCURACY,36.4%,= 4 / 11
+
+STEP 4: compare against random ordering
+"a random shuffle scores, on average",37.2%,"= (4x4 + 5x5 + 2x2) / 11 / 11, since a compound of a tier of size m lands in its own block with probability m/11"
+consensus,36.4%,fraction of random orderings that do as well or better: 0.632
+AXL-only,18.2%,fraction of random orderings that do as well or better: 0.955
+TAM-family,36.4%,fraction of random orderings that do as well or better: 0.630
+
+READ THIS WITH THE NUMBER
+"With 11 compounds the 95% range on an accuracy of this size spans roughly 15% to 65%, which includes the random baseline. The supported claim is that no ranking signal is detectable at this sample size, not that the model is worse than random."

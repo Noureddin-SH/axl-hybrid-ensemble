@@ -1,0 +1,47 @@
+variant,n_models,tier_best_pose,residues_best_pose,residues_top5_any,tier_top5_any,tier_best_HA2.50_DA3.50,tier_top5_HA2.50_DA3.50,tier_best_HA3.00_DA3.50,tier_top5_HA3.00_DA3.50,tier_best_HA3.00_DA4.00,tier_top5_HA3.00_DA4.00,tier_best_HA3.50_DA4.00,tier_top5_HA3.50_DA4.00,hbond_Met623,Met623_H_A,Met623_D_A,Met623_angle,hbond_Asp627,Asp627_H_A,Asp627_D_A,Asp627_angle,hbond_Asp690,Asp690_H_A,Asp690_D_A,Asp690_angle,label,variant_label,affinity_this_variant,n_heavy,n_rot,affinity_best_of_compound
+10f,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,10f,as supplied,-7.076,23,5,-7.076
+11f,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,11f,as supplied,-6.118,22,8,-6.118
+12f,9,Inactive,none,Asp627,Moderate,Inactive,Moderate,Inactive,Moderate,Inactive,Moderate,Inactive,Moderate,no,,,,no,,,,no,,,,12f,as supplied,-6.245,24,8,-6.245
+13f_R,8,Inactive,none,Asp627,Moderate,Inactive,Moderate,Inactive,Moderate,Inactive,Moderate,Inactive,Moderate,no,,,,no,,,,no,,,,13f,R,-6.339,26,8,-6.369
+13f_S,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,13f,S,-6.369,26,8,-6.369
+14f,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,14f,as supplied,-6.739,23,4,-6.739
+15f,9,Active,Met623,Met623,Active,Active,Active,Active,Active,Active,Active,Active,Active,yes,2.1,2.99,143.1,no,,,,no,,,,15f,as supplied,-6.444,22,7,-6.444
+16f,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,16f,as supplied,-7.008,23,4,-7.008
+17f,8,Active,Met623,Met623,Active,Active,Active,Active,Active,Active,Active,Active,Active,yes,2.26,3.18,147.1,no,,,,no,,,,17f,as supplied,-7.352,25,6,-7.352
+18f,9,Active,Met623,Met623,Active,Active,Active,Active,Active,Active,Active,Active,Active,yes,2.02,2.9,142.7,no,,,,no,,,,18f,as supplied,-6.555,21,6,-6.555
+19f,9,Active,Met623,Met623,Active,Active,Active,Active,Active,Active,Active,Active,Active,yes,2.15,3.09,149.9,no,,,,no,,,,19f,as supplied,-6.532,21,5,-6.532
+1f,9,Inactive,none,Met623,Active,Inactive,Active,Inactive,Active,Inactive,Active,Inactive,Active,no,,,,no,,,,no,,,,1f,as supplied,-6.162,19,4,-6.162
+20f,9,Active,Met623,Met623,Active,Active,Active,Active,Active,Active,Active,Active,Active,yes,2.12,2.99,141.3,no,,,,no,,,,20f,as supplied,-6.506,21,6,-6.506
+21f_R,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,21f,R,-7.17,30,9,-7.17
+21f_S,8,Inactive,none,Asp690,Active,Inactive,Active,Inactive,Active,Inactive,Active,Inactive,Active,no,,,,no,,,,no,,,,21f,S,-6.739,30,9,-7.17
+22f,8,Inactive,none,Asp627,Moderate,Inactive,Moderate,Inactive,Moderate,Inactive,Moderate,Inactive,Moderate,no,,,,no,,,,no,,,,22f,as supplied,-6.117,25,9,-6.117
+2f,8,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,2f,as supplied,-6.076,19,5,-6.076
+3f,9,Active,Asp690,Asp690,Active,Active,Active,Active,Active,Active,Active,Active,Active,no,,,,no,,,,yes,1.94,2.82,141.8,3f,as supplied,-6.75,19,5,-6.75
+4f,9,Active,Asp690,Asp690,Active,Active,Active,Active,Active,Active,Active,Active,Active,no,,,,no,,,,yes,2.37,3.21,137.7,4f,as supplied,-6.869,19,4,-6.869
+5f,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Active,Inactive,Active,no,,,,no,,,,no,,,,5f,as supplied,-6.976,25,7,-6.976
+6f,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,6f,as supplied,-6.196,21,7,-6.196
+7f,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,7f,as supplied,-6.29,21,6,-6.29
+8f,8,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,8f,as supplied,-7.061,23,5,-7.061
+9f,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,9f,as supplied,-6.157,21,7,-6.157
+B1,9,Moderate,Asp627,Asp627,Moderate,Moderate,Moderate,Moderate,Moderate,Moderate,Moderate,Moderate,Moderate,no,,,,yes,2.43,3.35,148.4,no,,,,B1,as supplied,-7.165,31,7,-7.165
+B2,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Moderate,Inactive,Moderate,no,,,,no,,,,no,,,,B2,as supplied,-7.075,31,7,-7.075
+B3,9,Active,Met623,Met623,Active,Active,Active,Active,Active,Active,Active,Active,Active,yes,1.92,2.85,149.3,no,,,,no,,,,B3,as supplied,-7.467,33,9,-7.467
+B4,8,Moderate,Asp627,Asp627,Moderate,Moderate,Moderate,Moderate,Moderate,Moderate,Moderate,Moderate,Moderate,no,,,,yes,2.42,3.28,140.1,no,,,,B4,as supplied,-7.386,32,8,-7.386
+B5,8,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,B5,as supplied,-6.532,30,9,-6.532
+B6,9,Inactive,none,Asp690,Active,Inactive,Active,Active,Active,Active,Active,Active,Active,no,,,,no,,,,no,,,,B6,as supplied,-6.658,29,9,-6.658
+B7,9,Inactive,none,none,Inactive,Inactive,Inactive,Active,Active,Active,Active,Active,Active,no,,,,no,,,,no,,,,B7,as supplied,-6.731,29,9,-6.731
+B8,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,B8,as supplied,-6.864,30,10,-6.864
+Br-10,8,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Moderate,Moderate,Moderate,Moderate,no,,,,no,,,,no,,,,Br-10,as supplied,-9.07,35,5,-9.07
+Br-11,8,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Moderate,Moderate,Moderate,no,,,,no,,,,no,,,,Br-11,as supplied,-9.038,36,6,-9.038
+Br-12,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Moderate,Moderate,no,,,,no,,,,no,,,,Br-12,as supplied,-9.207,36,6,-9.207
+Br-1,9,Inactive,none,Met623,Active,Inactive,Active,Inactive,Active,Active,Active,Active,Active,no,,,,no,,,,no,,,,Br-1,as supplied,-6.312,15,1,-6.312
+Br-2,9,Inactive,none,Met623,Active,Inactive,Active,Inactive,Active,Inactive,Active,Inactive,Active,no,,,,no,,,,no,,,,Br-2,as supplied,-7.512,24,3,-7.512
+Br-3,8,Inactive,none,Met623,Active,Inactive,Active,Inactive,Active,Inactive,Active,Inactive,Active,no,,,,no,,,,no,,,,Br-3,as supplied,-8.824,33,5,-8.824
+Br-4,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Moderate,no,,,,no,,,,no,,,,Br-4,as supplied,-9.113,36,6,-9.113
+Br-5,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,Br-5,as supplied,-8.999,34,5,-8.999
+Br-6,8,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Moderate,no,,,,no,,,,no,,,,Br-6,as supplied,-9.043,34,5,-9.043
+Br-7,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Moderate,Inactive,Moderate,no,,,,no,,,,no,,,,Br-7,as supplied,-9.447,35,5,-9.447
+Br-8,9,Inactive,none,Asp627,Moderate,Inactive,Moderate,Inactive,Moderate,Inactive,Moderate,Inactive,Moderate,no,,,,no,,,,no,,,,Br-8,as supplied,-9.133,35,5,-9.133
+Br-9,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Moderate,Inactive,Moderate,no,,,,no,,,,no,,,,Br-9,as supplied,-9.128,35,5,-9.128
+Start_0_B-series,9,Active,Asp690,Asp690,Active,Active,Active,Active,Active,Active,Active,Active,Active,no,,,,no,,,,yes,2.18,2.86,121.5,Start 0 (B-series),as supplied,-7.203,27,7,-7.203
+Start_1_B-series_iso1,9,Inactive,none,none,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,Inactive,no,,,,no,,,,no,,,,Start 1 (B-series),iso1,-6.499,28,7,-6.499

@@ -1,0 +1,17 @@
+{
+  "alpha": 0.1,
+  "coverage_leaky": 0.4383561643835617,
+  "coverage_nested": 0.46575342465753417,
+  "d_coverage": 0.027397260273972584,
+  "d_w_tab_share": 0.04368750525970407,
+  "minutes": 69.2,
+  "splits": [
+    "random:42",
+    "random:79",
+    "random:137",
+    "scaffold:42",
+    "scaffold:79",
+    "scaffold:137"
+  ],
+  "stage": "9.3/9.4"
+}

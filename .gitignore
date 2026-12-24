@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+env/
+.vscode/
+.idea/
+
+# regenerable and large
+**/cache/
+**/cache_*/
+**/checkpoints/
+**/raw/
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.npz
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS and office lock files
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

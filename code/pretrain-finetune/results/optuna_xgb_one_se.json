@@ -1,0 +1,26 @@
+{
+  "one_se": {
+    "best_trial": 117,
+    "best_value": 0.5152591804263895,
+    "se": 0.004713086886866415,
+    "band_width": 0.004713086886866415,
+    "n_in_band": 28,
+    "chosen_trial": 119,
+    "chosen_value": 0.5164959315962196,
+    "value_penalty": 0.0012367511698301303,
+    "complexity_best": 6.02967303109821,
+    "complexity_chosen": 5.80472059718224
+  },
+  "one_se_params": {
+    "learning_rate": 0.01578956917790012,
+    "max_depth": 10,
+    "subsample": 0.9181288393202472,
+    "colsample_bytree": 0.41146885542773876,
+    "colsample_bylevel": 0.4488435555286458,
+    "min_child_weight": 1,
+    "reg_alpha": 0.12220611542476581,
+    "reg_lambda": 0.050194124373349906,
+    "gamma": 8.525811531060582e-05,
+    "max_delta_step": 3
+  }
+}

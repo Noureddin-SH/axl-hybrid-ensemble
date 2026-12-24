@@ -1,0 +1,60 @@
+B8: contacts of MODEL 7 of 9  <- NOT the best-scoring pose
+receptor structures/receptor_chainB.pdbqt (chain B, polar hydrogens present)
+
+Distances are in Angstrom. Atom names are the ones a viewer displays.
+A distance is a measurement; 05_interactions.py decides what counts as a bond.
+
+-- MET623 --
+   MET623 N    ... ligand O6   =  2.79
+   MET623 N    ... ligand C5   =  3.77
+   MET623 N    ... ligand H37  =  4.00
+   MET623 H    ... ligand O6   =  1.84
+   MET623 H    ... ligand C5   =  2.80
+   MET623 H    ... ligand H41  =  3.29
+   MET623 O    ... ligand H37  =  2.88
+   MET623 O    ... ligand H35  =  2.88
+   MET623 O    ... ligand O6   =  3.56
+
+-- ASP627 --
+   ASP627 N    ... ligand H44  =  3.44
+   ASP627 N    ... ligand C12  =  4.46
+   ASP627 N    ... ligand H34  =  4.48
+   ASP627 H    ... ligand H44  =  3.02
+   ASP627 H    ... ligand H34  =  3.77
+   ASP627 H    ... ligand C12  =  4.00
+   ASP627 OD1  ... ligand H46  =  4.11
+   ASP627 OD1  ... ligand H45  =  4.93
+   ASP627 OD1  ... ligand C15  =  5.13
+   ASP627 OD2  ... ligand H46  =  2.70
+   ASP627 OD2  ... ligand H44  =  3.43
+   ASP627 OD2  ... ligand H45  =  3.47
+   ASP627 O    ... ligand H44  =  5.85
+   ASP627 O    ... ligand H46  =  6.53
+   ASP627 O    ... ligand H45  =  6.63
+
+-- ASP690 --
+   ASP690 N    ... ligand H54  =  6.27
+   ASP690 N    ... ligand H53  =  6.39
+   ASP690 N    ... ligand C27  =  6.67
+   ASP690 H    ... ligand H54  =  6.18
+   ASP690 H    ... ligand S29  =  6.35
+   ASP690 H    ... ligand C27  =  6.59
+   ASP690 OD1  ... ligand C26  =  4.17
+   ASP690 OD1  ... ligand C27  =  4.21
+   ASP690 OD1  ... ligand H53  =  4.27
+   ASP690 OD2  ... ligand H53  =  3.33
+   ASP690 OD2  ... ligand C26  =  3.51
+   ASP690 OD2  ... ligand H52  =  3.59
+   ASP690 O    ... ligand H53  =  7.51
+   ASP690 O    ... ligand C26  =  8.06
+   ASP690 O    ... ligand H54  =  8.38
+
+-- the bromine, which ACCEPTORS = {OA, NA, SA} excludes --
+   ligand Br18: six nearest receptor atoms
+      GLU 544 O    (type OA) =  3.71
+      GLU 544 H    (type HD) =  4.40
+      GLU 544 C    (type C ) =  4.86
+      GLU 544 N    (type N ) =  5.18
+      GLU 544 CA   (type C ) =  5.43
+      GLU 544 CB   (type C ) =  5.46
+

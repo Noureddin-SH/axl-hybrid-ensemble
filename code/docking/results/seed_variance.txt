@@ -1,0 +1,35 @@
+seed variance at exhaustiveness 10, the 12 Br compounds
+========================================================================
+His settings use exhaustiveness 10 and NO seed, so Vina takes a
+random one. Everything below is held fixed except the seed, so the
+spread IS the run-to-run variance his protocol would show.
+
+ compound     seed 42      seed 7   seed 1234  seed 98765   spread                     tiers
+     Br-1      -6.283      -6.263      -6.305      -6.312    0.049                  Inactive
+     Br-2      -7.521      -7.529      -7.498      -7.533    0.035                  Inactive
+     Br-3      -8.824      -8.805      -8.796      -8.820    0.028                  Inactive
+     Br-4      -9.113      -9.087      -9.078      -9.102    0.035                  Inactive
+     Br-5      -9.005      -9.013      -8.958      -8.986    0.055                  Inactive
+     Br-6      -9.064      -9.059      -9.074      -9.040    0.034                  Inactive
+     Br-7      -9.410      -9.439      -9.453      -9.392    0.061                  Inactive
+     Br-8      -9.127      -9.134      -9.136      -9.084    0.052                  Inactive
+     Br-9      -9.132      -9.105      -9.106      -9.109    0.027                  Inactive
+    Br-10      -9.054      -9.048      -9.070      -9.042    0.028                  Inactive
+    Br-11      -9.038      -9.048      -9.070      -9.091    0.053                  Inactive
+    Br-12      -9.244      -9.208      -9.195      -9.191    0.053                  Inactive
+
+n = 12 compounds, 4 seeds each
+mean affinity spread across seeds   0.042 kcal/mol
+max  affinity spread across seeds   0.061
+compounds whose TIER changes        0 of 12
+wall time                           672 s
+
+WHY THIS DECIDES SOMETHING. If the tier is stable across seeds,
+his settings are reproducible and the mismatch with his labels
+lies elsewhere, in the receptor, the box or the program. If the
+tier flips, his eleven tiers are one sample from a distribution
+and no protocol reproduces them, including a rerun of his own.
+
+This is measured in OUR box on OUR receptor. It bounds the
+stability of a search at exhaustiveness 10; it does not
+reproduce his setup.

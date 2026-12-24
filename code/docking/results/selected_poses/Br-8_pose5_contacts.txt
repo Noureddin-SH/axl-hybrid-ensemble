@@ -1,0 +1,60 @@
+Br-8: contacts of MODEL 5 of 9  <- NOT the best-scoring pose
+receptor structures/receptor_chainB.pdbqt (chain B, polar hydrogens present)
+
+Distances are in Angstrom. Atom names are the ones a viewer displays.
+A distance is a measurement; 05_interactions.py decides what counts as a bond.
+
+-- MET623 --
+   MET623 N    ... ligand Cl18  =  3.59
+   MET623 N    ... ligand C17  =  5.17
+   MET623 N    ... ligand H41  =  5.60
+   MET623 H    ... ligand Cl18  =  2.76
+   MET623 H    ... ligand C17  =  4.31
+   MET623 H    ... ligand F16  =  4.86
+   MET623 O    ... ligand Cl18  =  3.47
+   MET623 O    ... ligand H41  =  3.63
+   MET623 O    ... ligand C19  =  4.30
+
+-- ASP627 --
+   ASP627 N    ... ligand O6   =  3.17
+   ASP627 N    ... ligand C5   =  4.28
+   ASP627 N    ... ligand H38  =  4.47
+   ASP627 H    ... ligand O6   =  2.27
+   ASP627 H    ... ligand C5   =  3.43
+   ASP627 H    ... ligand H38  =  3.56
+   ASP627 OD1  ... ligand O6   =  5.05
+   ASP627 OD1  ... ligand H38  =  5.67
+   ASP627 OD1  ... ligand C5   =  5.73
+   ASP627 OD2  ... ligand O6   =  3.47
+   ASP627 OD2  ... ligand H38  =  3.48
+   ASP627 OD2  ... ligand H37  =  3.87
+   ASP627 O    ... ligand N3   =  4.12
+   ASP627 O    ... ligand O6   =  4.24
+   ASP627 O    ... ligand N2   =  4.66
+
+-- ASP690 --
+   ASP690 N    ... ligand H40  =  9.97
+   ASP690 N    ... ligand F16  = 10.02
+   ASP690 N    ... ligand C14  = 10.49
+   ASP690 H    ... ligand F16  =  9.25
+   ASP690 H    ... ligand H40  =  9.40
+   ASP690 H    ... ligand C15  =  9.89
+   ASP690 OD1  ... ligand H40  =  7.47
+   ASP690 OD1  ... ligand F16  =  8.19
+   ASP690 OD1  ... ligand C14  =  8.22
+   ASP690 OD2  ... ligand H40  =  8.46
+   ASP690 OD2  ... ligand C14  =  9.24
+   ASP690 OD2  ... ligand H39  =  9.45
+   ASP690 O    ... ligand H40  = 12.45
+   ASP690 O    ... ligand F16  = 12.88
+   ASP690 O    ... ligand C14  = 13.10
+
+-- the bromine, which ACCEPTORS = {OA, NA, SA} excludes --
+   ligand Br26: six nearest receptor atoms
+      TYR 634 CE1  (type A ) =  3.75
+      TYR 634 CD1  (type A ) =  3.83
+      TYR 634 CZ   (type A ) =  4.25
+      TYR 634 CG   (type A ) =  4.40
+      TYR 634 CE2  (type A ) =  4.76
+      TYR 634 CD2  (type A ) =  4.81
+

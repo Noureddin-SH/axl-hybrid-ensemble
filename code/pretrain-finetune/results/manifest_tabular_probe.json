@@ -1,0 +1,57 @@
+{
+  "arm29_features": {
+    "desc_block": "curated94",
+    "edge_stereo": true,
+    "gat_desc_block": "nested",
+    "gat_desc_n": 6,
+    "gat_epochs": 300,
+    "gat_head_concat": true,
+    "morgan_bits": 8192,
+    "morgan_chirality": true,
+    "morgan_radius": 2,
+    "node_chiral_tag": true,
+    "node_ring": true
+  },
+  "corpus_csv": "code/data-expansion/kinase_corpus_ic50_decontam.csv",
+  "corpus_md5": "2a5cf4f2",
+  "cuda": true,
+  "external74_md5": "4bdcff94",
+  "finetune": {
+    "encoder_lr": 0.0001,
+    "head_lr": 0.002
+  },
+  "git_sha": "acafd01ac9f850534d713be6250e6df52b3b8698",
+  "gpu": "NVIDIA RTX A5000 Laptop GPU",
+  "host": "DESKTOP-P6B2E0S",
+  "master_md5": "5570629a",
+  "novel44_md5": "b17de569",
+  "pretrain": {
+    "amp": true,
+    "batch_size": 512,
+    "ckpt_every": 2,
+    "epochs": 40,
+    "grad_clip": 5.0,
+    "head_hidden": 256,
+    "lr": 0.002,
+    "num_workers": 0,
+    "patience": 8,
+    "target_emb_dim": 64,
+    "val_frac": 0.05,
+    "warmup_epochs": 2,
+    "weight_decay": 1e-05
+  },
+  "python": "3.10.20",
+  "seeds": [
+    42,
+    79,
+    137
+  ],
+  "stage": "tabular_probe",
+  "utc": "2026-09-20T11:56:40Z",
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121"
+  }
+}

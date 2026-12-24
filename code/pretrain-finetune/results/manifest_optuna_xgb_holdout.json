@@ -1,0 +1,82 @@
+{
+  "arm29_features": {
+    "desc_block": "curated94",
+    "edge_stereo": true,
+    "gat_desc_block": "nested",
+    "gat_desc_n": 6,
+    "gat_epochs": 300,
+    "gat_head_concat": true,
+    "morgan_bits": 8192,
+    "morgan_chirality": true,
+    "morgan_radius": 2,
+    "node_chiral_tag": true,
+    "node_ring": true
+  },
+  "colsample_bylevel": 0.6030216420142067,
+  "colsample_bytree": 0.3913469320547283,
+  "corpus_csv": "code/data-expansion/kinase_corpus_ic50_decontam.csv",
+  "corpus_md5": "2a5cf4f2",
+  "cuda": true,
+  "external74_md5": "4bdcff94",
+  "finetune": {
+    "encoder_lr": 0.0001,
+    "head_lr": 0.002
+  },
+  "gamma": 8.723691872985661e-05,
+  "git_sha": "740754222708b2d8d3521333a8a151e183cef4cf",
+  "gpu": "NVIDIA RTX A5000 Laptop GPU",
+  "holdout_rmse": 0.522879948023782,
+  "holdout_rmse_incumbent": 0.5308308975212819,
+  "holdout_seed": 137,
+  "host": "DESKTOP-P6B2E0S",
+  "learning_rate": 0.027250397146344703,
+  "master_md5": "5570629a",
+  "max_delta_step": 1,
+  "max_depth": 10,
+  "median_best_iteration": 761,
+  "min_child_weight": 1,
+  "morgan_bits": 2048,
+  "n_trials": 200,
+  "novel44_md5": "b17de569",
+  "per_seed_rmse": [
+    0.52461,
+    0.50591
+  ],
+  "pretrain": {
+    "amp": true,
+    "batch_size": 512,
+    "ckpt_every": 2,
+    "epochs": 40,
+    "grad_clip": 5.0,
+    "head_hidden": 256,
+    "lr": 0.002,
+    "num_workers": 0,
+    "patience": 8,
+    "target_emb_dim": 64,
+    "val_frac": 0.05,
+    "warmup_epochs": 2,
+    "weight_decay": 1e-05
+  },
+  "probe_regime": "random",
+  "probe_rmse": 0.5144553302394634,
+  "probe_rmse_incumbent": 0.5273489954370005,
+  "python": "3.10.20",
+  "reg_alpha": 0.045068592720321925,
+  "reg_lambda": 0.0829282533654644,
+  "regime": "scaffold",
+  "search_rmse": 0.5152591804263895,
+  "seeds": [
+    42,
+    79,
+    137
+  ],
+  "stage": "optuna_xgb_holdout",
+  "subsample": 0.9960909527894041,
+  "utc": "2026-09-21T01:36:34Z",
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121"
+  }
+}

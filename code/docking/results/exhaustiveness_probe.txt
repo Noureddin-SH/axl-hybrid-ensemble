@@ -1,0 +1,36 @@
+exhaustiveness probe, the 12 Br compounds
+==================================================================
+exhaustiveness 10 against the reported 100; everything else
+identical. receptor structures\receptor_chainB.pdbqt, seed 42.
+
+ compound   exh 10  exh 100   delta  modes   tier exh10  tier exh100
+     Br-1   -6.283   -6.312  +0.029   9/9      Inactive     Inactive
+     Br-2   -7.521   -7.512  -0.009   9/9      Inactive     Inactive
+     Br-3   -8.824   -8.824  +0.000   9/8      Inactive     Inactive
+     Br-4   -9.113   -9.113  +0.000   9/9      Inactive     Inactive
+     Br-5   -9.005   -8.999  -0.006   9/9      Inactive     Inactive
+     Br-6   -9.064   -9.043  -0.021   9/8      Inactive     Inactive
+     Br-7   -9.410   -9.447  +0.037   9/9      Inactive     Inactive
+     Br-8   -9.127   -9.133  +0.006   9/9      Inactive     Inactive
+     Br-9   -9.132   -9.128  -0.004   9/9      Inactive     Inactive
+    Br-10   -9.054   -9.070  +0.016   9/8      Inactive     Inactive
+    Br-11   -9.038   -9.038  +0.000   9/8      Inactive     Inactive
+    Br-12   -9.244   -9.207  -0.037   9/9      Inactive     Inactive
+
+n = 12
+mean delta                +0.001 kcal/mol
+mean |delta|              0.014
+max  |delta|              0.037
+worse at exh 10           4 of 12
+tier changed              0 of 12
+total wall time           213 s
+
+HOW TO READ THE DELTA. A positive delta means exhaustiveness 10
+returned a WORSE (less negative) score, i.e. it missed the
+minimum the 100 search found. Exhaustiveness does not change the
+scoring function, only how reliably the search finds its
+minimum, so a delta is a search failure and not a different
+estimate of binding.
+
+THIS PROBE DOES NOT LICENSE ANY CLAIM ABOUT REPRODUCING
+DR NAFIE'S TIERS. See the docstring.

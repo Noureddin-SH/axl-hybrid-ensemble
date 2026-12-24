@@ -1,0 +1,4 @@
+ranking,column,promoted_moderate,n,top_n,overlap,correct,accuracy_pct,chance_pct,p_random_ge_model
+consensus,consensus_pIC50,Br-3,11,5,1,3,27.3,50.4,0.9872
+AXL-only,scaffold_axl_mean,Br-3,11,5,0,1,9.1,50.4,1.0
+TAM-family,scaffold_tam_mean,Br-3,11,5,1,3,27.3,50.4,0.9874

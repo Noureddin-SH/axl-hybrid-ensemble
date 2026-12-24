@@ -1,0 +1,60 @@
+Br-12: contacts of MODEL 6 of 9  <- NOT the best-scoring pose
+receptor structures/receptor_chainB.pdbqt (chain B, polar hydrogens present)
+
+Distances are in Angstrom. Atom names are the ones a viewer displays.
+A distance is a measurement; 05_interactions.py decides what counts as a bond.
+
+-- MET623 --
+   MET623 N    ... ligand H50  =  5.94
+   MET623 N    ... ligand H51  =  6.28
+   MET623 N    ... ligand C29  =  6.84
+   MET623 H    ... ligand H50  =  4.93
+   MET623 H    ... ligand H51  =  5.40
+   MET623 H    ... ligand C29  =  5.85
+   MET623 O    ... ligand H51  =  5.26
+   MET623 O    ... ligand H40  =  5.50
+   MET623 O    ... ligand H42  =  5.94
+
+-- ASP627 --
+   ASP627 N    ... ligand N33  =  3.19
+   ASP627 N    ... ligand H40  =  3.57
+   ASP627 N    ... ligand N32  =  3.84
+   ASP627 H    ... ligand N33  =  2.22
+   ASP627 H    ... ligand N32  =  3.01
+   ASP627 H    ... ligand H40  =  3.13
+   ASP627 OD1  ... ligand N33  =  5.20
+   ASP627 OD1  ... ligand N32  =  5.81
+   ASP627 OD1  ... ligand N7   =  6.15
+   ASP627 OD2  ... ligand N33  =  3.24
+   ASP627 OD2  ... ligand N32  =  3.72
+   ASP627 OD2  ... ligand N7   =  4.25
+   ASP627 O    ... ligand H40  =  4.56
+   ASP627 O    ... ligand C5   =  4.80
+   ASP627 O    ... ligand H39  =  4.98
+
+-- ASP690 --
+   ASP690 N    ... ligand Br28  =  6.59
+   ASP690 N    ... ligand H46  =  6.97
+   ASP690 N    ... ligand C21  =  7.23
+   ASP690 H    ... ligand Br28  =  5.92
+   ASP690 H    ... ligand H46  =  6.73
+   ASP690 H    ... ligand C21  =  7.12
+   ASP690 OD1  ... ligand H46  =  3.67
+   ASP690 OD1  ... ligand C21  =  3.82
+   ASP690 OD1  ... ligand C20  =  4.20
+   ASP690 OD2  ... ligand N22  =  3.55
+   ASP690 OD2  ... ligand C23  =  3.68
+   ASP690 OD2  ... ligand C21  =  3.74
+   ASP690 O    ... ligand N22  =  7.88
+   ASP690 O    ... ligand H46  =  8.09
+   ASP690 O    ... ligand C21  =  8.17
+
+-- the bromine, which ACCEPTORS = {OA, NA, SA} excludes --
+   ligand Br28: six nearest receptor atoms
+      LYS 567 HZ1  (type HD) =  3.31
+      LEU 620 CD1  (type C ) =  4.03
+      LYS 567 NZ   (type N ) =  4.27
+      VAL 550 CG1  (type C ) =  4.37
+      ASP 690 OD1  (type OA) =  4.45
+      LYS 567 CD   (type C ) =  4.48
+

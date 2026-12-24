@@ -1,0 +1,12 @@
+17_box_probe.py, padding 12 against the reported padding 8
+
+redock of the crystal ligand in the pad-12 box: RMSD 0.262 A, affinity -9.315 kcal/mol
+padding 8 gave RMSD 0.213 A and -9.334 kcal/mol
+
+affected    n=6  mean delta -0.027  max |delta| 0.166  moved beyond 0.05: 3 of 6
+borderline  n=1  mean delta +0.036  max |delta| 0.036  moved beyond 0.05: 0 of 1
+has room    n=3  mean delta -0.006  max |delta| 0.097  moved beyond 0.05: 1 of 3
+
+pad-12 poses that lie OUTSIDE the old box: 0 of 10
+
+still within 2 A of a face in the pad-12 box: 0 of 10

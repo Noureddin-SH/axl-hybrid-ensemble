@@ -1,0 +1,13 @@
+step,n_in,n_out
+Papyrus rows scanned,,60664860
+kinase + WT + unambiguously typed,60664860.0,291389
+drop ALL AXL records (P30530),291389.0,290503
+keep exact relations only ('='),290503.0,215163
+drop rows with no usable pchembl,215163.0,215163
+drop missing SMILES,215163.0,215163
+drop unparseable / empty after salt strip,215163.0,215162
+"after median dedup (target, structure, type)",215162.0,215159
+"drop PAINS (10,015 flagged)",215159.0,205144
+IC50-only subset,205144.0,156794
+merged merged3_kinase_all_types.csv after cross-source dedup,632424.0,497743
+merged merged3_kinase_ic50.csv after cross-source dedup,482424.0,364870

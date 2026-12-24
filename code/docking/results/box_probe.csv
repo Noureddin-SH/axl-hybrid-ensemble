@@ -1,0 +1,11 @@
+safe,label,group,n_heavy,affinity_pad8,affinity_pad12,delta,clearance_pad8,axis_pad8,clearance_pad12,axis_pad12,newpose_in_old_box,escaped_old_box,seconds,error
+B4,B4,affected,32,-7.386,-7.322,+0.064,0.22,z,4.37,z,0.37,no,198.7,
+B1,B1,affected,31,-7.165,-7.331,-0.166,0.70,z,7.88,z,3.88,no,180.3,
+Br-12,Br-12,affected,36,-9.207,-9.212,-0.005,1.01,z,5.03,z,1.03,no,180.1,
+Br-4,Br-4,affected,36,-9.113,-9.063,+0.050,1.12,z,5.18,z,1.18,no,198.0,
+Br-11,Br-11,affected,36,-9.038,-9.062,-0.024,1.13,z,5.11,z,1.11,no,195.5,
+B5,B5,affected,30,-6.532,-6.610,-0.078,1.64,z,5.47,z,1.47,no,191.3,
+Br-8,Br-8,borderline,35,-9.133,-9.097,+0.036,2.33,z,6.42,z,2.42,no,134.7,
+Br-7,Br-7,has room,35,-9.447,-9.406,+0.041,3.70,z,7.76,z,3.76,no,171.7,
+Br-1,Br-1,has room,15,-6.312,-6.275,+0.037,8.50,y,12.49,y,8.49,no,23.6,
+2f,2f,has room,19,-6.076,-6.173,-0.097,8.60,y,12.19,y,8.19,no,70.4,

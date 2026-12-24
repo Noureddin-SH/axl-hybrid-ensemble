@@ -1,0 +1,7 @@
+arm,regime,seed,start,after_finite,after_orthogonal,after_variance,after_correlation
+arm13_desc_curated_fp,random,42,94,94,94,93,76
+arm13_desc_curated_fp,random,79,94,94,94,93,76
+arm13_desc_curated_fp,random,137,94,94,94,93,76
+arm13_desc_curated_fp,scaffold,42,94,94,94,93,76
+arm13_desc_curated_fp,scaffold,79,94,94,94,93,76
+arm13_desc_curated_fp,scaffold,137,94,94,94,93,76

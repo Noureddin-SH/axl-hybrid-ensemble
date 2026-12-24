@@ -1,0 +1,35 @@
+# conda env create -f environment.yml && conda activate axl
+#
+# numpy must come from pip. The conda-forge build breaks torch on this
+# platform; it was tried and reverted.
+#
+# torch needs the CUDA 12.1 wheel index:
+#   pip install torch==2.5.1+cu121 --extra-index-url https://download.pytorch.org/whl/cu121
+#
+# torch-scatter, torch-sparse and torch-cluster are optional. On Windows they
+# emit "WinError 127" warnings at import and torch_geometric disables them;
+# that is expected and nothing in this repository depends on them.
+#
+# Docking runs in a separate environment; see code/docking/PROTOCOL.md.
+name: axl
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - numpy==2.2.6
+      - pandas==2.3.3
+      - scipy==1.15.2
+      - scikit-learn==1.7.2
+      - matplotlib==3.10.9
+      - seaborn==0.13.2
+      - tqdm==4.67.3
+      - joblib==1.5.3
+      - rdkit==2025.9.5
+      - xgboost==3.2.0
+      - optuna==4.8.0
+      - shap==0.49.1
+      - torch==2.5.1
+      - torch-geometric==2.7.0
+      - transformers==5.12.1

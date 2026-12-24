@@ -1,0 +1,60 @@
+Br-2: contacts of MODEL 5 of 9  <- NOT the best-scoring pose
+receptor structures/receptor_chainB.pdbqt (chain B, polar hydrogens present)
+
+Distances are in Angstrom. Atom names are the ones a viewer displays.
+A distance is a measurement; 05_interactions.py decides what counts as a bond.
+
+-- MET623 --
+   MET623 N    ... ligand N14  =  3.17
+   MET623 N    ... ligand H29  =  3.79
+   MET623 N    ... ligand C13  =  3.92
+   MET623 H    ... ligand N14  =  2.23
+   MET623 H    ... ligand H30  =  3.03
+   MET623 H    ... ligand C15  =  3.03
+   MET623 O    ... ligand H29  =  3.05
+   MET623 O    ... ligand C13  =  3.32
+   MET623 O    ... ligand N14  =  3.51
+
+-- ASP627 --
+   ASP627 N    ... ligand H27  =  4.14
+   ASP627 N    ... ligand N8   =  4.95
+   ASP627 N    ... ligand N7   =  5.24
+   ASP627 H    ... ligand H27  =  3.75
+   ASP627 H    ... ligand N8   =  4.42
+   ASP627 H    ... ligand N7   =  4.57
+   ASP627 OD1  ... ligand H24  =  3.23
+   ASP627 OD1  ... ligand C0   =  3.54
+   ASP627 OD1  ... ligand C1   =  4.20
+   ASP627 OD2  ... ligand C0   =  3.58
+   ASP627 OD2  ... ligand H24  =  3.67
+   ASP627 OD2  ... ligand C4   =  3.72
+   ASP627 O    ... ligand H24  =  6.52
+   ASP627 O    ... ligand H27  =  6.76
+   ASP627 O    ... ligand C0   =  6.86
+
+-- ASP690 --
+   ASP690 N    ... ligand H33  =  4.50
+   ASP690 N    ... ligand Br20  =  5.22
+   ASP690 N    ... ligand C21  =  5.54
+   ASP690 H    ... ligand H33  =  4.48
+   ASP690 H    ... ligand Br20  =  4.60
+   ASP690 H    ... ligand C21  =  5.43
+   ASP690 OD1  ... ligand H33  =  2.59
+   ASP690 OD1  ... ligand C21  =  3.42
+   ASP690 OD1  ... ligand Br20  =  3.90
+   ASP690 OD2  ... ligand H33  =  3.20
+   ASP690 OD2  ... ligand H34  =  3.69
+   ASP690 OD2  ... ligand C21  =  3.92
+   ASP690 O    ... ligand H33  =  6.56
+   ASP690 O    ... ligand C21  =  7.65
+   ASP690 O    ... ligand H34  =  7.94
+
+-- the bromine, which ACCEPTORS = {OA, NA, SA} excludes --
+   ligand Br20: six nearest receptor atoms
+      LYS 567 HZ1  (type HD) =  3.84
+      ASP 690 OD1  (type OA) =  3.90
+      MET 679 CG   (type C ) =  3.99
+      MET 679 SD   (type SA) =  4.09
+      MET 598 CE   (type C ) =  4.14
+      ALA 689 CB   (type C ) =  4.39
+

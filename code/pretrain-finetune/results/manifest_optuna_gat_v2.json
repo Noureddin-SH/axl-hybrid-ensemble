@@ -1,0 +1,108 @@
+{
+  "argmin_rmse": 0.5417848595412588,
+  "arm29_features": {
+    "desc_block": "curated94",
+    "edge_stereo": true,
+    "gat_desc_block": "nested",
+    "gat_desc_n": 6,
+    "gat_epochs": 300,
+    "gat_head_concat": true,
+    "morgan_bits": 8192,
+    "morgan_chirality": true,
+    "morgan_radius": 2,
+    "node_chiral_tag": true,
+    "node_ring": true
+  },
+  "batch_size": 128,
+  "chosen_trial": 27,
+  "corpus_csv": "code/data-expansion/kinase_corpus_ic50_decontam.csv",
+  "corpus_md5": "2a5cf4f2",
+  "cuda": true,
+  "dropout": 0.0922510199070993,
+  "enc_lr_mult": 0.8466497006085941,
+  "external74_md5": "4bdcff94",
+  "finetune": {
+    "encoder_lr": 0.0001,
+    "head_lr": 0.002
+  },
+  "git_sha": "740754222708b2d8d3521333a8a151e183cef4cf",
+  "gpu": "NVIDIA RTX A5000 Laptop GPU",
+  "heads": 8,
+  "hidden_dim": 256,
+  "holdout_rmse": 0.5469711685112117,
+  "holdout_rmse_incumbent": 0.5698089532466749,
+  "host": "DESKTOP-P6B2E0S",
+  "init": "pretrained",
+  "lr": 0.004559649666889995,
+  "master_md5": "5570629a",
+  "n_trials": 34,
+  "n_within_one_se": 9,
+  "novel44_md5": "b17de569",
+  "num_layers": 3,
+  "objective_se": 0.007008443392544661,
+  "pretrain": {
+    "amp": true,
+    "batch_size": 512,
+    "ckpt_every": 2,
+    "epochs": 40,
+    "grad_clip": 5.0,
+    "head_hidden": 256,
+    "lr": 0.002,
+    "num_workers": 0,
+    "patience": 8,
+    "target_emb_dim": 64,
+    "val_frac": 0.05,
+    "warmup_epochs": 2,
+    "weight_decay": 1e-05
+  },
+  "python": "3.10.20",
+  "regime": "scaffold",
+  "search_rmse": 0.54569307979142,
+  "search_seed": 42,
+  "seeds": [
+    42,
+    79,
+    137
+  ],
+  "stage": "optuna_gat_v2",
+  "unseen": [
+    {
+      "delta": -0.02008905358205082,
+      "incumbent": 0.5641261876506419,
+      "regime": "scaffold",
+      "seed": 79,
+      "tuned": 0.5440371340685911
+    },
+    {
+      "delta": -0.021492476964695695,
+      "incumbent": 0.5674713601149616,
+      "regime": "scaffold",
+      "seed": 137,
+      "tuned": 0.5459788831502659
+    },
+    {
+      "delta": -0.0202525200582212,
+      "incumbent": 0.5732023746951547,
+      "regime": "random",
+      "seed": 42,
+      "tuned": 0.5529498546369335
+    },
+    {
+      "delta": -0.02951708833688471,
+      "incumbent": 0.5744358905259415,
+      "regime": "random",
+      "seed": 79,
+      "tuned": 0.5449188021890568
+    }
+  ],
+  "unseen_total": 4,
+  "unseen_wins": 4,
+  "utc": "2026-09-21T05:20:54Z",
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121"
+  },
+  "weight_decay": 0.007354139985647295
+}

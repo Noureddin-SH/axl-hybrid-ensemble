@@ -1,0 +1,4 @@
+configuration,tag,blend,alpha,cvplus_guarantee,old_band_halfwidth,old_band_width,cvplus_mean_width_73,cvplus_mean_width_44,coverage_73_old_band,coverage_73_cvplus,n_73
+ranking,_big,w000,0.1,0.80 (1 - 2*alpha),0.9561,1.9123,2.2633,2.5432,0.7397,0.7534,73
+accuracy,_384tuned,w025,0.1,0.80 (1 - 2*alpha),0.8897,1.7793,1.9099,1.9821,0.7397,0.6164,73
+general,_warmfix2,w050,0.1,0.80 (1 - 2*alpha),0.8808,1.7616,1.9,1.9927,0.6438,0.589,73

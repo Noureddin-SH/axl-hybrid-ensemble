@@ -1,0 +1,7 @@
+configuration,blend,data,n_73,RMSE_73,MAE_73,R2_73,Spearman_73,band_halfwidth,n_active_of_44,max_pred_44
+ranking,w000,reported,73,0.9094,0.7725,-2.3001,0.517,0.9561,4,7.435
+ranking,w000,clean,73,0.9283,0.7329,-2.4389,0.483,0.937,0,6.563
+accuracy,w025,reported,73,0.8322,0.6651,-1.7636,0.4388,0.8897,0,6.32
+accuracy,w025,clean,73,0.8211,0.6454,-1.6905,0.4087,0.8881,0,6.192
+balanced,w050,reported,73,0.8575,0.7382,-1.9341,0.5329,0.8808,1,7.105
+balanced,w050,clean,73,0.8429,0.6932,-1.8355,0.5016,0.8826,0,6.643

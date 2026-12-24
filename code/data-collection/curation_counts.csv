@@ -1,0 +1,37 @@
+stage,step,n_in,n_out,n_removed,note
+ChEMBL,raw IC50 records,,4095,,
+ChEMBL,exact relation (=),4095,2663,1432,
+ChEMBL,drop ChEMBL quality flags,2663,2655,8,
+ChEMBL,unit conversion -> nM,2641,2641,0,
+ChEMBL,saved (exact file),,2641,,2274 unique
+BindingDB,parsed rows,6427,6427,0,skipped unparsable lines
+BindingDB,AXL-only (P30530),6427,5911,516,
+BindingDB,"exact relation (drop <,>)",5276,3028,2248,
+BindingDB,numeric coercion (>0 nM),3028,3028,0,
+BindingDB,saved (exact file),,3028,,2625 unique
+PubChem,raw rows,,7297,,
+PubChem,AXL + IC50,,4352,,
+PubChem,"exact relation (drop <,>)",,2667,,
+PubChem,CID->SMILES merge,,2658,,
+PubChem,saved (exact file),,2658,,2316 unique
+Papyrus,AXL IC50 (high quality),,710,,
+Papyrus,saved (exact file),,710,,710 unique
+GtoPdb,AXL IC50 interactions,,19,,
+GtoPdb,"exact relation (drop <,>)",,17,,
+GtoPdb,saved (exact file),,16,,16 unique
+Combine,raw: chembl,,2641,,
+Combine,raw: bindingdb,,3028,,
+Combine,raw: pubchem,,2658,,
+Combine,raw: papyrus,,710,,
+Combine,raw: gtopdb,,16,,
+Combine,pooled & parsed,9053,9053,0,-0 unparseable
+Combine,net-new: BindingDB,,270,,2615 unique
+Combine,net-new: ChEMBL,,180,,2274 unique
+Combine,net-new: GtoPdb,,5,,16 unique
+Combine,net-new: Papyrus,,62,,710 unique
+Combine,net-new: PubChem,,511,,2316 unique
+Combine,master (median dedup),,3384,,
+Clean-isomeric,rows in,,3384,,
+Clean-isomeric,drop invalid SMILES,3384,3384,0,
+Clean-isomeric,drop PAINS,3384,3322,62,
+Clean-isomeric,post-salt re-dedup (final),3322,3320,2,

@@ -1,0 +1,139 @@
+{
+  "arm29_features": {
+    "desc_block": "curated94",
+    "edge_stereo": true,
+    "gat_desc_block": "nested",
+    "gat_desc_n": 6,
+    "gat_epochs": 300,
+    "gat_head_concat": true,
+    "morgan_bits": 8192,
+    "morgan_chirality": true,
+    "morgan_radius": 2,
+    "node_chiral_tag": true,
+    "node_ring": true
+  },
+  "blends": [
+    "ridge",
+    "w000",
+    "w025",
+    "w040",
+    "w050",
+    "w060",
+    "w075",
+    "w100"
+  ],
+  "corpus_csv": "code/data-expansion/merged4_ic50_from_alltypes_decontam3797.csv",
+  "corpus_md5": "d30f6ee3",
+  "cuda": true,
+  "enc_dims": {
+    "heads": 8,
+    "hidden_dim": 384,
+    "num_layers": 4
+  },
+  "encoder": "code/pretrain-finetune/checkpoints/encoder_pretrained_big.pt",
+  "external74_md5": "4bdcff94",
+  "final_graph_best_epoch": 146,
+  "finetune": {
+    "encoder_lr": 0.0001,
+    "head_lr": 0.002
+  },
+  "git_sha": "039bae3768759889b7197ca92ab0b49358b8fd15",
+  "gpu": "NVIDIA RTX A5000 Laptop GPU",
+  "graph_refit_option": "(a) ported gat_train, early-stopped on its own 12% carve: the same estimator as the reported arm, trained on about 88% of the master. NOT a full-data model.",
+  "graph_trained_on_fraction": 0.88,
+  "host": "DESKTOP-P6B2E0S",
+  "interval_note": "oof_band_halfwidths is a constant band and is NOT CV+. Real CV+ is in results/cvplus_*.csv.",
+  "legacy_corpus_csv": "code/data-expansion/kinase_corpus_ic50_decontam.csv",
+  "legacy_master_md5": "5570629a",
+  "master_csv": "code/data-expansion/axl_master_expanded.csv",
+  "master_md5": "c56d1a2e",
+  "median_fold_epochs": 49,
+  "n_active_of_44": {
+    "ridge": 1,
+    "w000": 4,
+    "w025": 4,
+    "w040": 2,
+    "w050": 1,
+    "w060": 1,
+    "w075": 0,
+    "w100": 0
+  },
+  "n_base_refits": 6,
+  "n_base_trees": 400,
+  "n_extra_features": 0,
+  "n_master": 3797,
+  "novel44_md5": "b17de569",
+  "objective": "mse",
+  "oof_band_halfwidths": {
+    "ridge": 0.8825704134221477,
+    "w000": 0.9561287939884761,
+    "w025": 0.8914006388088784,
+    "w040": 0.8826154471653844,
+    "w050": 0.880803669370517,
+    "w060": 0.8828329761445489,
+    "w075": 0.8930967835414209,
+    "w100": 0.9329906118491682
+  },
+  "pretrain": {
+    "amp": true,
+    "batch_size": 512,
+    "ckpt_every": 2,
+    "dropout": 0.207,
+    "epochs": 40,
+    "grad_clip": 5.0,
+    "head_hidden": 256,
+    "lr": 0.002,
+    "num_workers": 0,
+    "patience": 8,
+    "target_emb_dim": 64,
+    "val_frac": 0.05,
+    "warmup_epochs": 2,
+    "weight_decay": 1e-05
+  },
+  "python": "3.10.20",
+  "ridge_w": [
+    0.609892641714608,
+    0.3911013721245856
+  ],
+  "search_features": {
+    "desc_block": "curated94",
+    "edge_stereo": true,
+    "gat_desc_block": "nested",
+    "gat_desc_n": 6,
+    "gat_epochs": 300,
+    "gat_head_concat": true,
+    "morgan_bits": 2048,
+    "morgan_chirality": true,
+    "morgan_radius": 2,
+    "node_chiral_tag": true,
+    "node_ring": true
+  },
+  "seeds": [
+    42,
+    79,
+    137
+  ],
+  "stage": "prediction_model_warmfix2",
+  "tag": "_warmfix2",
+  "tuned_gat": {
+    "batch_size": 128,
+    "dropout": 0.0922510199070993,
+    "enc_lr_mult": 0.8466497006085941,
+    "heads": 8,
+    "hidden_dim": 384,
+    "init": "pretrained",
+    "lr": 0.004559649666889995,
+    "num_layers": 4,
+    "weight_decay": 0.007354139985647295
+  },
+  "tuned_gat_path": "(default optuna_gat_best.json)",
+  "utc": "2026-09-28T07:54:38Z",
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121"
+  },
+  "weighting": "upper",
+  "xgb_warmstart_perfold": true
+}

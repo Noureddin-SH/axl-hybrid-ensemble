@@ -1,0 +1,13 @@
+step,n_in,n_out
+BindingDB rows scanned,,3237047
+rows on a human kinase target,3237047.0,733951
+drop ALL AXL records (P30530),733951.0,727807
+"long form, exact relations only (192,006 censored dropped)",,536032
+drop non-positive values,536032.0,535992
+drop missing SMILES,535992.0,535992
+drop unparseable / empty after salt strip,535992.0,535849
+"after median dedup (target, structure, type)",535849.0,371921
+"drop PAINS (15,513 flagged)",371921.0,356408
+IC50-only subset,356408.0,298736
+merged merged_kinase_all_types.csv after cross-source dedup,705282.0,427280
+merged merged_kinase_ic50.csv after cross-source dedup,560189.0,325630

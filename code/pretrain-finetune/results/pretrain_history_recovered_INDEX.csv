@@ -1,0 +1,6 @@
+tag,enc_dims,n_epochs,best_val_rmse,final_val_rmse,total_minutes,emb_lr_mult,emb_weight_decay,source_log,csv
+_xl,512/8/4,28,0.7401,0.7548,132.1,1.0,on,log_QUEUE_20260923.txt,pretrain_history_recovered_xl.csv
+_bigcond,384/8/4,40,0.6521,0.6538,126.0,20.0,OFF,log_QUEUE_20260923.txt,pretrain_history_recovered_bigcond.csv
+_deep,384/8/5,9,1.0303,1.2674,23.8,1.0,on,log_QUEUE_20260923.txt,pretrain_history_recovered_deep.csv
+_cond,256/8/3,40,0.652,0.653,50.6,20.0,OFF,log_STEP7_conditioning.txt,pretrain_history_recovered_cond.csv
+_big,384/8/4,40,0.6531,0.6532,161.9,1.0,on,log_STEPS_345.txt,pretrain_history_recovered_big.csv

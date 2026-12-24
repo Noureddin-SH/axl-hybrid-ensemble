@@ -1,0 +1,18 @@
+# pip install -r requirements.txt
+# For CUDA 12.1, install torch first:
+#   pip install torch==2.5.1+cu121 --extra-index-url https://download.pytorch.org/whl/cu121
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.2
+scikit-learn==1.7.2
+matplotlib==3.10.9
+seaborn==0.13.2
+tqdm==4.67.3
+joblib==1.5.3
+rdkit==2025.9.5
+xgboost==3.2.0
+optuna==4.8.0
+shap==0.49.1
+torch==2.5.1
+torch-geometric==2.7.0
+transformers==5.12.1

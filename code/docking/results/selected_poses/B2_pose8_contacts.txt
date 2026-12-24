@@ -1,0 +1,60 @@
+B2: contacts of MODEL 8 of 9  <- NOT the best-scoring pose
+receptor structures/receptor_chainB.pdbqt (chain B, polar hydrogens present)
+
+Distances are in Angstrom. Atom names are the ones a viewer displays.
+A distance is a measurement; 05_interactions.py decides what counts as a bond.
+
+-- MET623 --
+   MET623 N    ... ligand O28  =  3.06
+   MET623 N    ... ligand H51  =  3.74
+   MET623 N    ... ligand C29  =  3.89
+   MET623 H    ... ligand O28  =  2.04
+   MET623 H    ... ligand H51  =  2.93
+   MET623 H    ... ligand C29  =  2.96
+   MET623 O    ... ligand H48  =  3.36
+   MET623 O    ... ligand O28  =  3.87
+   MET623 O    ... ligand C27  =  4.11
+
+-- ASP627 --
+   ASP627 N    ... ligand H46  =  5.13
+   ASP627 N    ... ligand S24  =  5.86
+   ASP627 N    ... ligand C26  =  6.18
+   ASP627 H    ... ligand H46  =  5.09
+   ASP627 H    ... ligand S24  =  5.83
+   ASP627 H    ... ligand C26  =  6.07
+   ASP627 OD1  ... ligand S24  =  6.01
+   ASP627 OD1  ... ligand C20  =  6.92
+   ASP627 OD1  ... ligand C19  =  6.99
+   ASP627 OD2  ... ligand S24  =  5.22
+   ASP627 OD2  ... ligand C22  =  6.22
+   ASP627 OD2  ... ligand C21  =  6.24
+   ASP627 O    ... ligand S24  =  7.73
+   ASP627 O    ... ligand H46  =  7.90
+   ASP627 O    ... ligand H50  =  8.90
+
+-- ASP690 --
+   ASP690 N    ... ligand H34  =  5.10
+   ASP690 N    ... ligand H33  =  5.71
+   ASP690 N    ... ligand C3   =  5.84
+   ASP690 H    ... ligand H34  =  4.45
+   ASP690 H    ... ligand H33  =  5.15
+   ASP690 H    ... ligand C3   =  5.26
+   ASP690 OD1  ... ligand H34  =  3.05
+   ASP690 OD1  ... ligand N4   =  3.27
+   ASP690 OD1  ... ligand N5   =  3.29
+   ASP690 OD2  ... ligand H41  =  2.61
+   ASP690 OD2  ... ligand H40  =  2.80
+   ASP690 OD2  ... ligand O8   =  3.29
+   ASP690 O    ... ligand H40  =  6.38
+   ASP690 O    ... ligand H41  =  7.16
+   ASP690 O    ... ligand C15  =  7.36
+
+-- the bromine, which ACCEPTORS = {OA, NA, SA} excludes --
+   ligand Br13: six nearest receptor atoms
+      ARG 676 HE   (type HD) =  4.96
+      ARG 676 HH21 (type HD) =  5.56
+      GLU 546 CG   (type C ) =  5.58
+      ASP 672 OD2  (type OA) =  5.69
+      ARG 676 NE   (type N ) =  5.70
+      GLU 546 CA   (type C ) =  5.97
+

@@ -1,0 +1,60 @@
+B3: contacts of MODEL 1 of 9 (the best-scoring pose)
+receptor structures/receptor_chainB.pdbqt (chain B, polar hydrogens present)
+
+Distances are in Angstrom. Atom names are the ones a viewer displays.
+A distance is a measurement; 05_interactions.py decides what counts as a bond.
+
+-- MET623 --
+   MET623 N    ... ligand O0   =  2.85
+   MET623 N    ... ligand C1   =  3.93
+   MET623 N    ... ligand H49  =  4.30
+   MET623 H    ... ligand O0   =  1.92
+   MET623 H    ... ligand C1   =  3.00
+   MET623 H    ... ligand H50  =  3.41
+   MET623 O    ... ligand H36  =  2.38
+   MET623 O    ... ligand C3   =  3.34
+   MET623 O    ... ligand H35  =  3.53
+
+-- ASP627 --
+   ASP627 N    ... ligand H38  =  3.19
+   ASP627 N    ... ligand C7   =  4.08
+   ASP627 N    ... ligand C6   =  4.21
+   ASP627 H    ... ligand H38  =  2.72
+   ASP627 H    ... ligand H47  =  3.35
+   ASP627 H    ... ligand C7   =  3.58
+   ASP627 OD1  ... ligand H38  =  4.26
+   ASP627 OD1  ... ligand H47  =  5.24
+   ASP627 OD1  ... ligand C7   =  5.28
+   ASP627 OD2  ... ligand H38  =  2.57
+   ASP627 OD2  ... ligand H47  =  3.23
+   ASP627 OD2  ... ligand C7   =  3.48
+   ASP627 O    ... ligand H38  =  5.28
+   ASP627 O    ... ligand H47  =  5.58
+   ASP627 O    ... ligand C7   =  6.33
+
+-- ASP690 --
+   ASP690 N    ... ligand H54  =  4.37
+   ASP690 N    ... ligand C31  =  5.36
+   ASP690 N    ... ligand H53  =  5.45
+   ASP690 H    ... ligand H54  =  3.77
+   ASP690 H    ... ligand C31  =  4.67
+   ASP690 H    ... ligand H53  =  4.89
+   ASP690 OD1  ... ligand H53  =  2.88
+   ASP690 OD1  ... ligand H40  =  3.02
+   ASP690 OD1  ... ligand H54  =  3.22
+   ASP690 OD2  ... ligand H40  =  2.72
+   ASP690 OD2  ... ligand Br13  =  3.58
+   ASP690 OD2  ... ligand C11  =  3.69
+   ASP690 O    ... ligand H40  =  7.18
+   ASP690 O    ... ligand H54  =  7.28
+   ASP690 O    ... ligand H53  =  7.73
+
+-- the bromine, which ACCEPTORS = {OA, NA, SA} excludes --
+   ligand Br13: six nearest receptor atoms
+      ASP 690 OD2  (type OA) =  3.58
+      GLU 546 H    (type HD) =  3.62
+      LYS 567 HZ3  (type HD) =  3.68
+      GLY 545 CA   (type C ) =  3.90
+      ASP 690 OD1  (type OA) =  3.92
+      LYS 567 HZ1  (type HD) =  4.06
+

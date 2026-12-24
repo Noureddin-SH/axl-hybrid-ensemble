@@ -1,0 +1,793 @@
+molecule,regime,seed,baseline,group,kind,signed,absolute
+Br-8,random,42,zero,element,node,0.8083058595657349,2.6112282276153564
+Br-8,random,42,zero,degree,node,1.003037452697754,2.915375232696533
+Br-8,random,42,zero,hydrogens,node,0.36252593994140625,1.9433881044387817
+Br-8,random,42,zero,aromatic,node,-0.38197585940361023,0.5431751608848572
+Br-8,random,42,zero,formal_charge,node,0.29943525791168213,0.3600980043411255
+Br-8,random,42,zero,MolWt,descriptor,0.012690460309386253,0.012690460309386253
+Br-8,random,42,zero,MolLogP,descriptor,-0.014861269854009151,0.014861269854009151
+Br-8,random,42,zero,TPSA,descriptor,-0.009015166200697422,0.009015166200697422
+Br-8,random,42,zero,NumHDonors,descriptor,-0.06087440252304077,0.06087440252304077
+Br-8,random,42,zero,NumHAcceptors,descriptor,-0.021409576758742332,0.021409576758742332
+Br-8,random,42,zero,NumRotatableBonds,descriptor,-0.021115617826581,0.021115617826581
+Br-9,random,42,zero,element,node,0.9736084342002869,2.4962661266326904
+Br-9,random,42,zero,degree,node,1.1589457988739014,2.7140207290649414
+Br-9,random,42,zero,hydrogens,node,0.2512827515602112,1.979628086090088
+Br-9,random,42,zero,aromatic,node,-0.411357581615448,0.5455196499824524
+Br-9,random,42,zero,formal_charge,node,0.28268811106681824,0.36595356464385986
+Br-9,random,42,zero,MolWt,descriptor,0.004165894351899624,0.004165894351899624
+Br-9,random,42,zero,MolLogP,descriptor,-0.03451668471097946,0.03451668471097946
+Br-9,random,42,zero,TPSA,descriptor,-0.008407585322856903,0.008407585322856903
+Br-9,random,42,zero,NumHDonors,descriptor,-0.05844932794570923,0.05844932794570923
+Br-9,random,42,zero,NumHAcceptors,descriptor,-0.02147175744175911,0.02147175744175911
+Br-9,random,42,zero,NumRotatableBonds,descriptor,-0.02383635938167572,0.02383635938167572
+Br-1,random,42,zero,element,node,0.5640928745269775,1.6302294731140137
+Br-1,random,42,zero,degree,node,0.29772037267684937,1.3623484373092651
+Br-1,random,42,zero,hydrogens,node,0.411881685256958,0.9887153506278992
+Br-1,random,42,zero,aromatic,node,-0.1386726349592209,0.1386726349592209
+Br-1,random,42,zero,formal_charge,node,0.2363603115081787,0.2493278980255127
+Br-1,random,42,zero,MolWt,descriptor,-0.036571353673934937,0.036571353673934937
+Br-1,random,42,zero,MolLogP,descriptor,0.041757822036743164,0.041757822036743164
+Br-1,random,42,zero,TPSA,descriptor,-0.08126340061426163,0.08126340061426163
+Br-1,random,42,zero,NumHDonors,descriptor,-0.012862776406109333,0.012862776406109333
+Br-1,random,42,zero,NumHAcceptors,descriptor,-0.04010353237390518,0.04010353237390518
+Br-1,random,42,zero,NumRotatableBonds,descriptor,-0.034123435616493225,0.034123435616493225
+Start 0 (B-series),random,42,zero,element,node,1.4352582693099976,3.567136526107788
+Start 0 (B-series),random,42,zero,degree,node,0.6628152132034302,2.5726051330566406
+Start 0 (B-series),random,42,zero,hydrogens,node,0.2778494358062744,2.480900764465332
+Start 0 (B-series),random,42,zero,aromatic,node,-0.4208541512489319,0.5534473061561584
+Start 0 (B-series),random,42,zero,formal_charge,node,0.21813926100730896,0.2667284905910492
+Start 0 (B-series),random,42,zero,MolWt,descriptor,-0.06891421973705292,0.06891421973705292
+Start 0 (B-series),random,42,zero,MolLogP,descriptor,-0.051760233938694,0.051760233938694
+Start 0 (B-series),random,42,zero,TPSA,descriptor,-0.053184494376182556,0.053184494376182556
+Start 0 (B-series),random,42,zero,NumHDonors,descriptor,-0.013597014360129833,0.013597014360129833
+Start 0 (B-series),random,42,zero,NumHAcceptors,descriptor,-0.06156405061483383,0.06156405061483383
+Start 0 (B-series),random,42,zero,NumRotatableBonds,descriptor,-0.00476509565487504,0.00476509565487504
+B4,random,42,zero,element,node,0.1058824360370636,3.3041296005249023
+B4,random,42,zero,degree,node,0.3555864691734314,2.95413875579834
+B4,random,42,zero,hydrogens,node,0.6254781484603882,2.353128671646118
+B4,random,42,zero,aromatic,node,0.008151635527610779,0.43244320154190063
+B4,random,42,zero,formal_charge,node,0.16408690810203552,0.33000198006629944
+B4,random,42,zero,MolWt,descriptor,-0.013219245709478855,0.013219245709478855
+B4,random,42,zero,MolLogP,descriptor,0.03744703531265259,0.03744703531265259
+B4,random,42,zero,TPSA,descriptor,-0.10910087823867798,0.10910087823867798
+B4,random,42,zero,NumHDonors,descriptor,-0.058232784271240234,0.058232784271240234
+B4,random,42,zero,NumHAcceptors,descriptor,-0.0817994698882103,0.0817994698882103
+B4,random,42,zero,NumRotatableBonds,descriptor,0.009922761470079422,0.009922761470079422
+oxindole-control,random,42,zero,element,node,0.3290979564189911,3.4599900245666504
+oxindole-control,random,42,zero,degree,node,1.6624114513397217,3.4183218479156494
+oxindole-control,random,42,zero,hydrogens,node,1.3050870895385742,2.0640063285827637
+oxindole-control,random,42,zero,aromatic,node,0.42967838048934937,0.5668039321899414
+oxindole-control,random,42,zero,formal_charge,node,0.12657120823860168,0.2653978168964386
+oxindole-control,random,42,zero,MolWt,descriptor,0.008524230681359768,0.008524230681359768
+oxindole-control,random,42,zero,MolLogP,descriptor,0.020950203761458397,0.020950203761458397
+oxindole-control,random,42,zero,TPSA,descriptor,-0.0797431617975235,0.0797431617975235
+oxindole-control,random,42,zero,NumHDonors,descriptor,-0.01121350284665823,0.01121350284665823
+oxindole-control,random,42,zero,NumHAcceptors,descriptor,-0.05061062052845955,0.05061062052845955
+oxindole-control,random,42,zero,NumRotatableBonds,descriptor,-0.0048194751143455505,0.0048194751143455505
+Br-8,random,42,train-mean,element,node,0.9759262800216675,3.1569814682006836
+Br-8,random,42,train-mean,degree,node,1.5154887437820435,4.05117130279541
+Br-8,random,42,train-mean,hydrogens,node,0.24953725934028625,2.1232872009277344
+Br-8,random,42,train-mean,aromatic,node,0.3185759484767914,0.7572773694992065
+Br-8,random,42,train-mean,formal_charge,node,0.0008323774090968072,0.0010868069948628545
+Br-8,random,42,train-mean,MolWt,descriptor,0.013810322619974613,0.013810322619974613
+Br-8,random,42,train-mean,MolLogP,descriptor,-0.020100435242056847,0.020100435242056847
+Br-8,random,42,train-mean,TPSA,descriptor,-0.008633904159069061,0.008633904159069061
+Br-8,random,42,train-mean,NumHDonors,descriptor,-0.06760210543870926,0.06760210543870926
+Br-8,random,42,train-mean,NumHAcceptors,descriptor,-0.021210506558418274,0.021210506558418274
+Br-8,random,42,train-mean,NumRotatableBonds,descriptor,-0.02309390902519226,0.02309390902519226
+Br-9,random,42,train-mean,element,node,0.9884406924247742,2.950220823287964
+Br-9,random,42,train-mean,degree,node,1.6998194456100464,3.9363856315612793
+Br-9,random,42,train-mean,hydrogens,node,0.20970433950424194,2.235976457595825
+Br-9,random,42,train-mean,aromatic,node,0.3126804232597351,0.7081623673439026
+Br-9,random,42,train-mean,formal_charge,node,0.0008086338057182729,0.001067589852027595
+Br-9,random,42,train-mean,MolWt,descriptor,0.0045493971556425095,0.0045493971556425095
+Br-9,random,42,train-mean,MolLogP,descriptor,-0.04392433911561966,0.04392433911561966
+Br-9,random,42,train-mean,TPSA,descriptor,-0.00824167300015688,0.00824167300015688
+Br-9,random,42,train-mean,NumHDonors,descriptor,-0.06598807126283646,0.06598807126283646
+Br-9,random,42,train-mean,NumHAcceptors,descriptor,-0.02154521644115448,0.02154521644115448
+Br-9,random,42,train-mean,NumRotatableBonds,descriptor,-0.02600034885108471,0.02600034885108471
+Br-1,random,42,train-mean,element,node,1.2627227306365967,1.9495960474014282
+Br-1,random,42,train-mean,degree,node,0.8749762773513794,2.09606671333313
+Br-1,random,42,train-mean,hydrogens,node,0.012292739003896713,1.2194839715957642
+Br-1,random,42,train-mean,aromatic,node,0.23865632712841034,0.4777223467826843
+Br-1,random,42,train-mean,formal_charge,node,0.000418608367908746,0.0006661673542112112
+Br-1,random,42,train-mean,MolWt,descriptor,-0.05390820652246475,0.05390820652246475
+Br-1,random,42,train-mean,MolLogP,descriptor,0.02352258749306202,0.02352258749306202
+Br-1,random,42,train-mean,TPSA,descriptor,-0.08497543632984161,0.08497543632984161
+Br-1,random,42,train-mean,NumHDonors,descriptor,-0.02391914464533329,0.02391914464533329
+Br-1,random,42,train-mean,NumHAcceptors,descriptor,-0.04324899986386299,0.04324899986386299
+Br-1,random,42,train-mean,NumRotatableBonds,descriptor,-0.04450615495443344,0.04450615495443344
+Start 0 (B-series),random,42,train-mean,element,node,1.9206327199935913,3.9909753799438477
+Start 0 (B-series),random,42,train-mean,degree,node,0.9563051462173462,3.4819507598876953
+Start 0 (B-series),random,42,train-mean,hydrogens,node,0.14215251803398132,2.250655174255371
+Start 0 (B-series),random,42,train-mean,aromatic,node,0.1176614835858345,0.5629452466964722
+Start 0 (B-series),random,42,train-mean,formal_charge,node,0.0006231201114133,0.0008401012746617198
+Start 0 (B-series),random,42,train-mean,MolWt,descriptor,-0.07023687660694122,0.07023687660694122
+Start 0 (B-series),random,42,train-mean,MolLogP,descriptor,-0.06716326624155045,0.06716326624155045
+Start 0 (B-series),random,42,train-mean,TPSA,descriptor,-0.04851880669593811,0.04851880669593811
+Start 0 (B-series),random,42,train-mean,NumHDonors,descriptor,-0.014111238531768322,0.014111238531768322
+Start 0 (B-series),random,42,train-mean,NumHAcceptors,descriptor,-0.055592384189367294,0.055592384189367294
+Start 0 (B-series),random,42,train-mean,NumRotatableBonds,descriptor,-0.005482531152665615,0.005482531152665615
+B4,random,42,train-mean,element,node,0.9345908164978027,3.1546683311462402
+B4,random,42,train-mean,degree,node,0.5812857747077942,3.4967684745788574
+B4,random,42,train-mean,hydrogens,node,0.4702298045158386,2.4296317100524902
+B4,random,42,train-mean,aromatic,node,0.17189815640449524,0.7980660796165466
+B4,random,42,train-mean,formal_charge,node,0.00017481199756730348,0.001153068384155631
+B4,random,42,train-mean,MolWt,descriptor,-0.013366847299039364,0.013366847299039364
+B4,random,42,train-mean,MolLogP,descriptor,0.04653847962617874,0.04653847962617874
+B4,random,42,train-mean,TPSA,descriptor,-0.08995652943849564,0.08995652943849564
+B4,random,42,train-mean,NumHDonors,descriptor,-0.054596416652202606,0.054596416652202606
+B4,random,42,train-mean,NumHAcceptors,descriptor,-0.06980675458908081,0.06980675458908081
+B4,random,42,train-mean,NumRotatableBonds,descriptor,0.009891364723443985,0.009891364723443985
+oxindole-control,random,42,train-mean,element,node,1.2149258852005005,3.1795315742492676
+oxindole-control,random,42,train-mean,degree,node,2.01682186126709,4.613577842712402
+oxindole-control,random,42,train-mean,hydrogens,node,1.0550352334976196,2.4098525047302246
+oxindole-control,random,42,train-mean,aromatic,node,0.5141700506210327,0.6405507326126099
+oxindole-control,random,42,train-mean,formal_charge,node,0.00031843926990404725,0.0010834389831870794
+oxindole-control,random,42,train-mean,MolWt,descriptor,0.009361089207231998,0.009361089207231998
+oxindole-control,random,42,train-mean,MolLogP,descriptor,0.028239531442523003,0.028239531442523003
+oxindole-control,random,42,train-mean,TPSA,descriptor,-0.07926495373249054,0.07926495373249054
+oxindole-control,random,42,train-mean,NumHDonors,descriptor,-0.012298050336539745,0.012298050336539745
+oxindole-control,random,42,train-mean,NumHAcceptors,descriptor,-0.05247481167316437,0.05247481167316437
+oxindole-control,random,42,train-mean,NumRotatableBonds,descriptor,-0.005594183690845966,0.005594183690845966
+Br-8,random,79,zero,element,node,1.5256237983703613,3.521975517272949
+Br-8,random,79,zero,degree,node,2.2973384857177734,3.605149745941162
+Br-8,random,79,zero,hydrogens,node,0.8627048134803772,1.7841172218322754
+Br-8,random,79,zero,aromatic,node,-0.3552509546279907,0.46265271306037903
+Br-8,random,79,zero,formal_charge,node,-0.07635672390460968,0.2553502917289734
+Br-8,random,79,zero,MolWt,descriptor,0.017532309517264366,0.017532309517264366
+Br-8,random,79,zero,MolLogP,descriptor,-0.024876097217202187,0.024876097217202187
+Br-8,random,79,zero,TPSA,descriptor,-0.007822640240192413,0.007822640240192413
+Br-8,random,79,zero,NumHDonors,descriptor,-0.07832211256027222,0.07832211256027222
+Br-8,random,79,zero,NumHAcceptors,descriptor,-0.014834883622825146,0.014834883622825146
+Br-8,random,79,zero,NumRotatableBonds,descriptor,-0.053370315581560135,0.053370315581560135
+Br-9,random,79,zero,element,node,1.6674443483352661,3.3366880416870117
+Br-9,random,79,zero,degree,node,2.618779182434082,3.7205140590667725
+Br-9,random,79,zero,hydrogens,node,0.9738795757293701,1.714526891708374
+Br-9,random,79,zero,aromatic,node,-0.39555248618125916,0.49530228972435
+Br-9,random,79,zero,formal_charge,node,-0.09778029471635818,0.2612016201019287
+Br-9,random,79,zero,MolWt,descriptor,0.004915648140013218,0.004915648140013218
+Br-9,random,79,zero,MolLogP,descriptor,-0.05166933313012123,0.05166933313012123
+Br-9,random,79,zero,TPSA,descriptor,-0.007266775239259005,0.007266775239259005
+Br-9,random,79,zero,NumHDonors,descriptor,-0.07230032235383987,0.07230032235383987
+Br-9,random,79,zero,NumHAcceptors,descriptor,-0.014762097038328648,0.014762097038328648
+Br-9,random,79,zero,NumRotatableBonds,descriptor,-0.05512962117791176,0.05512962117791176
+Br-1,random,79,zero,element,node,0.5457480549812317,2.010772228240967
+Br-1,random,79,zero,degree,node,2.1933681964874268,2.809739112854004
+Br-1,random,79,zero,hydrogens,node,0.4332452416419983,0.9475793838500977
+Br-1,random,79,zero,aromatic,node,0.043956685811281204,0.14792129397392273
+Br-1,random,79,zero,formal_charge,node,-0.03997903689742088,0.24076849222183228
+Br-1,random,79,zero,MolWt,descriptor,-0.132027730345726,0.132027730345726
+Br-1,random,79,zero,MolLogP,descriptor,-0.04231662675738335,0.04231662675738335
+Br-1,random,79,zero,TPSA,descriptor,-0.14256566762924194,0.14256566762924194
+Br-1,random,79,zero,NumHDonors,descriptor,-0.0592401847243309,0.0592401847243309
+Br-1,random,79,zero,NumHAcceptors,descriptor,-0.054210081696510315,0.054210081696510315
+Br-1,random,79,zero,NumRotatableBonds,descriptor,-0.08533449470996857,0.08533449470996857
+Start 0 (B-series),random,79,zero,element,node,1.789820671081543,3.4686880111694336
+Start 0 (B-series),random,79,zero,degree,node,0.9576507806777954,3.0630810260772705
+Start 0 (B-series),random,79,zero,hydrogens,node,0.9755029082298279,1.8937617540359497
+Start 0 (B-series),random,79,zero,aromatic,node,-0.08427836000919342,0.3636857271194458
+Start 0 (B-series),random,79,zero,formal_charge,node,-0.2744744122028351,0.33242398500442505
+Start 0 (B-series),random,79,zero,MolWt,descriptor,-0.06417518109083176,0.06417518109083176
+Start 0 (B-series),random,79,zero,MolLogP,descriptor,-0.04833872988820076,0.04833872988820076
+Start 0 (B-series),random,79,zero,TPSA,descriptor,-0.031870368868112564,0.031870368868112564
+Start 0 (B-series),random,79,zero,NumHDonors,descriptor,-0.011124078184366226,0.011124078184366226
+Start 0 (B-series),random,79,zero,NumHAcceptors,descriptor,-0.032831404358148575,0.032831404358148575
+Start 0 (B-series),random,79,zero,NumRotatableBonds,descriptor,-0.006850937381386757,0.006850937381386757
+B4,random,79,zero,element,node,0.8877748250961304,1.8619589805603027
+B4,random,79,zero,degree,node,0.414114773273468,1.8321524858474731
+B4,random,79,zero,hydrogens,node,0.9916079640388489,1.308687448501587
+B4,random,79,zero,aromatic,node,0.12457602471113205,0.20517706871032715
+B4,random,79,zero,formal_charge,node,-0.28691473603248596,0.30418968200683594
+B4,random,79,zero,MolWt,descriptor,-0.011223849840462208,0.011223849840462208
+B4,random,79,zero,MolLogP,descriptor,0.038355033844709396,0.038355033844709396
+B4,random,79,zero,TPSA,descriptor,-0.04934083670377731,0.04934083670377731
+B4,random,79,zero,NumHDonors,descriptor,-0.03531394898891449,0.03531394898891449
+B4,random,79,zero,NumHAcceptors,descriptor,-0.038782037794589996,0.038782037794589996
+B4,random,79,zero,NumRotatableBonds,descriptor,0.010358656756579876,0.010358656756579876
+oxindole-control,random,79,zero,element,node,2.3530678749084473,3.467484951019287
+oxindole-control,random,79,zero,degree,node,2.517127275466919,3.5604405403137207
+oxindole-control,random,79,zero,hydrogens,node,1.278066873550415,2.7656054496765137
+oxindole-control,random,79,zero,aromatic,node,0.14461664855480194,0.2789985239505768
+oxindole-control,random,79,zero,formal_charge,node,-0.5833702087402344,0.5901516079902649
+oxindole-control,random,79,zero,MolWt,descriptor,0.009238687343895435,0.009238687343895435
+oxindole-control,random,79,zero,MolLogP,descriptor,0.024089444428682327,0.024089444428682327
+oxindole-control,random,79,zero,TPSA,descriptor,-0.0637172982096672,0.0637172982096672
+oxindole-control,random,79,zero,NumHDonors,descriptor,-0.015518855303525925,0.015518855303525925
+oxindole-control,random,79,zero,NumHAcceptors,descriptor,-0.03723609820008278,0.03723609820008278
+oxindole-control,random,79,zero,NumRotatableBonds,descriptor,-0.006399801466614008,0.006399801466614008
+Br-8,random,79,train-mean,element,node,1.0210131406784058,3.879014015197754
+Br-8,random,79,train-mean,degree,node,2.3292646408081055,4.545025825500488
+Br-8,random,79,train-mean,hydrogens,node,0.8860230445861816,2.346848964691162
+Br-8,random,79,train-mean,aromatic,node,-0.3153176009654999,0.5142216086387634
+Br-8,random,79,train-mean,formal_charge,node,0.0006395981181412935,0.000986494473181665
+Br-8,random,79,train-mean,MolWt,descriptor,0.017592350021004677,0.017592350021004677
+Br-8,random,79,train-mean,MolLogP,descriptor,-0.02208561636507511,0.02208561636507511
+Br-8,random,79,train-mean,TPSA,descriptor,-0.009068253450095654,0.009068253450095654
+Br-8,random,79,train-mean,NumHDonors,descriptor,-0.07109729945659637,0.07109729945659637
+Br-8,random,79,train-mean,NumHAcceptors,descriptor,-0.016739603132009506,0.016739603132009506
+Br-8,random,79,train-mean,NumRotatableBonds,descriptor,-0.05811983719468117,0.05811983719468117
+Br-9,random,79,train-mean,element,node,0.984271764755249,3.696977376937866
+Br-9,random,79,train-mean,degree,node,2.7719709873199463,5.051596641540527
+Br-9,random,79,train-mean,hydrogens,node,0.9967020750045776,2.3779335021972656
+Br-9,random,79,train-mean,aromatic,node,-0.3212986886501312,0.524705708026886
+Br-9,random,79,train-mean,formal_charge,node,0.000690885353833437,0.000991525244899094
+Br-9,random,79,train-mean,MolWt,descriptor,0.005408585537225008,0.005408585537225008
+Br-9,random,79,train-mean,MolLogP,descriptor,-0.05288074538111687,0.05288074538111687
+Br-9,random,79,train-mean,TPSA,descriptor,-0.009700529277324677,0.009700529277324677
+Br-9,random,79,train-mean,NumHDonors,descriptor,-0.06314630806446075,0.06314630806446075
+Br-9,random,79,train-mean,NumHAcceptors,descriptor,-0.018047532066702843,0.018047532066702843
+Br-9,random,79,train-mean,NumRotatableBonds,descriptor,-0.0654250830411911,0.0654250830411911
+Br-1,random,79,train-mean,element,node,0.7385963201522827,2.5225512981414795
+Br-1,random,79,train-mean,degree,node,2.264986276626587,4.0986456871032715
+Br-1,random,79,train-mean,hydrogens,node,0.17764374613761902,1.5168797969818115
+Br-1,random,79,train-mean,aromatic,node,-0.22466619312763214,0.35165753960609436
+Br-1,random,79,train-mean,formal_charge,node,0.0002200783637817949,0.00067439756821841
+Br-1,random,79,train-mean,MolWt,descriptor,-0.16868658363819122,0.16868658363819122
+Br-1,random,79,train-mean,MolLogP,descriptor,-0.09991169720888138,0.09991169720888138
+Br-1,random,79,train-mean,TPSA,descriptor,-0.15235264599323273,0.15235264599323273
+Br-1,random,79,train-mean,NumHDonors,descriptor,-0.04744882881641388,0.04744882881641388
+Br-1,random,79,train-mean,NumHAcceptors,descriptor,-0.0568404383957386,0.0568404383957386
+Br-1,random,79,train-mean,NumRotatableBonds,descriptor,-0.10390089452266693,0.10390089452266693
+Start 0 (B-series),random,79,train-mean,element,node,1.279310941696167,3.0662832260131836
+Start 0 (B-series),random,79,train-mean,degree,node,1.0545529127120972,4.643370628356934
+Start 0 (B-series),random,79,train-mean,hydrogens,node,0.8888324499130249,2.3889646530151367
+Start 0 (B-series),random,79,train-mean,aromatic,node,-0.1826457977294922,0.4375653564929962
+Start 0 (B-series),random,79,train-mean,formal_charge,node,0.0008434219635091722,0.001343080890364945
+Start 0 (B-series),random,79,train-mean,MolWt,descriptor,-0.06516372412443161,0.06516372412443161
+Start 0 (B-series),random,79,train-mean,MolLogP,descriptor,-0.0556231252849102,0.0556231252849102
+Start 0 (B-series),random,79,train-mean,TPSA,descriptor,-0.03089509718120098,0.03089509718120098
+Start 0 (B-series),random,79,train-mean,NumHDonors,descriptor,-0.009646302089095116,0.009646302089095116
+Start 0 (B-series),random,79,train-mean,NumHAcceptors,descriptor,-0.030957143753767014,0.030957143753767014
+Start 0 (B-series),random,79,train-mean,NumRotatableBonds,descriptor,-0.007588414940983057,0.007588414940983057
+B4,random,79,train-mean,element,node,0.4255024194717407,1.548182487487793
+B4,random,79,train-mean,degree,node,0.48429661989212036,2.839961051940918
+B4,random,79,train-mean,hydrogens,node,0.8235476613044739,1.74245285987854
+B4,random,79,train-mean,aromatic,node,0.06957091391086578,0.35561951994895935
+B4,random,79,train-mean,formal_charge,node,7.511635340051726e-05,0.0007522873929701746
+B4,random,79,train-mean,MolWt,descriptor,-0.012760167010128498,0.012760167010128498
+B4,random,79,train-mean,MolLogP,descriptor,0.0460471473634243,0.0460471473634243
+B4,random,79,train-mean,TPSA,descriptor,-0.05904696509242058,0.05904696509242058
+B4,random,79,train-mean,NumHDonors,descriptor,-0.030715111643075943,0.030715111643075943
+B4,random,79,train-mean,NumHAcceptors,descriptor,-0.04567809775471687,0.04567809775471687
+B4,random,79,train-mean,NumRotatableBonds,descriptor,0.011456218548119068,0.011456218548119068
+oxindole-control,random,79,train-mean,element,node,2.218454360961914,3.5146901607513428
+oxindole-control,random,79,train-mean,degree,node,2.3341777324676514,4.917735576629639
+oxindole-control,random,79,train-mean,hydrogens,node,0.9642400741577148,3.1821022033691406
+oxindole-control,random,79,train-mean,aromatic,node,-0.14050748944282532,0.5950327515602112
+oxindole-control,random,79,train-mean,formal_charge,node,-4.980427911505103e-05,0.001354551874101162
+oxindole-control,random,79,train-mean,MolWt,descriptor,0.008436311036348343,0.008436311036348343
+oxindole-control,random,79,train-mean,MolLogP,descriptor,0.018889255821704865,0.018889255821704865
+oxindole-control,random,79,train-mean,TPSA,descriptor,-0.06352944672107697,0.06352944672107697
+oxindole-control,random,79,train-mean,NumHDonors,descriptor,-0.014560827985405922,0.014560827985405922
+oxindole-control,random,79,train-mean,NumHAcceptors,descriptor,-0.03356003388762474,0.03356003388762474
+oxindole-control,random,79,train-mean,NumRotatableBonds,descriptor,-0.005997754633426666,0.005997754633426666
+Br-8,random,137,zero,element,node,1.349377989768982,2.9736099243164062
+Br-8,random,137,zero,degree,node,1.2244386672973633,1.8890807628631592
+Br-8,random,137,zero,hydrogens,node,0.13905131816864014,1.6892967224121094
+Br-8,random,137,zero,aromatic,node,-0.435158371925354,0.589643120765686
+Br-8,random,137,zero,formal_charge,node,0.057765018194913864,0.2711734175682068
+Br-8,random,137,zero,MolWt,descriptor,0.009347472339868546,0.009347472339868546
+Br-8,random,137,zero,MolLogP,descriptor,-0.004303552210330963,0.004303552210330963
+Br-8,random,137,zero,TPSA,descriptor,-0.006441052071750164,0.006441052071750164
+Br-8,random,137,zero,NumHDonors,descriptor,-0.043037641793489456,0.043037641793489456
+Br-8,random,137,zero,NumHAcceptors,descriptor,-0.014611341059207916,0.014611341059207916
+Br-8,random,137,zero,NumRotatableBonds,descriptor,-0.026522615924477577,0.026522615924477577
+Br-9,random,137,zero,element,node,1.3286049365997314,3.213292360305786
+Br-9,random,137,zero,degree,node,1.5101547241210938,1.940189242362976
+Br-9,random,137,zero,hydrogens,node,0.2677363157272339,1.7908263206481934
+Br-9,random,137,zero,aromatic,node,-0.4905783236026764,0.6801565885543823
+Br-9,random,137,zero,formal_charge,node,0.0243295356631279,0.2730883061885834
+Br-9,random,137,zero,MolWt,descriptor,0.0028474938590079546,0.0028474938590079546
+Br-9,random,137,zero,MolLogP,descriptor,-0.009799779392778873,0.009799779392778873
+Br-9,random,137,zero,TPSA,descriptor,-0.006155030801892281,0.006155030801892281
+Br-9,random,137,zero,NumHDonors,descriptor,-0.0440465584397316,0.0440465584397316
+Br-9,random,137,zero,NumHAcceptors,descriptor,-0.013594916090369225,0.013594916090369225
+Br-9,random,137,zero,NumRotatableBonds,descriptor,-0.02600885182619095,0.02600885182619095
+Br-1,random,137,zero,element,node,1.2939019203186035,1.5245189666748047
+Br-1,random,137,zero,degree,node,1.01675283908844,1.3465218544006348
+Br-1,random,137,zero,hydrogens,node,-0.6663122177124023,1.13168466091156
+Br-1,random,137,zero,aromatic,node,-0.06308706104755402,0.10177986323833466
+Br-1,random,137,zero,formal_charge,node,-0.01876240223646164,0.14418533444404602
+Br-1,random,137,zero,MolWt,descriptor,-0.0882527232170105,0.0882527232170105
+Br-1,random,137,zero,MolLogP,descriptor,-0.0024356688372790813,0.0024356688372790813
+Br-1,random,137,zero,TPSA,descriptor,-0.04600772634148598,0.04600772634148598
+Br-1,random,137,zero,NumHDonors,descriptor,-0.046177253127098083,0.046177253127098083
+Br-1,random,137,zero,NumHAcceptors,descriptor,-0.04670725762844086,0.04670725762844086
+Br-1,random,137,zero,NumRotatableBonds,descriptor,-0.04162561893463135,0.04162561893463135
+Start 0 (B-series),random,137,zero,element,node,1.9808974266052246,2.492730140686035
+Start 0 (B-series),random,137,zero,degree,node,0.7108227610588074,2.1018080711364746
+Start 0 (B-series),random,137,zero,hydrogens,node,0.20074954628944397,0.9195399284362793
+Start 0 (B-series),random,137,zero,aromatic,node,-0.08246506005525589,0.3397355079650879
+Start 0 (B-series),random,137,zero,formal_charge,node,-0.1375487893819809,0.24446675181388855
+Start 0 (B-series),random,137,zero,MolWt,descriptor,-0.03484851121902466,0.03484851121902466
+Start 0 (B-series),random,137,zero,MolLogP,descriptor,-0.013342435471713543,0.013342435471713543
+Start 0 (B-series),random,137,zero,TPSA,descriptor,-0.021722903475165367,0.021722903475165367
+Start 0 (B-series),random,137,zero,NumHDonors,descriptor,-0.005338877905160189,0.005338877905160189
+Start 0 (B-series),random,137,zero,NumHAcceptors,descriptor,-0.02356133423745632,0.02356133423745632
+Start 0 (B-series),random,137,zero,NumRotatableBonds,descriptor,-0.0028131497092545033,0.0028131497092545033
+B4,random,137,zero,element,node,1.2112493515014648,1.4440094232559204
+B4,random,137,zero,degree,node,0.5575248599052429,1.680009126663208
+B4,random,137,zero,hydrogens,node,-0.3307492733001709,1.1753942966461182
+B4,random,137,zero,aromatic,node,0.032313693314790726,0.2755502164363861
+B4,random,137,zero,formal_charge,node,-0.049773167818784714,0.23404282331466675
+B4,random,137,zero,MolWt,descriptor,-0.004564913921058178,0.004564913921058178
+B4,random,137,zero,MolLogP,descriptor,0.0013780944282189012,0.0013780944282189012
+B4,random,137,zero,TPSA,descriptor,-0.02744743600487709,0.02744743600487709
+B4,random,137,zero,NumHDonors,descriptor,-0.0186602845788002,0.0186602845788002
+B4,random,137,zero,NumHAcceptors,descriptor,-0.026014985516667366,0.026014985516667366
+B4,random,137,zero,NumRotatableBonds,descriptor,0.003189419163390994,0.003189419163390994
+oxindole-control,random,137,zero,element,node,1.982970118522644,2.272514820098877
+oxindole-control,random,137,zero,degree,node,1.2335822582244873,1.7525770664215088
+oxindole-control,random,137,zero,hydrogens,node,0.932990550994873,2.2797441482543945
+oxindole-control,random,137,zero,aromatic,node,0.2796708345413208,0.34624284505844116
+oxindole-control,random,137,zero,formal_charge,node,-0.14832831919193268,0.40660297870635986
+oxindole-control,random,137,zero,MolWt,descriptor,0.004817405715584755,0.004817405715584755
+oxindole-control,random,137,zero,MolLogP,descriptor,0.009847506880760193,0.009847506880760193
+oxindole-control,random,137,zero,TPSA,descriptor,-0.03373629227280617,0.03373629227280617
+oxindole-control,random,137,zero,NumHDonors,descriptor,-0.005974028259515762,0.005974028259515762
+oxindole-control,random,137,zero,NumHAcceptors,descriptor,-0.017000125721096992,0.017000125721096992
+oxindole-control,random,137,zero,NumRotatableBonds,descriptor,-0.0017157291295006871,0.0017157291295006871
+Br-8,random,137,train-mean,element,node,0.9291388988494873,3.6609809398651123
+Br-8,random,137,train-mean,degree,node,1.2291326522827148,2.211395740509033
+Br-8,random,137,train-mean,hydrogens,node,0.14591461420059204,2.20192813873291
+Br-8,random,137,train-mean,aromatic,node,-0.02718750387430191,0.7065779566764832
+Br-8,random,137,train-mean,formal_charge,node,0.0003950622340198606,0.0014609741047024727
+Br-8,random,137,train-mean,MolWt,descriptor,0.007460986729711294,0.007460986729711294
+Br-8,random,137,train-mean,MolLogP,descriptor,-0.0010653628269210458,0.0010653628269210458
+Br-8,random,137,train-mean,TPSA,descriptor,-0.005674661137163639,0.005674661137163639
+Br-8,random,137,train-mean,NumHDonors,descriptor,-0.042527370154857635,0.042527370154857635
+Br-8,random,137,train-mean,NumHAcceptors,descriptor,-0.013857170008122921,0.013857170008122921
+Br-8,random,137,train-mean,NumRotatableBonds,descriptor,-0.023845452815294266,0.023845452815294266
+Br-9,random,137,train-mean,element,node,0.9649357795715332,3.483684539794922
+Br-9,random,137,train-mean,degree,node,1.368898868560791,2.227418899536133
+Br-9,random,137,train-mean,hydrogens,node,0.24768605828285217,2.219438076019287
+Br-9,random,137,train-mean,aromatic,node,-0.02879776433110237,0.7539605498313904
+Br-9,random,137,train-mean,formal_charge,node,0.00026553357020020485,0.0013993909815326333
+Br-9,random,137,train-mean,MolWt,descriptor,0.0023520071990787983,0.0023520071990787983
+Br-9,random,137,train-mean,MolLogP,descriptor,-0.005479444283992052,0.005479444283992052
+Br-9,random,137,train-mean,TPSA,descriptor,-0.005471698008477688,0.005471698008477688
+Br-9,random,137,train-mean,NumHDonors,descriptor,-0.04388933256268501,0.04388933256268501
+Br-9,random,137,train-mean,NumHAcceptors,descriptor,-0.012476686388254166,0.012476686388254166
+Br-9,random,137,train-mean,NumRotatableBonds,descriptor,-0.023445235565304756,0.023445235565304756
+Br-1,random,137,train-mean,element,node,0.6798011660575867,1.5555379390716553
+Br-1,random,137,train-mean,degree,node,1.1040406227111816,1.8729597330093384
+Br-1,random,137,train-mean,hydrogens,node,-0.4376195967197418,1.3336479663848877
+Br-1,random,137,train-mean,aromatic,node,0.11699672788381577,0.39422476291656494
+Br-1,random,137,train-mean,formal_charge,node,0.0007340608863160014,0.0008846030686981976
+Br-1,random,137,train-mean,MolWt,descriptor,-0.07710076868534088,0.07710076868534088
+Br-1,random,137,train-mean,MolLogP,descriptor,0.0013683484867215157,0.0013683484867215157
+Br-1,random,137,train-mean,TPSA,descriptor,-0.03898852691054344,0.03898852691054344
+Br-1,random,137,train-mean,NumHDonors,descriptor,-0.042560458183288574,0.042560458183288574
+Br-1,random,137,train-mean,NumHAcceptors,descriptor,-0.046774812042713165,0.046774812042713165
+Br-1,random,137,train-mean,NumRotatableBonds,descriptor,-0.03663061559200287,0.03663061559200287
+Start 0 (B-series),random,137,train-mean,element,node,1.5402593612670898,2.8221142292022705
+Start 0 (B-series),random,137,train-mean,degree,node,0.8464557528495789,2.8322067260742188
+Start 0 (B-series),random,137,train-mean,hydrogens,node,0.21156446635723114,1.3288854360580444
+Start 0 (B-series),random,137,train-mean,aromatic,node,0.00030323490500450134,0.38995102047920227
+Start 0 (B-series),random,137,train-mean,formal_charge,node,0.0010300076100975275,0.0013147932477295399
+Start 0 (B-series),random,137,train-mean,MolWt,descriptor,-0.03307637572288513,0.03307637572288513
+Start 0 (B-series),random,137,train-mean,MolLogP,descriptor,-0.011619586497545242,0.011619586497545242
+Start 0 (B-series),random,137,train-mean,TPSA,descriptor,-0.02077764831483364,0.02077764831483364
+Start 0 (B-series),random,137,train-mean,NumHDonors,descriptor,-0.005645439028739929,0.005645439028739929
+Start 0 (B-series),random,137,train-mean,NumHAcceptors,descriptor,-0.02501979097723961,0.02501979097723961
+Start 0 (B-series),random,137,train-mean,NumRotatableBonds,descriptor,-0.0027184290811419487,0.0027184290811419487
+B4,random,137,train-mean,element,node,0.8484176397323608,1.5263816118240356
+B4,random,137,train-mean,degree,node,0.6760032176971436,2.322080612182617
+B4,random,137,train-mean,hydrogens,node,-0.246554896235466,1.4946544170379639
+B4,random,137,train-mean,aromatic,node,0.06758186966180801,0.40258851647377014
+B4,random,137,train-mean,formal_charge,node,0.0007870706031098962,0.0011101840063929558
+B4,random,137,train-mean,MolWt,descriptor,-0.004032280761748552,0.004032280761748552
+B4,random,137,train-mean,MolLogP,descriptor,-0.00016063320799730718,0.00016063320799730718
+B4,random,137,train-mean,TPSA,descriptor,-0.023833762854337692,0.023833762854337692
+B4,random,137,train-mean,NumHDonors,descriptor,-0.016579512506723404,0.016579512506723404
+B4,random,137,train-mean,NumHAcceptors,descriptor,-0.02626112662255764,0.02626112662255764
+B4,random,137,train-mean,NumRotatableBonds,descriptor,0.00277495663613081,0.00277495663613081
+oxindole-control,random,137,train-mean,element,node,1.6462246179580688,2.7046985626220703
+oxindole-control,random,137,train-mean,degree,node,1.1527260541915894,2.894223213195801
+oxindole-control,random,137,train-mean,hydrogens,node,0.9666154980659485,3.4834351539611816
+oxindole-control,random,137,train-mean,aromatic,node,0.46345943212509155,1.1585794687271118
+oxindole-control,random,137,train-mean,formal_charge,node,0.000550626777112484,0.0019631455652415752
+oxindole-control,random,137,train-mean,MolWt,descriptor,0.004557374399155378,0.004557374399155378
+oxindole-control,random,137,train-mean,MolLogP,descriptor,0.0076437764801084995,0.0076437764801084995
+oxindole-control,random,137,train-mean,TPSA,descriptor,-0.03274065628647804,0.03274065628647804
+oxindole-control,random,137,train-mean,NumHDonors,descriptor,-0.006232046522200108,0.006232046522200108
+oxindole-control,random,137,train-mean,NumHAcceptors,descriptor,-0.019402895122766495,0.019402895122766495
+oxindole-control,random,137,train-mean,NumRotatableBonds,descriptor,-0.0019343112362548709,0.0019343112362548709
+Br-8,scaffold,42,zero,element,node,1.6756556034088135,2.213067054748535
+Br-8,scaffold,42,zero,degree,node,1.1034607887268066,1.4679741859436035
+Br-8,scaffold,42,zero,hydrogens,node,0.03246691823005676,1.2195653915405273
+Br-8,scaffold,42,zero,aromatic,node,-0.21626660227775574,0.5082330703735352
+Br-8,scaffold,42,zero,formal_charge,node,-0.15099620819091797,0.2049177885055542
+Br-8,scaffold,42,zero,MolWt,descriptor,0.0067026009783148766,0.0067026009783148766
+Br-8,scaffold,42,zero,MolLogP,descriptor,-0.01378715317696333,0.01378715317696333
+Br-8,scaffold,42,zero,TPSA,descriptor,-0.0036039205733686686,0.0036039205733686686
+Br-8,scaffold,42,zero,NumHDonors,descriptor,-0.023037347942590714,0.023037347942590714
+Br-8,scaffold,42,zero,NumHAcceptors,descriptor,-0.009358178824186325,0.009358178824186325
+Br-8,scaffold,42,zero,NumRotatableBonds,descriptor,-0.01672159507870674,0.01672159507870674
+Br-9,scaffold,42,zero,element,node,1.3910200595855713,2.2165684700012207
+Br-9,scaffold,42,zero,degree,node,1.0996649265289307,1.358652949333191
+Br-9,scaffold,42,zero,hydrogens,node,0.20984914898872375,1.2345898151397705
+Br-9,scaffold,42,zero,aromatic,node,-0.20701240003108978,0.5711523294448853
+Br-9,scaffold,42,zero,formal_charge,node,-0.19730842113494873,0.22745972871780396
+Br-9,scaffold,42,zero,MolWt,descriptor,0.0015927429776638746,0.0015927429776638746
+Br-9,scaffold,42,zero,MolLogP,descriptor,-0.026151420548558235,0.026151420548558235
+Br-9,scaffold,42,zero,TPSA,descriptor,-0.00391352316364646,0.00391352316364646
+Br-9,scaffold,42,zero,NumHDonors,descriptor,-0.023120485246181488,0.023120485246181488
+Br-9,scaffold,42,zero,NumHAcceptors,descriptor,-0.010394157841801643,0.010394157841801643
+Br-9,scaffold,42,zero,NumRotatableBonds,descriptor,-0.01614920049905777,0.01614920049905777
+Br-1,scaffold,42,zero,element,node,0.7678704261779785,1.6025454998016357
+Br-1,scaffold,42,zero,degree,node,0.6053732633590698,1.0401196479797363
+Br-1,scaffold,42,zero,hydrogens,node,-0.4854888916015625,0.7694419026374817
+Br-1,scaffold,42,zero,aromatic,node,-0.24394330382347107,0.24394330382347107
+Br-1,scaffold,42,zero,formal_charge,node,-0.07739150524139404,0.17686010897159576
+Br-1,scaffold,42,zero,MolWt,descriptor,-0.049102310091257095,0.049102310091257095
+Br-1,scaffold,42,zero,MolLogP,descriptor,-0.03772209212183952,0.03772209212183952
+Br-1,scaffold,42,zero,TPSA,descriptor,-0.021109825000166893,0.021109825000166893
+Br-1,scaffold,42,zero,NumHDonors,descriptor,-0.02021799236536026,0.02021799236536026
+Br-1,scaffold,42,zero,NumHAcceptors,descriptor,-0.008798228576779366,0.008798228576779366
+Br-1,scaffold,42,zero,NumRotatableBonds,descriptor,-0.004556483123451471,0.004556483123451471
+Start 0 (B-series),scaffold,42,zero,element,node,3.8946523666381836,4.769115447998047
+Start 0 (B-series),scaffold,42,zero,degree,node,1.405176043510437,1.6021404266357422
+Start 0 (B-series),scaffold,42,zero,hydrogens,node,-0.12129972875118256,1.2179174423217773
+Start 0 (B-series),scaffold,42,zero,aromatic,node,-0.9134783148765564,0.9184378981590271
+Start 0 (B-series),scaffold,42,zero,formal_charge,node,-0.2249293029308319,0.36124998331069946
+Start 0 (B-series),scaffold,42,zero,MolWt,descriptor,-0.06045334413647652,0.06045334413647652
+Start 0 (B-series),scaffold,42,zero,MolLogP,descriptor,-0.09107094258069992,0.09107094258069992
+Start 0 (B-series),scaffold,42,zero,TPSA,descriptor,-0.016083111986517906,0.016083111986517906
+Start 0 (B-series),scaffold,42,zero,NumHDonors,descriptor,-0.007868880406022072,0.007868880406022072
+Start 0 (B-series),scaffold,42,zero,NumHAcceptors,descriptor,-0.034054890275001526,0.034054890275001526
+Start 0 (B-series),scaffold,42,zero,NumRotatableBonds,descriptor,-0.0024809555616229773,0.0024809555616229773
+B4,scaffold,42,zero,element,node,1.5213496685028076,2.277646541595459
+B4,scaffold,42,zero,degree,node,1.214357852935791,1.9344900846481323
+B4,scaffold,42,zero,hydrogens,node,0.39917266368865967,1.145813226699829
+B4,scaffold,42,zero,aromatic,node,-0.4655742347240448,0.4655742347240448
+B4,scaffold,42,zero,formal_charge,node,-0.09724369645118713,0.1844758689403534
+B4,scaffold,42,zero,MolWt,descriptor,-0.010914010927081108,0.010914010927081108
+B4,scaffold,42,zero,MolLogP,descriptor,0.04317222908139229,0.04317222908139229
+B4,scaffold,42,zero,TPSA,descriptor,-0.04361647740006447,0.04361647740006447
+B4,scaffold,42,zero,NumHDonors,descriptor,-0.06216445565223694,0.06216445565223694
+B4,scaffold,42,zero,NumHAcceptors,descriptor,-0.05723381042480469,0.05723381042480469
+B4,scaffold,42,zero,NumRotatableBonds,descriptor,0.003784037660807371,0.003784037660807371
+oxindole-control,scaffold,42,zero,element,node,2.9199421405792236,3.9585535526275635
+oxindole-control,scaffold,42,zero,degree,node,2.074810028076172,2.333970785140991
+oxindole-control,scaffold,42,zero,hydrogens,node,0.5096479654312134,1.181748628616333
+oxindole-control,scaffold,42,zero,aromatic,node,-0.23437625169754028,0.25272488594055176
+oxindole-control,scaffold,42,zero,formal_charge,node,-0.06453131139278412,0.21090225875377655
+oxindole-control,scaffold,42,zero,MolWt,descriptor,0.005669698119163513,0.005669698119163513
+oxindole-control,scaffold,42,zero,MolLogP,descriptor,0.02792198210954666,0.02792198210954666
+oxindole-control,scaffold,42,zero,TPSA,descriptor,-0.02901671826839447,0.02901671826839447
+oxindole-control,scaffold,42,zero,NumHDonors,descriptor,-0.00998800527304411,0.00998800527304411
+oxindole-control,scaffold,42,zero,NumHAcceptors,descriptor,-0.035000916570425034,0.035000916570425034
+oxindole-control,scaffold,42,zero,NumRotatableBonds,descriptor,-0.003405198687687516,0.003405198687687516
+Br-8,scaffold,42,train-mean,element,node,0.9255693554878235,2.2186763286590576
+Br-8,scaffold,42,train-mean,degree,node,0.9795573353767395,1.46380615234375
+Br-8,scaffold,42,train-mean,hydrogens,node,0.36073729395866394,1.42210054397583
+Br-8,scaffold,42,train-mean,aromatic,node,0.3270825445652008,0.7079756855964661
+Br-8,scaffold,42,train-mean,formal_charge,node,-9.887266787700355e-05,0.0004319818690419197
+Br-8,scaffold,42,train-mean,MolWt,descriptor,0.0065332516096532345,0.0065332516096532345
+Br-8,scaffold,42,train-mean,MolLogP,descriptor,-0.011168770492076874,0.011168770492076874
+Br-8,scaffold,42,train-mean,TPSA,descriptor,-0.004386210814118385,0.004386210814118385
+Br-8,scaffold,42,train-mean,NumHDonors,descriptor,-0.019179213792085648,0.019179213792085648
+Br-8,scaffold,42,train-mean,NumHAcceptors,descriptor,-0.011562573723495007,0.011562573723495007
+Br-8,scaffold,42,train-mean,NumRotatableBonds,descriptor,-0.018370715901255608,0.018370715901255608
+Br-9,scaffold,42,train-mean,element,node,0.7183858156204224,2.056363582611084
+Br-9,scaffold,42,train-mean,degree,node,0.9245055913925171,1.4903539419174194
+Br-9,scaffold,42,train-mean,hydrogens,node,0.4433004856109619,1.4710960388183594
+Br-9,scaffold,42,train-mean,aromatic,node,0.34843897819519043,0.7329483032226562
+Br-9,scaffold,42,train-mean,formal_charge,node,-0.0001803725172067061,0.0004716027178801596
+Br-9,scaffold,42,train-mean,MolWt,descriptor,0.001575571484863758,0.001575571484863758
+Br-9,scaffold,42,train-mean,MolLogP,descriptor,-0.022637957707047462,0.022637957707047462
+Br-9,scaffold,42,train-mean,TPSA,descriptor,-0.004422646015882492,0.004422646015882492
+Br-9,scaffold,42,train-mean,NumHDonors,descriptor,-0.01817307248711586,0.01817307248711586
+Br-9,scaffold,42,train-mean,NumHAcceptors,descriptor,-0.011916160583496094,0.011916160583496094
+Br-9,scaffold,42,train-mean,NumRotatableBonds,descriptor,-0.018051693215966225,0.018051693215966225
+Br-1,scaffold,42,train-mean,element,node,-0.07646408677101135,2.036022663116455
+Br-1,scaffold,42,train-mean,degree,node,0.7457108497619629,1.3870238065719604
+Br-1,scaffold,42,train-mean,hydrogens,node,-0.1604856252670288,0.9791749119758606
+Br-1,scaffold,42,train-mean,aromatic,node,0.17759385704994202,0.3549226224422455
+Br-1,scaffold,42,train-mean,formal_charge,node,-6.0464903071988374e-05,0.0002709434775169939
+Br-1,scaffold,42,train-mean,MolWt,descriptor,-0.03829503431916237,0.03829503431916237
+Br-1,scaffold,42,train-mean,MolLogP,descriptor,-0.03239528089761734,0.03239528089761734
+Br-1,scaffold,42,train-mean,TPSA,descriptor,-0.019192837178707123,0.019192837178707123
+Br-1,scaffold,42,train-mean,NumHDonors,descriptor,-0.007205636706203222,0.007205636706203222
+Br-1,scaffold,42,train-mean,NumHAcceptors,descriptor,-0.00679705198854208,0.00679705198854208
+Br-1,scaffold,42,train-mean,NumRotatableBonds,descriptor,-0.004362858831882477,0.004362858831882477
+Start 0 (B-series),scaffold,42,train-mean,element,node,2.8328654766082764,4.869838714599609
+Start 0 (B-series),scaffold,42,train-mean,degree,node,1.2055199146270752,2.0290284156799316
+Start 0 (B-series),scaffold,42,train-mean,hydrogens,node,0.13314014673233032,1.9184691905975342
+Start 0 (B-series),scaffold,42,train-mean,aromatic,node,0.04858805239200592,1.1150214672088623
+Start 0 (B-series),scaffold,42,train-mean,formal_charge,node,6.444461178034544e-05,0.0008323710062541068
+Start 0 (B-series),scaffold,42,train-mean,MolWt,descriptor,-0.06613747775554657,0.06613747775554657
+Start 0 (B-series),scaffold,42,train-mean,MolLogP,descriptor,-0.09423013031482697,0.09423013031482697
+Start 0 (B-series),scaffold,42,train-mean,TPSA,descriptor,-0.02445049211382866,0.02445049211382866
+Start 0 (B-series),scaffold,42,train-mean,NumHDonors,descriptor,-0.010155271738767624,0.010155271738767624
+Start 0 (B-series),scaffold,42,train-mean,NumHAcceptors,descriptor,-0.045595258474349976,0.045595258474349976
+Start 0 (B-series),scaffold,42,train-mean,NumRotatableBonds,descriptor,-0.0037324251607060432,0.0037324251607060432
+B4,scaffold,42,train-mean,element,node,1.1416617631912231,2.2470924854278564
+B4,scaffold,42,train-mean,degree,node,0.7314959168434143,2.027665615081787
+B4,scaffold,42,train-mean,hydrogens,node,0.6678216457366943,1.5747277736663818
+B4,scaffold,42,train-mean,aromatic,node,0.15712663531303406,0.695748507976532
+B4,scaffold,42,train-mean,formal_charge,node,0.00018478512356523424,0.0006276638596318662
+B4,scaffold,42,train-mean,MolWt,descriptor,-0.009598791599273682,0.009598791599273682
+B4,scaffold,42,train-mean,MolLogP,descriptor,0.039895638823509216,0.039895638823509216
+B4,scaffold,42,train-mean,TPSA,descriptor,-0.03383570536971092,0.03383570536971092
+B4,scaffold,42,train-mean,NumHDonors,descriptor,-0.05301143229007721,0.05301143229007721
+B4,scaffold,42,train-mean,NumHAcceptors,descriptor,-0.055715061724185944,0.055715061724185944
+B4,scaffold,42,train-mean,NumRotatableBonds,descriptor,0.00401867413893342,0.00401867413893342
+oxindole-control,scaffold,42,train-mean,element,node,2.2033305168151855,3.81748104095459
+oxindole-control,scaffold,42,train-mean,degree,node,1.8210396766662598,2.250394344329834
+oxindole-control,scaffold,42,train-mean,hydrogens,node,0.8409698605537415,1.7769782543182373
+oxindole-control,scaffold,42,train-mean,aromatic,node,0.504437267780304,0.89178067445755
+oxindole-control,scaffold,42,train-mean,formal_charge,node,0.0003075919230468571,0.0008166753686964512
+oxindole-control,scaffold,42,train-mean,MolWt,descriptor,0.00527037400752306,0.00527037400752306
+oxindole-control,scaffold,42,train-mean,MolLogP,descriptor,0.0235468540340662,0.0235468540340662
+oxindole-control,scaffold,42,train-mean,TPSA,descriptor,-0.03427683189511299,0.03427683189511299
+oxindole-control,scaffold,42,train-mean,NumHDonors,descriptor,-0.01044555101543665,0.01044555101543665
+oxindole-control,scaffold,42,train-mean,NumHAcceptors,descriptor,-0.03668520227074623,0.03668520227074623
+oxindole-control,scaffold,42,train-mean,NumRotatableBonds,descriptor,-0.0036225852090865374,0.0036225852090865374
+Br-8,scaffold,79,zero,element,node,1.3258088827133179,2.1583971977233887
+Br-8,scaffold,79,zero,degree,node,0.4530022442340851,1.8480085134506226
+Br-8,scaffold,79,zero,hydrogens,node,0.18065060675144196,1.7746238708496094
+Br-8,scaffold,79,zero,aromatic,node,0.3115246295928955,0.5995306968688965
+Br-8,scaffold,79,zero,formal_charge,node,-0.15669208765029907,0.29499760270118713
+Br-8,scaffold,79,zero,MolWt,descriptor,0.008524549193680286,0.008524549193680286
+Br-8,scaffold,79,zero,MolLogP,descriptor,-0.01164091844111681,0.01164091844111681
+Br-8,scaffold,79,zero,TPSA,descriptor,-0.0031142369844019413,0.0031142369844019413
+Br-8,scaffold,79,zero,NumHDonors,descriptor,-0.01203780248761177,0.01203780248761177
+Br-8,scaffold,79,zero,NumHAcceptors,descriptor,-0.00997831393033266,0.00997831393033266
+Br-8,scaffold,79,zero,NumRotatableBonds,descriptor,-0.0187318567186594,0.0187318567186594
+Br-9,scaffold,79,zero,element,node,1.1339843273162842,1.8480021953582764
+Br-9,scaffold,79,zero,degree,node,0.4851984977722168,1.8421998023986816
+Br-9,scaffold,79,zero,hydrogens,node,0.2944333553314209,1.9559485912322998
+Br-9,scaffold,79,zero,aromatic,node,0.3226422667503357,0.6328753232955933
+Br-9,scaffold,79,zero,formal_charge,node,-0.15361472964286804,0.3027210235595703
+Br-9,scaffold,79,zero,MolWt,descriptor,0.003039104165509343,0.003039104165509343
+Br-9,scaffold,79,zero,MolLogP,descriptor,-0.01971975713968277,0.01971975713968277
+Br-9,scaffold,79,zero,TPSA,descriptor,-0.0032805297523736954,0.0032805297523736954
+Br-9,scaffold,79,zero,NumHDonors,descriptor,-0.013577654026448727,0.013577654026448727
+Br-9,scaffold,79,zero,NumHAcceptors,descriptor,-0.009900751523673534,0.009900751523673534
+Br-9,scaffold,79,zero,NumRotatableBonds,descriptor,-0.018951263278722763,0.018951263278722763
+Br-1,scaffold,79,zero,element,node,0.8559081554412842,1.3678491115570068
+Br-1,scaffold,79,zero,degree,node,0.817781925201416,1.2982161045074463
+Br-1,scaffold,79,zero,hydrogens,node,-0.2817639708518982,0.8897660970687866
+Br-1,scaffold,79,zero,aromatic,node,0.18383216857910156,0.18383216857910156
+Br-1,scaffold,79,zero,formal_charge,node,-0.057209208607673645,0.18122854828834534
+Br-1,scaffold,79,zero,MolWt,descriptor,0.0037436452694237232,0.0037436452694237232
+Br-1,scaffold,79,zero,MolLogP,descriptor,0.005763739813119173,0.005763739813119173
+Br-1,scaffold,79,zero,TPSA,descriptor,-0.014822111465036869,0.014822111465036869
+Br-1,scaffold,79,zero,NumHDonors,descriptor,0.009265786036849022,0.009265786036849022
+Br-1,scaffold,79,zero,NumHAcceptors,descriptor,-0.0051320744678378105,0.0051320744678378105
+Br-1,scaffold,79,zero,NumRotatableBonds,descriptor,-0.02781590446829796,0.02781590446829796
+Start 0 (B-series),scaffold,79,zero,element,node,1.5784363746643066,2.4162983894348145
+Start 0 (B-series),scaffold,79,zero,degree,node,0.4861386716365814,1.9101612567901611
+Start 0 (B-series),scaffold,79,zero,hydrogens,node,0.3922029137611389,1.0353058576583862
+Start 0 (B-series),scaffold,79,zero,aromatic,node,0.1989162713289261,0.29597601294517517
+Start 0 (B-series),scaffold,79,zero,formal_charge,node,-0.1606656014919281,0.27394166588783264
+Start 0 (B-series),scaffold,79,zero,MolWt,descriptor,-0.01203029602766037,0.01203029602766037
+Start 0 (B-series),scaffold,79,zero,MolLogP,descriptor,-0.010348379611968994,0.010348379611968994
+Start 0 (B-series),scaffold,79,zero,TPSA,descriptor,-0.011907126754522324,0.011907126754522324
+Start 0 (B-series),scaffold,79,zero,NumHDonors,descriptor,-0.0006885362672619522,0.0006885362672619522
+Start 0 (B-series),scaffold,79,zero,NumHAcceptors,descriptor,-0.010400663129985332,0.010400663129985332
+Start 0 (B-series),scaffold,79,zero,NumRotatableBonds,descriptor,-0.0017882093088701367,0.0017882093088701367
+B4,scaffold,79,zero,element,node,1.0157922506332397,1.564378261566162
+B4,scaffold,79,zero,degree,node,0.450399786233902,1.4313381910324097
+B4,scaffold,79,zero,hydrogens,node,0.557154655456543,1.0414365530014038
+B4,scaffold,79,zero,aromatic,node,0.23801541328430176,0.24765954911708832
+B4,scaffold,79,zero,formal_charge,node,-0.12067830562591553,0.18204161524772644
+B4,scaffold,79,zero,MolWt,descriptor,-0.00011343097139615566,0.00011343097139615566
+B4,scaffold,79,zero,MolLogP,descriptor,0.0004884750233031809,0.0004884750233031809
+B4,scaffold,79,zero,TPSA,descriptor,-0.01315382868051529,0.01315382868051529
+B4,scaffold,79,zero,NumHDonors,descriptor,0.002300164196640253,0.002300164196640253
+B4,scaffold,79,zero,NumHAcceptors,descriptor,-0.001404658891260624,0.001404658891260624
+B4,scaffold,79,zero,NumRotatableBonds,descriptor,0.0026660258881747723,0.0026660258881747723
+oxindole-control,scaffold,79,zero,element,node,2.448857545852661,3.1139492988586426
+oxindole-control,scaffold,79,zero,degree,node,1.2777349948883057,2.051723003387451
+oxindole-control,scaffold,79,zero,hydrogens,node,1.028645396232605,1.504920244216919
+oxindole-control,scaffold,79,zero,aromatic,node,0.4454325735569,0.5344704389572144
+oxindole-control,scaffold,79,zero,formal_charge,node,-0.1760302484035492,0.28072282671928406
+oxindole-control,scaffold,79,zero,MolWt,descriptor,0.005560377147048712,0.005560377147048712
+oxindole-control,scaffold,79,zero,MolLogP,descriptor,0.017145831137895584,0.017145831137895584
+oxindole-control,scaffold,79,zero,TPSA,descriptor,-0.03809744492173195,0.03809744492173195
+oxindole-control,scaffold,79,zero,NumHDonors,descriptor,-0.006352229509502649,0.006352229509502649
+oxindole-control,scaffold,79,zero,NumHAcceptors,descriptor,-0.02031813934445381,0.02031813934445381
+oxindole-control,scaffold,79,zero,NumRotatableBonds,descriptor,-0.0022283592261373997,0.0022283592261373997
+Br-8,scaffold,79,train-mean,element,node,1.19185471534729,2.4098215103149414
+Br-8,scaffold,79,train-mean,degree,node,0.6531112194061279,2.715829849243164
+Br-8,scaffold,79,train-mean,hydrogens,node,0.30995410680770874,1.950852870941162
+Br-8,scaffold,79,train-mean,aromatic,node,0.058969296514987946,0.33123698830604553
+Br-8,scaffold,79,train-mean,formal_charge,node,-0.0002982360892929137,0.000878578401170671
+Br-8,scaffold,79,train-mean,MolWt,descriptor,0.00967392884194851,0.00967392884194851
+Br-8,scaffold,79,train-mean,MolLogP,descriptor,-0.016438161954283714,0.016438161954283714
+Br-8,scaffold,79,train-mean,TPSA,descriptor,-0.002761617535725236,0.002761617535725236
+Br-8,scaffold,79,train-mean,NumHDonors,descriptor,-0.013339264318346977,0.013339264318346977
+Br-8,scaffold,79,train-mean,NumHAcceptors,descriptor,-0.011350556276738644,0.011350556276738644
+Br-8,scaffold,79,train-mean,NumRotatableBonds,descriptor,-0.030482128262519836,0.030482128262519836
+Br-9,scaffold,79,train-mean,element,node,0.8222527503967285,1.964267611503601
+Br-9,scaffold,79,train-mean,degree,node,0.7932788133621216,2.9652280807495117
+Br-9,scaffold,79,train-mean,hydrogens,node,0.4893154501914978,2.206143379211426
+Br-9,scaffold,79,train-mean,aromatic,node,0.08447263389825821,0.36117470264434814
+Br-9,scaffold,79,train-mean,formal_charge,node,-0.00029696576530113816,0.0009610644774511456
+Br-9,scaffold,79,train-mean,MolWt,descriptor,0.003691821824759245,0.003691821824759245
+Br-9,scaffold,79,train-mean,MolLogP,descriptor,-0.0291269700974226,0.0291269700974226
+Br-9,scaffold,79,train-mean,TPSA,descriptor,-0.00313690397888422,0.00313690397888422
+Br-9,scaffold,79,train-mean,NumHDonors,descriptor,-0.0158485509455204,0.0158485509455204
+Br-9,scaffold,79,train-mean,NumHAcceptors,descriptor,-0.011889382265508175,0.011889382265508175
+Br-9,scaffold,79,train-mean,NumRotatableBonds,descriptor,-0.030508264899253845,0.030508264899253845
+Br-1,scaffold,79,train-mean,element,node,0.946678876876831,1.6441597938537598
+Br-1,scaffold,79,train-mean,degree,node,1.0883512496948242,2.1083083152770996
+Br-1,scaffold,79,train-mean,hydrogens,node,-0.296908438205719,1.121914267539978
+Br-1,scaffold,79,train-mean,aromatic,node,-0.07401934266090393,0.20943601429462433
+Br-1,scaffold,79,train-mean,formal_charge,node,0.0001341405150014907,0.0005160609725862741
+Br-1,scaffold,79,train-mean,MolWt,descriptor,-0.016917511820793152,0.016917511820793152
+Br-1,scaffold,79,train-mean,MolLogP,descriptor,-0.014247126877307892,0.014247126877307892
+Br-1,scaffold,79,train-mean,TPSA,descriptor,-0.016138579696416855,0.016138579696416855
+Br-1,scaffold,79,train-mean,NumHDonors,descriptor,0.014400523155927658,0.014400523155927658
+Br-1,scaffold,79,train-mean,NumHAcceptors,descriptor,-0.007575245574116707,0.007575245574116707
+Br-1,scaffold,79,train-mean,NumRotatableBonds,descriptor,-0.04826412722468376,0.04826412722468376
+Start 0 (B-series),scaffold,79,train-mean,element,node,1.2224472761154175,2.9139745235443115
+Start 0 (B-series),scaffold,79,train-mean,degree,node,0.7438169717788696,2.676769733428955
+Start 0 (B-series),scaffold,79,train-mean,hydrogens,node,0.6075101494789124,1.7212566137313843
+Start 0 (B-series),scaffold,79,train-mean,aromatic,node,0.01243007741868496,0.29203853011131287
+Start 0 (B-series),scaffold,79,train-mean,formal_charge,node,-7.333621033467352e-05,0.0009177009924314916
+Start 0 (B-series),scaffold,79,train-mean,MolWt,descriptor,-0.01659795455634594,0.01659795455634594
+Start 0 (B-series),scaffold,79,train-mean,MolLogP,descriptor,-0.018539562821388245,0.018539562821388245
+Start 0 (B-series),scaffold,79,train-mean,TPSA,descriptor,-0.01062419917434454,0.01062419917434454
+Start 0 (B-series),scaffold,79,train-mean,NumHDonors,descriptor,-0.00111912761349231,0.00111912761349231
+Start 0 (B-series),scaffold,79,train-mean,NumHAcceptors,descriptor,-0.010957853868603706,0.010957853868603706
+Start 0 (B-series),scaffold,79,train-mean,NumRotatableBonds,descriptor,-0.0029043047688901424,0.0029043047688901424
+B4,scaffold,79,train-mean,element,node,0.7844996452331543,1.4072520732879639
+B4,scaffold,79,train-mean,degree,node,0.5304125547409058,1.7919446229934692
+B4,scaffold,79,train-mean,hydrogens,node,0.8270431756973267,1.4919683933258057
+B4,scaffold,79,train-mean,aromatic,node,0.06585196405649185,0.24146798253059387
+B4,scaffold,79,train-mean,formal_charge,node,-1.3288998161442578e-05,0.000536182546056807
+B4,scaffold,79,train-mean,MolWt,descriptor,-0.0008184158359654248,0.0008184158359654248
+B4,scaffold,79,train-mean,MolLogP,descriptor,0.0067657059989869595,0.0067657059989869595
+B4,scaffold,79,train-mean,TPSA,descriptor,-0.00888034701347351,0.00888034701347351
+B4,scaffold,79,train-mean,NumHDonors,descriptor,-0.00012112373224226758,0.00012112373224226758
+B4,scaffold,79,train-mean,NumHAcceptors,descriptor,0.0005247379303909838,0.0005247379303909838
+B4,scaffold,79,train-mean,NumRotatableBonds,descriptor,0.00379248452372849,0.00379248452372849
+oxindole-control,scaffold,79,train-mean,element,node,2.436664342880249,3.2478904724121094
+oxindole-control,scaffold,79,train-mean,degree,node,1.5162639617919922,2.5668532848358154
+oxindole-control,scaffold,79,train-mean,hydrogens,node,1.099798560142517,1.8410097360610962
+oxindole-control,scaffold,79,train-mean,aromatic,node,0.054457612335681915,0.6573508977890015
+oxindole-control,scaffold,79,train-mean,formal_charge,node,8.095709199551493e-05,0.0009079677984118462
+oxindole-control,scaffold,79,train-mean,MolWt,descriptor,0.006058076862245798,0.006058076862245798
+oxindole-control,scaffold,79,train-mean,MolLogP,descriptor,0.01892705075442791,0.01892705075442791
+oxindole-control,scaffold,79,train-mean,TPSA,descriptor,-0.03709240257740021,0.03709240257740021
+oxindole-control,scaffold,79,train-mean,NumHDonors,descriptor,-0.005369931925088167,0.005369931925088167
+oxindole-control,scaffold,79,train-mean,NumHAcceptors,descriptor,-0.020629758015275,0.020629758015275
+oxindole-control,scaffold,79,train-mean,NumRotatableBonds,descriptor,-0.003225280437618494,0.003225280437618494
+Br-8,scaffold,137,zero,element,node,0.8331274390220642,2.1001999378204346
+Br-8,scaffold,137,zero,degree,node,1.1420435905456543,2.857128620147705
+Br-8,scaffold,137,zero,hydrogens,node,1.497265338897705,2.682201385498047
+Br-8,scaffold,137,zero,aromatic,node,-0.10860895365476608,0.4189608097076416
+Br-8,scaffold,137,zero,formal_charge,node,-0.16760648787021637,0.249882772564888
+Br-8,scaffold,137,zero,MolWt,descriptor,0.015948818996548653,0.015948818996548653
+Br-8,scaffold,137,zero,MolLogP,descriptor,-0.011755294166505337,0.011755294166505337
+Br-8,scaffold,137,zero,TPSA,descriptor,-0.008621124550700188,0.008621124550700188
+Br-8,scaffold,137,zero,NumHDonors,descriptor,-0.07187264412641525,0.07187264412641525
+Br-8,scaffold,137,zero,NumHAcceptors,descriptor,-0.023655390366911888,0.023655390366911888
+Br-8,scaffold,137,zero,NumRotatableBonds,descriptor,-0.02461143210530281,0.02461143210530281
+Br-9,scaffold,137,zero,element,node,1.1208529472351074,2.315084934234619
+Br-9,scaffold,137,zero,degree,node,1.1166740655899048,2.8374366760253906
+Br-9,scaffold,137,zero,hydrogens,node,1.4634934663772583,2.5346031188964844
+Br-9,scaffold,137,zero,aromatic,node,-0.1785232424736023,0.4624267518520355
+Br-9,scaffold,137,zero,formal_charge,node,-0.18173760175704956,0.2700324058532715
+Br-9,scaffold,137,zero,MolWt,descriptor,0.006001959554851055,0.006001959554851055
+Br-9,scaffold,137,zero,MolLogP,descriptor,-0.026886990293860435,0.026886990293860435
+Br-9,scaffold,137,zero,TPSA,descriptor,-0.008580692112445831,0.008580692112445831
+Br-9,scaffold,137,zero,NumHDonors,descriptor,-0.07731170952320099,0.07731170952320099
+Br-9,scaffold,137,zero,NumHAcceptors,descriptor,-0.023261994123458862,0.023261994123458862
+Br-9,scaffold,137,zero,NumRotatableBonds,descriptor,-0.027613263577222824,0.027613263577222824
+Br-1,scaffold,137,zero,element,node,0.944153904914856,1.1947143077850342
+Br-1,scaffold,137,zero,degree,node,0.6933571696281433,1.3244526386260986
+Br-1,scaffold,137,zero,hydrogens,node,0.45737192034721375,1.2072471380233765
+Br-1,scaffold,137,zero,aromatic,node,0.0036090370267629623,0.06835822761058807
+Br-1,scaffold,137,zero,formal_charge,node,-0.12133120000362396,0.13174864649772644
+Br-1,scaffold,137,zero,MolWt,descriptor,-0.127539724111557,0.127539724111557
+Br-1,scaffold,137,zero,MolLogP,descriptor,-0.012144670821726322,0.012144670821726322
+Br-1,scaffold,137,zero,TPSA,descriptor,-0.12349068373441696,0.12349068373441696
+Br-1,scaffold,137,zero,NumHDonors,descriptor,-0.10427110642194748,0.10427110642194748
+Br-1,scaffold,137,zero,NumHAcceptors,descriptor,-0.09783639013767242,0.09783639013767242
+Br-1,scaffold,137,zero,NumRotatableBonds,descriptor,-0.08724716305732727,0.08724716305732727
+Start 0 (B-series),scaffold,137,zero,element,node,1.2457753419876099,2.407194137573242
+Start 0 (B-series),scaffold,137,zero,degree,node,0.6480200886726379,1.6867233514785767
+Start 0 (B-series),scaffold,137,zero,hydrogens,node,0.2504056394100189,2.017364501953125
+Start 0 (B-series),scaffold,137,zero,aromatic,node,-0.035604771226644516,0.36790555715560913
+Start 0 (B-series),scaffold,137,zero,formal_charge,node,-0.12365663051605225,0.2811437249183655
+Start 0 (B-series),scaffold,137,zero,MolWt,descriptor,-0.055252447724342346,0.055252447724342346
+Start 0 (B-series),scaffold,137,zero,MolLogP,descriptor,-0.05303366109728813,0.05303366109728813
+Start 0 (B-series),scaffold,137,zero,TPSA,descriptor,-0.026436321437358856,0.026436321437358856
+Start 0 (B-series),scaffold,137,zero,NumHDonors,descriptor,-0.010504473000764847,0.010504473000764847
+Start 0 (B-series),scaffold,137,zero,NumHAcceptors,descriptor,-0.034502383321523666,0.034502383321523666
+Start 0 (B-series),scaffold,137,zero,NumRotatableBonds,descriptor,-0.0037937944289296865,0.0037937944289296865
+B4,scaffold,137,zero,element,node,0.5438132286071777,1.4997142553329468
+B4,scaffold,137,zero,degree,node,0.6895096302032471,1.5995290279388428
+B4,scaffold,137,zero,hydrogens,node,0.025307126343250275,1.7452874183654785
+B4,scaffold,137,zero,aromatic,node,0.06483316421508789,0.3560277223587036
+B4,scaffold,137,zero,formal_charge,node,-0.06318065524101257,0.17240244150161743
+B4,scaffold,137,zero,MolWt,descriptor,-0.00865977443754673,0.00865977443754673
+B4,scaffold,137,zero,MolLogP,descriptor,0.02955942042171955,0.02955942042171955
+B4,scaffold,137,zero,TPSA,descriptor,-0.04640940949320793,0.04640940949320793
+B4,scaffold,137,zero,NumHDonors,descriptor,-0.03238856792449951,0.03238856792449951
+B4,scaffold,137,zero,NumHAcceptors,descriptor,-0.04753546044230461,0.04753546044230461
+B4,scaffold,137,zero,NumRotatableBonds,descriptor,0.00490711722522974,0.00490711722522974
+oxindole-control,scaffold,137,zero,element,node,1.4907004833221436,2.2399113178253174
+oxindole-control,scaffold,137,zero,degree,node,1.2299386262893677,2.2094674110412598
+oxindole-control,scaffold,137,zero,hydrogens,node,1.5064470767974854,2.812490463256836
+oxindole-control,scaffold,137,zero,aromatic,node,0.10017061978578568,0.2750732898712158
+oxindole-control,scaffold,137,zero,formal_charge,node,-0.16503968834877014,0.26120540499687195
+oxindole-control,scaffold,137,zero,MolWt,descriptor,0.010430289432406425,0.010430289432406425
+oxindole-control,scaffold,137,zero,MolLogP,descriptor,0.024490945041179657,0.024490945041179657
+oxindole-control,scaffold,137,zero,TPSA,descriptor,-0.08116023987531662,0.08116023987531662
+oxindole-control,scaffold,137,zero,NumHDonors,descriptor,-0.01737179420888424,0.01737179420888424
+oxindole-control,scaffold,137,zero,NumHAcceptors,descriptor,-0.04756782576441765,0.04756782576441765
+oxindole-control,scaffold,137,zero,NumRotatableBonds,descriptor,-0.004070944618433714,0.004070944618433714
+Br-8,scaffold,137,train-mean,element,node,0.6731189489364624,2.539487838745117
+Br-8,scaffold,137,train-mean,degree,node,1.183464765548706,3.398375988006592
+Br-8,scaffold,137,train-mean,hydrogens,node,1.359431505203247,3.1160125732421875
+Br-8,scaffold,137,train-mean,aromatic,node,-0.08922307938337326,0.3690294921398163
+Br-8,scaffold,137,train-mean,formal_charge,node,-0.00018880018615163863,0.0009176478488370776
+Br-8,scaffold,137,train-mean,MolWt,descriptor,0.01734311133623123,0.01734311133623123
+Br-8,scaffold,137,train-mean,MolLogP,descriptor,-0.015674151480197906,0.015674151480197906
+Br-8,scaffold,137,train-mean,TPSA,descriptor,-0.008123050443828106,0.008123050443828106
+Br-8,scaffold,137,train-mean,NumHDonors,descriptor,-0.06807918846607208,0.06807918846607208
+Br-8,scaffold,137,train-mean,NumHAcceptors,descriptor,-0.02469683811068535,0.02469683811068535
+Br-8,scaffold,137,train-mean,NumRotatableBonds,descriptor,-0.025592517107725143,0.025592517107725143
+Br-9,scaffold,137,train-mean,element,node,0.8882774114608765,2.4463565349578857
+Br-9,scaffold,137,train-mean,degree,node,1.1804320812225342,3.4329726696014404
+Br-9,scaffold,137,train-mean,hydrogens,node,1.322580337524414,2.883302688598633
+Br-9,scaffold,137,train-mean,aromatic,node,-0.11028044670820236,0.3983837962150574
+Br-9,scaffold,137,train-mean,formal_charge,node,-0.00022216979414224625,0.0008815137553028762
+Br-9,scaffold,137,train-mean,MolWt,descriptor,0.006486889906227589,0.006486889906227589
+Br-9,scaffold,137,train-mean,MolLogP,descriptor,-0.03465079516172409,0.03465079516172409
+Br-9,scaffold,137,train-mean,TPSA,descriptor,-0.00805164035409689,0.00805164035409689
+Br-9,scaffold,137,train-mean,NumHDonors,descriptor,-0.07499008625745773,0.07499008625745773
+Br-9,scaffold,137,train-mean,NumHAcceptors,descriptor,-0.02423100732266903,0.02423100732266903
+Br-9,scaffold,137,train-mean,NumRotatableBonds,descriptor,-0.029670070856809616,0.029670070856809616
+Br-1,scaffold,137,train-mean,element,node,0.7821683287620544,1.1654517650604248
+Br-1,scaffold,137,train-mean,degree,node,0.6972814798355103,1.5370676517486572
+Br-1,scaffold,137,train-mean,hydrogens,node,0.3331618905067444,1.1007530689239502
+Br-1,scaffold,137,train-mean,aromatic,node,0.1074836403131485,0.1553519368171692
+Br-1,scaffold,137,train-mean,formal_charge,node,-0.0001983949914574623,0.00045223720371723175
+Br-1,scaffold,137,train-mean,MolWt,descriptor,-0.13248194754123688,0.13248194754123688
+Br-1,scaffold,137,train-mean,MolLogP,descriptor,-0.022923868149518967,0.022923868149518967
+Br-1,scaffold,137,train-mean,TPSA,descriptor,-0.11800588667392731,0.11800588667392731
+Br-1,scaffold,137,train-mean,NumHDonors,descriptor,-0.11099743098020554,0.11099743098020554
+Br-1,scaffold,137,train-mean,NumHAcceptors,descriptor,-0.09270820766687393,0.09270820766687393
+Br-1,scaffold,137,train-mean,NumRotatableBonds,descriptor,-0.08025620877742767,0.08025620877742767
+Start 0 (B-series),scaffold,137,train-mean,element,node,0.7675516605377197,3.272347927093506
+Start 0 (B-series),scaffold,137,train-mean,degree,node,0.6017677783966064,2.255051612854004
+Start 0 (B-series),scaffold,137,train-mean,hydrogens,node,0.47613000869750977,2.8638463020324707
+Start 0 (B-series),scaffold,137,train-mean,aromatic,node,0.11709043383598328,0.40839046239852905
+Start 0 (B-series),scaffold,137,train-mean,formal_charge,node,-0.00028756121173501015,0.0009757016086950898
+Start 0 (B-series),scaffold,137,train-mean,MolWt,descriptor,-0.06407097727060318,0.06407097727060318
+Start 0 (B-series),scaffold,137,train-mean,MolLogP,descriptor,-0.06780431419610977,0.06780431419610977
+Start 0 (B-series),scaffold,137,train-mean,TPSA,descriptor,-0.030035125091671944,0.030035125091671944
+Start 0 (B-series),scaffold,137,train-mean,NumHDonors,descriptor,-0.011271446943283081,0.011271446943283081
+Start 0 (B-series),scaffold,137,train-mean,NumHAcceptors,descriptor,-0.04049631953239441,0.04049631953239441
+Start 0 (B-series),scaffold,137,train-mean,NumRotatableBonds,descriptor,-0.004329261370003223,0.004329261370003223
+B4,scaffold,137,train-mean,element,node,0.3738657534122467,1.9350228309631348
+B4,scaffold,137,train-mean,degree,node,0.7726062536239624,2.1875038146972656
+B4,scaffold,137,train-mean,hydrogens,node,0.013094410300254822,2.4688057899475098
+B4,scaffold,137,train-mean,aromatic,node,0.04917171597480774,0.28090137243270874
+B4,scaffold,137,train-mean,formal_charge,node,-0.00029067808645777404,0.0007790039526298642
+B4,scaffold,137,train-mean,MolWt,descriptor,-0.009901434183120728,0.009901434183120728
+B4,scaffold,137,train-mean,MolLogP,descriptor,0.0398181714117527,0.0398181714117527
+B4,scaffold,137,train-mean,TPSA,descriptor,-0.052281320095062256,0.052281320095062256
+B4,scaffold,137,train-mean,NumHDonors,descriptor,-0.04230673611164093,0.04230673611164093
+B4,scaffold,137,train-mean,NumHAcceptors,descriptor,-0.047887690365314484,0.047887690365314484
+B4,scaffold,137,train-mean,NumRotatableBonds,descriptor,0.004561722278594971,0.004561722278594971
+oxindole-control,scaffold,137,train-mean,element,node,1.4505009651184082,1.9704148769378662
+oxindole-control,scaffold,137,train-mean,degree,node,1.156264066696167,2.7028861045837402
+oxindole-control,scaffold,137,train-mean,hydrogens,node,1.4336144924163818,3.0236923694610596
+oxindole-control,scaffold,137,train-mean,aromatic,node,0.05581106245517731,0.32657715678215027
+oxindole-control,scaffold,137,train-mean,formal_charge,node,-0.00011472899495856836,0.0009500018786638975
+oxindole-control,scaffold,137,train-mean,MolWt,descriptor,0.011490542441606522,0.011490542441606522
+oxindole-control,scaffold,137,train-mean,MolLogP,descriptor,0.028837496414780617,0.028837496414780617
+oxindole-control,scaffold,137,train-mean,TPSA,descriptor,-0.07817071676254272,0.07817071676254272
+oxindole-control,scaffold,137,train-mean,NumHDonors,descriptor,-0.01810438558459282,0.01810438558459282
+oxindole-control,scaffold,137,train-mean,NumHAcceptors,descriptor,-0.0498957559466362,0.0498957559466362
+oxindole-control,scaffold,137,train-mean,NumRotatableBonds,descriptor,-0.004066494759172201,0.004066494759172201

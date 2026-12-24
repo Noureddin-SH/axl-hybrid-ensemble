@@ -1,0 +1,51 @@
+13f_S: contacts of MODEL 1 of 9 (the best-scoring pose)
+receptor structures/receptor_chainB.pdbqt (chain B, polar hydrogens present)
+
+Distances are in Angstrom. Atom names are the ones a viewer displays.
+A distance is a measurement; 05_interactions.py decides what counts as a bond.
+
+-- MET623 --
+   MET623 N    ... ligand H50  =  2.78
+   MET623 N    ... ligand H51  =  3.32
+   MET623 N    ... ligand C22  =  3.56
+   MET623 H    ... ligand H50  =  2.13
+   MET623 H    ... ligand H51  =  2.30
+   MET623 H    ... ligand C22  =  2.73
+   MET623 O    ... ligand H50  =  3.00
+   MET623 O    ... ligand C22  =  3.37
+   MET623 O    ... ligand H49  =  3.61
+
+-- ASP627 --
+   ASP627 N    ... ligand H44  =  3.13
+   ASP627 N    ... ligand C17  =  4.10
+   ASP627 N    ... ligand H42  =  4.30
+   ASP627 H    ... ligand H44  =  2.22
+   ASP627 H    ... ligand C17  =  3.20
+   ASP627 H    ... ligand H42  =  3.38
+   ASP627 OD1  ... ligand H38  =  3.50
+   ASP627 OD1  ... ligand C15  =  4.53
+   ASP627 OD1  ... ligand H39  =  4.84
+   ASP627 OD2  ... ligand H38  =  2.76
+   ASP627 OD2  ... ligand H44  =  2.85
+   ASP627 OD2  ... ligand H41  =  3.19
+   ASP627 O    ... ligand H44  =  5.16
+   ASP627 O    ... ligand H42  =  6.09
+   ASP627 O    ... ligand C17  =  6.12
+
+-- ASP690 --
+   ASP690 N    ... ligand H29  =  3.56
+   ASP690 N    ... ligand H31  =  3.88
+   ASP690 N    ... ligand C1   =  4.53
+   ASP690 H    ... ligand H31  =  3.19
+   ASP690 H    ... ligand H29  =  3.47
+   ASP690 H    ... ligand C2   =  4.16
+   ASP690 OD1  ... ligand H34  =  2.72
+   ASP690 OD1  ... ligand H29  =  2.88
+   ASP690 OD1  ... ligand H31  =  3.20
+   ASP690 OD2  ... ligand H27  =  3.87
+   ASP690 OD2  ... ligand H29  =  3.96
+   ASP690 OD2  ... ligand H28  =  4.09
+   ASP690 O    ... ligand H29  =  6.09
+   ASP690 O    ... ligand H31  =  6.90
+   ASP690 O    ... ligand C1   =  7.18
+

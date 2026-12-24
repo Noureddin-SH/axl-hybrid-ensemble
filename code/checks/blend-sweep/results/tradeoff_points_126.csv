@@ -1,0 +1,127 @@
+configuration,family,description,blend,w_tab,rho,rmse,pareto,utopia_distance
+record3320,starting point,"the model of record, trained on the 3,320-compound master",w000,0.0,0.350289,1.035856,False,0.783924
+record3320,starting point,"the model of record, trained on the 3,320-compound master",w025,0.25,0.344725,1.009188,False,0.71848
+record3320,starting point,"the model of record, trained on the 3,320-compound master",w040,0.4,0.329491,0.998101,False,0.718677
+record3320,starting point,"the model of record, trained on the 3,320-compound master",w050,0.5,0.313412,0.992816,False,0.73904
+record3320,starting point,"the model of record, trained on the 3,320-compound master",w060,0.6,0.298508,0.989235,False,0.763297
+record3320,starting point,"the model of record, trained on the 3,320-compound master",w075,0.75,0.27447,0.987085,False,0.813539
+record3320,starting point,"the model of record, trained on the 3,320-compound master",w100,1.0,0.220996,0.992081,False,0.951736
+ctrl169k,training data,477 further AXL compounds added,w000,0.0,0.423813,0.977868,False,0.500344
+ctrl169k,training data,477 further AXL compounds added,w025,0.25,0.397958,0.967069,False,0.507466
+ctrl169k,training data,477 further AXL compounds added,w040,0.4,0.374987,0.96618,False,0.54719
+ctrl169k,training data,477 further AXL compounds added,w050,0.5,0.352936,0.967918,False,0.596071
+ctrl169k,training data,477 further AXL compounds added,w060,0.6,0.321658,0.971506,False,0.67223
+ctrl169k,training data,477 further AXL compounds added,w075,0.75,0.270067,0.980313,False,0.810301
+ctrl169k,training data,477 further AXL compounds added,w100,1.0,0.199768,1.003847,False,1.025513
+tam,training data,"1,568 compounds from the two sibling kinases added",w000,0.0,0.422638,1.066376,False,0.790593
+tam,training data,"1,568 compounds from the two sibling kinases added",w025,0.25,0.393645,1.033083,False,0.712516
+tam,training data,"1,568 compounds from the two sibling kinases added",w040,0.4,0.368024,1.019261,False,0.707098
+tam,training data,"1,568 compounds from the two sibling kinases added",w050,0.5,0.349646,1.012734,False,0.719344
+tam,training data,"1,568 compounds from the two sibling kinases added",w060,0.6,0.318412,1.008409,False,0.766891
+tam,training data,"1,568 compounds from the two sibling kinases added",w075,0.75,0.270406,1.00611,False,0.863525
+tam,training data,"1,568 compounds from the two sibling kinases added",w100,1.0,0.19139,1.0135,False,1.063954
+base,pre-training and objective,"larger pre-training corpus, single endpoint",w000,0.0,0.420629,1.014675,False,0.621581
+base,pre-training and objective,"larger pre-training corpus, single endpoint",w025,0.25,0.401204,0.991457,False,0.573619
+base,pre-training and objective,"larger pre-training corpus, single endpoint",w040,0.4,0.387045,0.983892,False,0.573711
+base,pre-training and objective,"larger pre-training corpus, single endpoint",w050,0.5,0.366537,0.981603,False,0.60389
+base,pre-training and objective,"larger pre-training corpus, single endpoint",w060,0.6,0.334066,0.981554,False,0.668487
+base,pre-training and objective,"larger pre-training corpus, single endpoint",w075,0.75,0.295765,0.98571,False,0.761678
+base,pre-training and objective,"larger pre-training corpus, single endpoint",w100,1.0,0.199768,1.003847,False,1.025513
+wupper,pre-training and objective,objective reweighted toward potent compounds,w000,0.0,0.429634,0.974602,False,0.482604
+wupper,pre-training and objective,objective reweighted toward potent compounds,w025,0.25,0.419021,0.95829,False,0.447586
+wupper,pre-training and objective,objective reweighted toward potent compounds,w040,0.4,0.400366,0.95446,False,0.468248
+wupper,pre-training and objective,objective reweighted toward potent compounds,w050,0.5,0.381013,0.954425,False,0.505214
+wupper,pre-training and objective,objective reweighted toward potent compounds,w060,0.6,0.357843,0.956406,False,0.558327
+wupper,pre-training and objective,objective reweighted toward potent compounds,w075,0.75,0.303296,0.963136,False,0.697154
+wupper,pre-training and objective,objective reweighted toward potent compounds,w100,1.0,0.2347,0.98414,False,0.903488
+rank,pre-training and objective,pairwise ranking term added to the loss,w000,0.0,0.353177,0.984211,False,0.63633
+rank,pre-training and objective,pairwise ranking term added to the loss,w025,0.25,0.339566,0.965486,False,0.619012
+rank,pre-training and objective,pairwise ranking term added to the loss,w040,0.4,0.322314,0.96017,False,0.646401
+rank,pre-training and objective,pairwise ranking term added to the loss,w050,0.5,0.303021,0.959145,False,0.690001
+rank,pre-training and objective,pairwise ranking term added to the loss,w060,0.6,0.290302,0.960143,False,0.722764
+rank,pre-training and objective,pairwise ranking term added to the loss,w075,0.75,0.265776,0.965426,False,0.792867
+rank,pre-training and objective,pairwise ranking term added to the loss,w100,1.0,0.2347,0.98414,False,0.903488
+cond,pre-training and objective,target conditioning in the encoder,w000,0.0,0.430365,0.916765,False,0.311464
+cond,pre-training and objective,target conditioning in the encoder,w025,0.25,0.421537,0.916263,False,0.327831
+cond,pre-training and objective,target conditioning in the encoder,w040,0.4,0.401675,0.921674,False,0.382954
+cond,pre-training and objective,target conditioning in the encoder,w050,0.5,0.377857,0.927631,False,0.449711
+cond,pre-training and objective,target conditioning in the encoder,w060,0.6,0.356251,0.935433,False,0.516244
+cond,pre-training and objective,target conditioning in the encoder,w075,0.75,0.317952,0.950503,False,0.637357
+cond,pre-training and objective,target conditioning in the encoder,w100,1.0,0.2347,0.98414,False,0.903488
+bigcond,pre-training and objective,target conditioning at the larger encoder,w000,0.0,0.479343,1.006181,False,0.549086
+bigcond,pre-training and objective,target conditioning at the larger encoder,w025,0.25,0.466282,0.976047,False,0.451606
+bigcond,pre-training and objective,target conditioning at the larger encoder,w040,0.4,0.449447,0.96569,False,0.431173
+bigcond,pre-training and objective,target conditioning at the larger encoder,w050,0.5,0.428706,0.962119,False,0.444896
+bigcond,pre-training and objective,target conditioning at the larger encoder,w060,0.6,0.400139,0.961237,False,0.487333
+bigcond,pre-training and objective,target conditioning at the larger encoder,w075,0.75,0.343313,0.964939,False,0.609571
+bigcond,pre-training and objective,target conditioning at the larger encoder,w100,1.0,0.2347,0.98414,False,0.903488
+big,encoder capacity,encoder widened to 384 units over 4 layers,w000,0.0,0.502696,0.917814,True,0.234927
+big,encoder capacity,encoder widened to 384 units over 4 layers,w025,0.25,0.483163,0.913905,True,0.228278
+big,encoder capacity,encoder widened to 384 units over 4 layers,w040,0.4,0.460008,0.91836,False,0.266941
+big,encoder capacity,encoder widened to 384 units over 4 layers,w050,0.5,0.436198,0.924107,False,0.320696
+big,encoder capacity,encoder widened to 384 units over 4 layers,w060,0.6,0.406431,0.932022,False,0.397751
+big,encoder capacity,encoder widened to 384 units over 4 layers,w075,0.75,0.336399,0.947838,False,0.588124
+big,encoder capacity,encoder widened to 384 units over 4 layers,w100,1.0,0.2347,0.98414,False,0.903488
+xl,encoder capacity,encoder widened to 512 units,w000,0.0,0.49759,1.032202,False,0.636394
+xl,encoder capacity,encoder widened to 512 units,w025,0.25,0.48361,0.995562,False,0.510661
+xl,encoder capacity,encoder widened to 512 units,w040,0.4,0.465881,0.981339,False,0.469943
+xl,encoder capacity,encoder widened to 512 units,w050,0.5,0.444643,0.975203,False,0.467296
+xl,encoder capacity,encoder widened to 512 units,w060,0.6,0.414204,0.971755,False,0.495052
+xl,encoder capacity,encoder widened to 512 units,w075,0.75,0.35076,0.971577,False,0.609486
+xl,encoder capacity,encoder widened to 512 units,w100,1.0,0.2347,0.98414,False,0.903488
+deep,encoder capacity,encoder deepened to 5 layers,w000,0.0,0.456063,1.135895,False,1.009007
+deep,encoder capacity,encoder deepened to 5 layers,w025,0.25,0.438009,1.074347,False,0.805975
+deep,encoder capacity,encoder deepened to 5 layers,w040,0.4,0.422833,1.044189,False,0.716333
+deep,encoder capacity,encoder deepened to 5 layers,w050,0.5,0.404643,1.027204,False,0.680279
+deep,encoder capacity,encoder deepened to 5 layers,w060,0.6,0.377854,1.01287,False,0.672882
+deep,encoder capacity,encoder deepened to 5 layers,w075,0.75,0.334355,0.996597,False,0.70516
+deep,encoder capacity,encoder deepened to 5 layers,w100,1.0,0.2347,0.98414,False,0.903488
+warm,warm-started tabular branch,tabular branch continued from the pan-kinase model,w000,0.0,0.483693,0.943287,False,0.328893
+warm,warm-started tabular branch,tabular branch continued from the pan-kinase model,w025,0.25,0.439951,0.918689,False,0.299002
+warm,warm-started tabular branch,tabular branch continued from the pan-kinase model,w040,0.4,0.403753,0.91245,False,0.357999
+warm,warm-started tabular branch,tabular branch continued from the pan-kinase model,w050,0.5,0.366964,0.911955,False,0.446379
+warm,warm-started tabular branch,tabular branch continued from the pan-kinase model,w060,0.6,0.327976,0.91441,False,0.551124
+warm,warm-started tabular branch,tabular branch continued from the pan-kinase model,w075,0.75,0.271504,0.923584,False,0.714048
+warm,warm-started tabular branch,tabular branch continued from the pan-kinase model,w100,1.0,0.156029,0.953035,False,1.062316
+warmfix2,warm-started tabular branch,"the same, with the base model refitted inside each fold",w000,0.0,0.456382,1.026989,False,0.632213
+warmfix2,warm-started tabular branch,"the same, with the base model refitted inside each fold",w025,0.25,0.465359,0.955796,False,0.383606
+warmfix2,warm-started tabular branch,"the same, with the base model refitted inside each fold",w040,0.4,0.462051,0.92027,False,0.270298
+warmfix2,warm-started tabular branch,"the same, with the base model refitted inside each fold",w050,0.5,0.453429,0.900071,True,0.223644
+warmfix2,warm-started tabular branch,"the same, with the base model refitted inside each fold",w060,0.6,0.445941,0.882965,True,0.198739
+warmfix2,warm-started tabular branch,"the same, with the base model refitted inside each fold",w075,0.75,0.423996,0.86371,True,0.231459
+warmfix2,warm-started tabular branch,"the same, with the base model refitted inside each fold",w100,1.0,0.346539,0.850849,True,0.450451
+384tuned,hyperparameter search,hyperparameters re-searched to minimize error,w000,0.0,0.399665,0.8586,True,0.298444
+384tuned,hyperparameter search,hyperparameters re-searched to minimize error,w025,0.25,0.381836,0.865122,False,0.352211
+384tuned,hyperparameter search,hyperparameters re-searched to minimize error,w040,0.4,0.35988,0.877587,False,0.422511
+384tuned,hyperparameter search,hyperparameters re-searched to minimize error,w050,0.5,0.343792,0.889293,False,0.477807
+384tuned,hyperparameter search,hyperparameters re-searched to minimize error,w060,0.6,0.320668,0.903592,False,0.556727
+384tuned,hyperparameter search,hyperparameters re-searched to minimize error,w075,0.75,0.290165,0.929628,False,0.672485
+384tuned,hyperparameter search,hyperparameters re-searched to minimize error,w100,1.0,0.2347,0.98414,False,0.903488
+384rank,hyperparameter search,"the same search, maximizing rank correlation",w000,0.0,0.418402,0.892286,False,0.283297
+384rank,hyperparameter search,"the same search, maximizing rank correlation",w025,0.25,0.390851,0.886336,False,0.345815
+384rank,hyperparameter search,"the same search, maximizing rank correlation",w040,0.4,0.373554,0.892537,False,0.400205
+384rank,hyperparameter search,"the same search, maximizing rank correlation",w050,0.5,0.353177,0.900635,False,0.465326
+384rank,hyperparameter search,"the same search, maximizing rank correlation",w060,0.6,0.333616,0.911787,False,0.532526
+384rank,hyperparameter search,"the same search, maximizing rank correlation",w075,0.75,0.294991,0.933956,False,0.666323
+384rank,hyperparameter search,"the same search, maximizing rank correlation",w100,1.0,0.2347,0.98414,False,0.903488
+descwide,graph input and pooling,94 descriptors into the graph head instead of 6,w000,0.0,0.465307,0.918305,False,0.260069
+descwide,graph input and pooling,94 descriptors into the graph head instead of 6,w025,0.25,0.453758,0.914327,False,0.263667
+descwide,graph input and pooling,94 descriptors into the graph head instead of 6,w040,0.4,0.435992,0.918542,False,0.305647
+descwide,graph input and pooling,94 descriptors into the graph head instead of 6,w050,0.5,0.408779,0.924108,False,0.373426
+descwide,graph input and pooling,94 descriptors into the graph head instead of 6,w060,0.6,0.375799,0.931863,False,0.463432
+descwide,graph input and pooling,94 descriptors into the graph head instead of 6,w075,0.75,0.318523,0.947547,False,0.63034
+descwide,graph input and pooling,94 descriptors into the graph head instead of 6,w100,1.0,0.2347,0.98414,False,0.903488
+descproj,graph input and pooling,the same block through a learned projection,w000,0.0,0.453992,0.929426,False,0.309401
+descproj,graph input and pooling,the same block through a learned projection,w025,0.25,0.432842,0.925432,False,0.330251
+descproj,graph input and pooling,the same block through a learned projection,w040,0.4,0.407979,0.928791,False,0.386545
+descproj,graph input and pooling,the same block through a learned projection,w050,0.5,0.382765,0.9334,False,0.451173
+descproj,graph input and pooling,the same block through a learned projection,w060,0.6,0.357635,0.939885,False,0.522171
+descproj,graph input and pooling,the same block through a learned projection,w075,0.75,0.312491,0.953086,False,0.655498
+descproj,graph input and pooling,the same block through a learned projection,w100,1.0,0.2347,0.98414,False,0.903488
+attnpool,graph input and pooling,attention-weighted pooling beside maximum pooling,w000,0.0,0.442744,1.019677,False,0.617016
+attnpool,graph input and pooling,attention-weighted pooling beside maximum pooling,w025,0.25,0.449517,0.989083,False,0.508638
+attnpool,graph input and pooling,attention-weighted pooling beside maximum pooling,w040,0.4,0.437327,0.977436,False,0.482469
+attnpool,graph input and pooling,attention-weighted pooling beside maximum pooling,w050,0.5,0.415017,0.972592,False,0.49637
+attnpool,graph input and pooling,attention-weighted pooling beside maximum pooling,w060,0.6,0.388899,0.970126,False,0.531841
+attnpool,graph input and pooling,attention-weighted pooling beside maximum pooling,w075,0.75,0.330867,0.970923,False,0.650482
+attnpool,graph input and pooling,attention-weighted pooling beside maximum pooling,w100,1.0,0.2347,0.98414,False,0.903488

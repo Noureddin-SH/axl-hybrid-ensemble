@@ -1,0 +1,49 @@
+regime,seed,band,n,rho_skill,rho_familiarity,R2,test,MCC,subset,rho,feature
+random,42.0,<0.40,2.0,,,,1 labelled slices,,,,
+random,42.0,0.40-0.55,7.0,,,,1 labelled slices,,,,
+random,42.0,0.55-0.70,14.0,,,,1 labelled slices,,,,
+random,42.0,>=0.70,309.0,0.9009378934279574,-0.08148467651000217,0.8247039609869503,1 labelled slices,,,,
+random,79.0,<0.40,6.0,,,,1 labelled slices,,,,
+random,79.0,0.40-0.55,3.0,,,,1 labelled slices,,,,
+random,79.0,0.55-0.70,16.0,,,,1 labelled slices,,,,
+random,79.0,>=0.70,307.0,0.9212623944178138,-0.0884893504328883,0.8608453408755095,1 labelled slices,,,,
+random,137.0,<0.40,2.0,,,,1 labelled slices,,,,
+random,137.0,0.40-0.55,4.0,,,,1 labelled slices,,,,
+random,137.0,0.55-0.70,14.0,,,,1 labelled slices,,,,
+random,137.0,>=0.70,312.0,0.8795228082033193,-0.05228831061760403,0.7640505011263884,1 labelled slices,,,,
+scaffold,42.0,<0.40,2.0,,,,1 labelled slices,,,,
+scaffold,42.0,0.40-0.55,15.0,,,,1 labelled slices,,,,
+scaffold,42.0,0.55-0.70,86.0,0.47988828704616915,-0.0759788836299527,0.2015887483616029,1 labelled slices,,,,
+scaffold,42.0,>=0.70,229.0,0.8941198170529114,0.3258513940678698,0.793333481620228,1 labelled slices,,,,
+scaffold,79.0,<0.40,6.0,,,,1 labelled slices,,,,
+scaffold,79.0,0.40-0.55,2.0,,,,1 labelled slices,,,,
+scaffold,79.0,0.55-0.70,45.0,0.7699564995599987,0.03967051208656439,0.6832492854745489,1 labelled slices,,,,
+scaffold,79.0,>=0.70,279.0,0.9292186350090313,0.2975936637440044,0.8550288730069066,1 labelled slices,,,,
+scaffold,137.0,<0.40,9.0,,,,1 labelled slices,,,,
+scaffold,137.0,0.40-0.55,7.0,,,,1 labelled slices,,,,
+scaffold,137.0,0.55-0.70,43.0,0.8143197014982648,0.08063402867489973,0.5232400244839366,1 labelled slices,,,,
+scaffold,137.0,>=0.70,273.0,0.8773673317024567,0.2456931840213768,0.7859158111251098,1 labelled slices,,,,
+,,<0.40,27.0,0.34621858842281855,0.46844933455620547,0.13096525381326163,1b pooled,0.02867696673382022,,,
+,,0.40-0.55,38.0,0.8684990377425923,0.0533289687992656,0.7657290993187108,1b pooled,0.7725393039369071,,,
+,,0.55-0.70,218.0,0.7176336146709943,-0.007157714835946701,0.5802415902819756,1b pooled,0.6812865497076024,,,
+,,>=0.70,1709.0,0.9055183307193889,0.08533380592286825,0.8175622493328415,1b pooled,0.7662535883939203,,,
+,,,30.0,,,,2 within series,,all 30,-0.6094793208300711,
+,,,22.0,,,,2 within series,,f-series,-0.38915562127928893,
+,,,8.0,,,,2 within series,,B-series,0.3233590907165799,
+,,,,,,,3 confounders,,novel 30,0.7267261587526408,heavy atoms
+,,,,,,,3 confounders,,novel 30,0.7392232325131647,MolWt
+,,,,,,,3 confounders,,novel 30,0.6491265423782543,set bits
+,,,,,,,3 confounders,,"test random, vs prediction",0.5282470865255161,heavy atoms
+,,,,,,,3 confounders,,"test random, vs TRUE",0.44518259458285986,heavy atoms
+,,,,,,,3 confounders,,"test random, vs prediction",0.5143783317995817,MolWt
+,,,,,,,3 confounders,,"test random, vs TRUE",0.4319933748268497,MolWt
+,,,,,,,3 confounders,,"test random, vs prediction",0.4159361094227279,set bits
+,,,,,,,3 confounders,,"test random, vs TRUE",0.35761359881294913,set bits
+,,,,,,,3 confounders,,"test scaffold, vs prediction",0.5342911002510278,heavy atoms
+,,,,,,,3 confounders,,"test scaffold, vs TRUE",0.47186131610408494,heavy atoms
+,,,,,,,3 confounders,,"test scaffold, vs prediction",0.5260895775834983,MolWt
+,,,,,,,3 confounders,,"test scaffold, vs TRUE",0.4546685092991596,MolWt
+,,,,,,,3 confounders,,"test scaffold, vs prediction",0.40256767304852364,set bits
+,,,,,,,3 confounders,,"test scaffold, vs TRUE",0.3622621466089497,set bits
+,,,,,,,3 confounders,,f-series mean,22.59090909090909,heavy atoms
+,,,,,,,3 confounders,,B-series mean,30.625,heavy atoms

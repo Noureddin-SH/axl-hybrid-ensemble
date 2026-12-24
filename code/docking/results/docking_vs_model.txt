@@ -1,0 +1,81 @@
+the docking ranking against the model ranking, 44 novel compounds
+==========================================================================
+docking affinity in kcal/mol, lower is better. Model predictions are
+pIC50, higher is better. So a NEGATIVE Spearman means the two methods
+AGREE, and that sign convention is the easiest thing to get wrong here.
+
+Model numbers are the PREDICTION models, one deterministic model per
+configuration, never the six-partition means. All 44 are out of domain,
+so nothing below is an activity claim and no ranking here is
+fine-grained.
+
+   configuration   Spearman  size-corrected  top-10 shared
+        accuracy     -0.345          -0.462           8 of 10
+         ranking     -0.803          -0.831          10 of 10
+ general-purpose     -0.807          -0.807          10 of 10
+
+WHAT THE SIZE CORRECTION DOES. Heavy-atom count is regressed out of the
+docking affinity AND out of the model prediction before the second
+correlation. If the raw agreement is strong and the corrected one is
+near zero, the two methods were agreeing only about molecular size and
+not about these compounds.
+
+PER SERIES, raw Spearman only, because n per series is small
+    series   n   accuracy    ranking  general-p
+         B   8     -0.238     +0.048     -0.310
+        Br  12     -0.357     -0.909     -0.951
+         f  24     -0.038     -0.676     -0.519
+
+THE TWO QUEUES, in docking order. Read as a queue, not a rank.
+    #  compound  affinity    accuracy     ranking general-pur  model rank
+    1      Br-7    -9.447       6.016       7.354       7.105           9
+    2     Br-12    -9.207       6.053       7.435       6.899           7
+    3      Br-8    -9.133       5.742       7.246       6.924          13
+    4      Br-9    -9.128       6.044       7.249       6.936           8
+    5      Br-4    -9.113       6.086       6.803       6.564           6
+    6     Br-10    -9.070       6.153       6.665       6.602           3
+    7      Br-6    -9.043       6.123       6.635       6.493           5
+    8     Br-11    -9.038       5.651       6.637       6.493          17
+    9      Br-5    -8.999       6.144       6.538       6.268           4
+   10      Br-3    -8.824       5.889       6.783       6.404          10
+   11      Br-2    -7.512       5.121       6.414       5.929          31
+   12        B3    -7.467       4.724       5.447       5.307          37
+   13        B4    -7.386       5.036       4.950       5.367          33
+   14       17f    -7.352       5.750       6.022       5.496          12
+   15Start 0 (B-series)    -7.203       4.536       5.730       5.494          43
+   16       21f    -7.170       6.320       5.048       5.367           1
+   17        B1    -7.165       4.628       5.583       5.629          41
+   18       10f    -7.076       5.065       5.340       5.100          32
+   19        B2    -7.075       4.705       5.534       5.511          39
+   20        8f    -7.061       5.307       5.122       4.967          29
+   21       16f    -7.008       5.453       5.226       5.003          25
+   22        5f    -6.976       5.597       5.068       5.046          20
+   23        4f    -6.869       5.641       5.637       5.353          19
+   24        B8    -6.864       4.710       5.183       5.093          38
+   25        3f    -6.750       5.703       5.169       5.061          14
+   26       14f    -6.739       5.498       5.063       4.921          22
+   27        B7    -6.731       4.458       5.062       5.055          44
+   28        B6    -6.658       4.657       5.110       5.091          40
+   29       18f    -6.555       5.420       5.603       5.301          28
+   30        B5    -6.532       4.788       5.582       5.393          36
+   31       19f    -6.532       5.645       5.554       5.299          18
+   32       20f    -6.506       5.451       5.448       5.244          26
+   33Start 1 (B-series)    -6.499       4.846       5.809       5.616          35
+   34       15f    -6.444       5.517       5.599       5.355          21
+   35       13f    -6.369       6.236       5.266       5.519           2
+   36      Br-1    -6.312       4.609       5.048       5.000          42
+   37        7f    -6.290       5.662       4.916       5.019          16
+   38       12f    -6.245       5.757       5.034       5.107          11
+   39        6f    -6.196       5.449       4.923       4.971          27
+   40        1f    -6.162       5.290       4.930       4.776          30
+   41        9f    -6.157       5.477       4.844       4.947          24
+   42       11f    -6.118       5.478       4.867       4.946          23
+   43       22f    -6.117       5.686       4.718       4.922          15
+   44        2f    -6.076       4.978       4.266       4.408          34
+
+The last column is the compound's rank by the ACCURACY configuration,
+which is the one the standing rule prefers for a per-compound value.
+A compound high in the docking queue and low in that column is where
+the two methods disagree, and those are the rows worth discussing.
+
+per-compound rows in docking_vs_model.csv

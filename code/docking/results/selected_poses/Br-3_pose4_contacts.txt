@@ -1,0 +1,60 @@
+Br-3: contacts of MODEL 4 of 8  <- NOT the best-scoring pose
+receptor structures/receptor_chainB.pdbqt (chain B, polar hydrogens present)
+
+Distances are in Angstrom. Atom names are the ones a viewer displays.
+A distance is a measurement; 05_interactions.py decides what counts as a bond.
+
+-- MET623 --
+   MET623 N    ... ligand O0   =  3.02
+   MET623 N    ... ligand H48  =  3.32
+   MET623 N    ... ligand C1   =  3.87
+   MET623 H    ... ligand O0   =  2.16
+   MET623 H    ... ligand H48  =  2.39
+   MET623 H    ... ligand C1   =  2.97
+   MET623 O    ... ligand N3   =  3.14
+   MET623 O    ... ligand N2   =  3.40
+   MET623 O    ... ligand O0   =  3.45
+
+-- ASP627 --
+   ASP627 N    ... ligand H33  =  5.52
+   ASP627 N    ... ligand C25  =  5.82
+   ASP627 N    ... ligand C26  =  5.84
+   ASP627 H    ... ligand C25  =  5.11
+   ASP627 H    ... ligand C26  =  5.17
+   ASP627 H    ... ligand H33  =  5.21
+   ASP627 OD1  ... ligand H40  =  7.05
+   ASP627 OD1  ... ligand H41  =  7.38
+   ASP627 OD1  ... ligand C16  =  7.47
+   ASP627 OD2  ... ligand Br24  =  5.38
+   ASP627 OD2  ... ligand C23  =  5.46
+   ASP627 OD2  ... ligand C22  =  5.67
+   ASP627 O    ... ligand H40  =  5.62
+   ASP627 O    ... ligand C16  =  5.62
+   ASP627 O    ... ligand C15  =  5.82
+
+-- ASP690 --
+   ASP690 N    ... ligand N30  =  7.30
+   ASP690 N    ... ligand H47  =  7.37
+   ASP690 N    ... ligand C31  =  7.81
+   ASP690 H    ... ligand H47  =  6.46
+   ASP690 H    ... ligand N30  =  6.51
+   ASP690 H    ... ligand C31  =  6.95
+   ASP690 OD1  ... ligand H46  =  5.72
+   ASP690 OD1  ... ligand N30  =  5.81
+   ASP690 OD1  ... ligand C29  =  6.25
+   ASP690 OD2  ... ligand H46  =  7.02
+   ASP690 OD2  ... ligand N30  =  7.58
+   ASP690 OD2  ... ligand C29  =  7.73
+   ASP690 O    ... ligand N30  = 10.24
+   ASP690 O    ... ligand H47  = 10.54
+   ASP690 O    ... ligand H46  = 10.61
+
+-- the bromine, which ACCEPTORS = {OA, NA, SA} excludes --
+   ligand Br24: six nearest receptor atoms
+      LEU 542 O    (type OA) =  3.66
+      GLY 543 CA   (type C ) =  3.98
+      LEU 542 C    (type C ) =  4.16
+      GLY 543 N    (type N ) =  4.28
+      GLU 544 H    (type HD) =  4.92
+      LEU 542 CB   (type C ) =  4.96
+

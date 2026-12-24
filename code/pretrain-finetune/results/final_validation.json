@@ -1,0 +1,8 @@
+{
+  "d_ext74_rmse": 0.019523184145575412,
+  "d_ext74_spearman": -0.07490385403485411,
+  "d_test_r2": 0.796739805617335,
+  "minutes": 34.5,
+  "stage": "final_validation",
+  "verdict": "NOT AN IMPROVEMENT on the 74 against the old model of record. Ranking is the number that matters and it is +0.3206 against 0.3955."
+}

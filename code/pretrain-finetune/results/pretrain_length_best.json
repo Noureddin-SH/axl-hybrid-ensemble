@@ -1,0 +1,37 @@
+{
+  "chosen_arm": "epoch_028",
+  "chosen_epoch": 28,
+  "chosen_transfer": 0.5497492755928289,
+  "delta_vs_incumbent": -0.0029891821989593836,
+  "fine_tune_config": {
+    "batch_size": 128,
+    "dropout": 0.0922510199070993,
+    "enc_lr_mult": 0.8466497006085941,
+    "heads": 8,
+    "hidden_dim": 256,
+    "init": "pretrained",
+    "lr": 0.004559649666889995,
+    "num_layers": 3,
+    "weight_decay": 0.007354139985647295
+  },
+  "holdout": [],
+  "incumbent_transfer": 0.5527384577917883,
+  "minutes": 45.1,
+  "one_se_info": {
+    "band_width": 0.007062727610642956,
+    "best_trial": 7,
+    "best_value": 0.5459812788929478,
+    "chosen_trial": 5,
+    "chosen_value": 0.5497492755928289,
+    "complexity_best": 38.0,
+    "complexity_chosen": 28.0,
+    "n_in_band": 3,
+    "se": 0.007062727610642956,
+    "value_penalty": 0.0037679966998811487
+  },
+  "scratch_transfer": 0.5834532960639004,
+  "se": 0.0071147131523080515,
+  "spearman_pretrain_vs_transfer": 0.523809523809524,
+  "stage": "11.1",
+  "verdict": "NO CHANGE: epoch_028 is -0.0030 against the incumbent, inside one SE (0.0071). Statistically tied, so there is nothing to carry forward."
+}

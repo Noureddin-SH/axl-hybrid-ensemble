@@ -1,0 +1,31 @@
+{
+  "enc_dims": "{'hidden_dim': 384, 'heads': 8, 'num_layers': 4}",
+  "encoder": "checkpoints/encoder_pretrained_big.pt",
+  "fingerprint": "2048",
+  "graph_enc_lr_mult_printed": "0.847",
+  "graph_init": "pretrained",
+  "graph_lr_printed": "0.00456",
+  "master": "axl_master_expanded.csv",
+  "n_base_trees": 400,
+  "not_recoverable_from_the_log": [
+    "git_sha",
+    "host",
+    "python",
+    "versions",
+    "corpus_md5",
+    "master_md5",
+    "novel44_md5",
+    "external74_md5"
+  ],
+  "objective": "mse",
+  "reconstructed": true,
+  "reconstructed_from": "log_QUEUE_20260923.txt",
+  "reconstructed_note": "Parsed from the run's own banner in the log named above. The run did not write a manifest: manifest-writing was added to 15_blend_sweep.py on 2026-09-23 after this arm had finished. This is NOT a manifest written by the run.",
+  "result_csv": "blend_sweep_warm.csv",
+  "stage": "blend_sweep_warm",
+  "tag": "_warm",
+  "tuned_gat_verdict": "accepted (held-out 0.5470 vs incumbent 0.5698)",
+  "tuned_xgb_verdict": "accepted (held-out 0.5229 vs incumbent 0.5308)",
+  "warm_start": true,
+  "weighting": "upper"
+}

@@ -1,0 +1,14 @@
+step,n_in,n_out
+PubChem rows read,,2008694
+drop AXL (P30530) if present,2008694.0,2008694
+"keep activity types ['EC50', 'IC50', 'Kd', 'Ki']",2008694.0,836371
+keep exact relations only ('='),836371.0,590424
+"uM -> nM, drop non-positive / unparseable",590424.0,569774
+drop rows with no CID,569774.0,569708
+after CID -> SMILES resolution,569708.0,569708
+drop unparseable / empty after salt strip,569708.0,569708
+"after median dedup (target, structure, type)",569708.0,385100
+"drop PAINS (16,453 flagged)",385100.0,368647
+IC50-only subset,368647.0,305868
+merged merged4_kinase_all_types.csv after cross-source dedup,866390.0,550251
+merged merged4_kinase_ic50.csv after cross-source dedup,670738.0,405224

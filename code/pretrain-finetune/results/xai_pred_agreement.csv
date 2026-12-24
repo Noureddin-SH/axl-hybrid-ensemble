@@ -1,0 +1,7 @@
+set,kind,pair,n_substructures,spearman
+ext73,cross_config,_384tuned|_big,3,0.5
+ext73,cross_config,_384tuned|_warmfix2,3,0.5
+ext73,cross_config,_big|_warmfix2,3,1.0
+novel44,cross_config,_384tuned|_big,1,
+novel44,cross_config,_384tuned|_warmfix2,1,
+novel44,cross_config,_big|_warmfix2,1,

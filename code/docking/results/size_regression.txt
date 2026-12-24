@@ -1,0 +1,34 @@
+molecular size against docking affinity, the 44 novel compounds
+======================================================================
+source results\docking_novel_44_by_compound.csv, n = 44
+affinity is the best pose's, in kcal/mol, so a NEGATIVE slope means
+bigger compounds score better.
+
+ALL 44 TOGETHER
+  heavy atoms      R2 0.683   Spearman -0.788   slope -0.1506 kcal/mol per atom
+  rotatable bonds  R2 0.062   Spearman +0.247   slope +0.1425 kcal/mol per bond
+  both together    R2 0.926   (heavy -0.1763, rot +0.2945 per unit)
+
+THE STANDING CLAIM is R2 = 0.683, Spearman -0.788, -0.151 kcal/mol per
+heavy atom, recorded 2026-09-27 without a script. Compare the heavy-atom
+row above against it; any difference is a defect in one of the two and
+this script is the reproducible one.
+
+PER SERIES, because series and size are correlated here
+    series   n  mean heavy      R2  Spearman     slope
+         B   8        30.6   0.840    -0.885   -0.2234
+        Br  12        32.3   0.979    -0.726   -0.1402
+         f  24        22.8   0.182    -0.390   -0.0581
+
+HOW TO READ THE SPLIT. If the slope holds within each series, size is
+the driver and the claim stands as written. If it collapses within
+series while the pooled fit stays strong, then what the pooled fit
+measures is that the Br series is both larger and better scoring, which
+is a weaker and different statement. Say which one the numbers above
+support rather than quoting the pooled R2 alone.
+
+NOTE ON THE f SERIES. Its 24 rows include the two B-series precursors,
+which `series_of` cannot separate by prefix; the 22 true f compounds
+match ^[0-9]+f$. That affects the per-series rows by at most two
+compounds and is left as is so this script matches the convention the
+rest of the folder uses.

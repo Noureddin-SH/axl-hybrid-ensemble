@@ -1,0 +1,4 @@
+analysis,n_novel,n_fam,rho_novel,rho_fam,z,p,min_detectable
+common_support,46,256,0.4214,0.7039,-2.446,0.0144,0.484
+matched,46,46,0.4214,0.647,,0.0075,
+bootstrap_diff_full,75,256,0.5166,0.7039,,0.0203,

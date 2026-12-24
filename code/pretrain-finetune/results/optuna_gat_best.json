@@ -1,0 +1,53 @@
+{
+  "argmin_rmse": 0.5417848595412588,
+  "batch_size": 128,
+  "chosen_trial": 27,
+  "dropout": 0.0922510199070993,
+  "enc_lr_mult": 0.8466497006085941,
+  "heads": 8,
+  "hidden_dim": 256,
+  "holdout_rmse": 0.5469711685112117,
+  "holdout_rmse_incumbent": 0.5698089532466749,
+  "init": "pretrained",
+  "lr": 0.004559649666889995,
+  "n_trials": 34,
+  "n_within_one_se": 9,
+  "num_layers": 3,
+  "objective_se": 0.007008443392544661,
+  "regime": "scaffold",
+  "search_rmse": 0.54569307979142,
+  "search_seed": 42,
+  "unseen": [
+    {
+      "delta": -0.02008905358205082,
+      "incumbent": 0.5641261876506419,
+      "regime": "scaffold",
+      "seed": 79,
+      "tuned": 0.5440371340685911
+    },
+    {
+      "delta": -0.021492476964695695,
+      "incumbent": 0.5674713601149616,
+      "regime": "scaffold",
+      "seed": 137,
+      "tuned": 0.5459788831502659
+    },
+    {
+      "delta": -0.0202525200582212,
+      "incumbent": 0.5732023746951547,
+      "regime": "random",
+      "seed": 42,
+      "tuned": 0.5529498546369335
+    },
+    {
+      "delta": -0.02951708833688471,
+      "incumbent": 0.5744358905259415,
+      "regime": "random",
+      "seed": 79,
+      "tuned": 0.5449188021890568
+    }
+  ],
+  "unseen_total": 4,
+  "unseen_wins": 4,
+  "weight_decay": 0.007354139985647295
+}

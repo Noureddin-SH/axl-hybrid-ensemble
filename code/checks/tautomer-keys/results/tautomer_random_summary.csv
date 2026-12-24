@@ -1,0 +1,4 @@
+config,tag,regime,n_dropped_per_seed,R2_as_reported,R2_sd,R2_without,delta_R2,delta_RMSE,delta_spearman,max_abs_delta_R2_any_seed,scaffold_delta_R2
+ranking,big,random,12/15/11,0.825,0.0203,0.8176,-0.007489,0.003113,-0.003178,0.012511,-0.007031
+accuracy,384tuned,random,12/15/11,0.8285,0.0222,0.8211,-0.007408,0.003285,-0.003126,0.012331,-0.007271
+balanced,warmfix2,random,12/15/11,0.8203,0.0211,0.8122,-0.008139,0.003706,-0.004026,0.012538,-0.006654

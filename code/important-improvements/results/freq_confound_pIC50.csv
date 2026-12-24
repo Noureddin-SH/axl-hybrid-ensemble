@@ -1,0 +1,22 @@
+branch,model,baseline,quantity,n,spearman
+E1 XGBoost,random_42,-,mean|SHAP| vs frequency,1009,0.6061297213929097
+E1 XGBoost,random_42,-,mean|SHAP| vs p(1-p),1009,0.6039853415651018
+E1 XGBoost,random_42,-,effect approx vs frequency,1009,-0.3651543279736477
+E3 GAT,random_42,train-mean,per-molecule abs IG vs frequency,19,0.6315789473684211
+E3 GAT,random_79,train-mean,per-molecule abs IG vs frequency,18,0.5727554179566564
+E3 GAT,random_137,train-mean,per-molecule abs IG vs frequency,18,0.6037151702786379
+E3 GAT,scaffold_42,train-mean,per-molecule abs IG vs frequency,18,0.6140350877192982
+E3 GAT,scaffold_79,train-mean,per-molecule abs IG vs frequency,18,0.5892672858617131
+E3 GAT,scaffold_137,train-mean,per-molecule abs IG vs frequency,18,0.5500515995872033
+E3 GAT,random_42,zero,per-occurrence abs IG vs frequency,19,-0.47719298245614034
+E3 GAT,random_42,zero,per-molecule abs IG vs frequency,19,0.8473684210526315
+E3 GAT,random_79,zero,per-occurrence abs IG vs frequency,18,-0.653250773993808
+E3 GAT,random_79,zero,per-molecule abs IG vs frequency,18,0.8740970072239421
+E3 GAT,random_137,zero,per-occurrence abs IG vs frequency,18,-0.7791537667698658
+E3 GAT,random_137,zero,per-molecule abs IG vs frequency,18,0.8679050567595459
+E3 GAT,scaffold_42,zero,per-occurrence abs IG vs frequency,18,-0.5087719298245614
+E3 GAT,scaffold_42,zero,per-molecule abs IG vs frequency,18,0.8844169246646028
+E3 GAT,scaffold_79,zero,per-occurrence abs IG vs frequency,18,-0.4757481940144479
+E3 GAT,scaffold_79,zero,per-molecule abs IG vs frequency,18,0.8513931888544891
+E3 GAT,scaffold_137,zero,per-occurrence abs IG vs frequency,18,-0.6429308565531475
+E3 GAT,scaffold_137,zero,per-molecule abs IG vs frequency,18,0.8018575851393188

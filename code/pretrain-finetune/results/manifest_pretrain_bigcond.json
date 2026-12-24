@@ -1,0 +1,89 @@
+{
+  "arm29_features": {
+    "desc_block": "curated94",
+    "edge_stereo": true,
+    "gat_desc_block": "nested",
+    "gat_desc_n": 6,
+    "gat_epochs": 300,
+    "gat_head_concat": true,
+    "morgan_bits": 8192,
+    "morgan_chirality": true,
+    "morgan_radius": 2,
+    "node_chiral_tag": true,
+    "node_ring": true
+  },
+  "best_val_rmse": 0.6520782709121704,
+  "corpus_csv": "code/data-expansion/merged4_ic50_from_alltypes_decontam3797.csv",
+  "corpus_md5": "d30f6ee3",
+  "cuda": true,
+  "emb_lr_mult": 20.0,
+  "emb_moved_frac": 4.899082183837891,
+  "emb_weight_decay": 0.0,
+  "enc_dims": {
+    "heads": 8,
+    "hidden_dim": 384,
+    "num_layers": 4
+  },
+  "encoder_params": 3033216,
+  "epochs_run": 40,
+  "external74_md5": "4bdcff94",
+  "finetune": {
+    "encoder_lr": 0.0001,
+    "head_lr": 0.002
+  },
+  "git_sha": "b0f69df022796c6146c771ac61e84316c8db9157",
+  "gpu": "NVIDIA RTX A5000 Laptop GPU",
+  "host": "DESKTOP-P6B2E0S",
+  "legacy_corpus_csv": "code/data-expansion/kinase_corpus_ic50_decontam.csv",
+  "legacy_master_md5": "5570629a",
+  "master_csv": "code/data-expansion/axl_master_expanded.csv",
+  "master_md5": "c56d1a2e",
+  "minutes": 126.1,
+  "n_compounds": 262444,
+  "n_pairs": 397394,
+  "n_targets": 406,
+  "novel44_md5": "b17de569",
+  "pretrain": {
+    "amp": true,
+    "batch_size": 512,
+    "ckpt_every": 2,
+    "dropout": 0.207,
+    "epochs": 40,
+    "grad_clip": 5.0,
+    "head_hidden": 256,
+    "lr": 0.002,
+    "num_workers": 0,
+    "patience": 8,
+    "target_emb_dim": 64,
+    "val_frac": 0.05,
+    "warmup_epochs": 2,
+    "weight_decay": 1e-05
+  },
+  "python": "3.10.20",
+  "search_features": {
+    "desc_block": "curated94",
+    "edge_stereo": true,
+    "gat_desc_block": "nested",
+    "gat_desc_n": 6,
+    "gat_epochs": 300,
+    "gat_head_concat": true,
+    "morgan_bits": 2048,
+    "morgan_chirality": true,
+    "morgan_radius": 2,
+    "node_chiral_tag": true,
+    "node_ring": true
+  },
+  "seeds": [
+    42,
+    79,
+    137
+  ],
+  "stage": "pretrain",
+  "utc": "2026-09-23T06:03:26Z",
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121"
+  }
+}

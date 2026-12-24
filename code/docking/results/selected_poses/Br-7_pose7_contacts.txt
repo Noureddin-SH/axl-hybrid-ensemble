@@ -1,0 +1,60 @@
+Br-7: contacts of MODEL 7 of 9  <- NOT the best-scoring pose
+receptor structures/receptor_chainB.pdbqt (chain B, polar hydrogens present)
+
+Distances are in Angstrom. Atom names are the ones a viewer displays.
+A distance is a measurement; 05_interactions.py decides what counts as a bond.
+
+-- MET623 --
+   MET623 N    ... ligand H51  =  5.07
+   MET623 N    ... ligand F34  =  5.71
+   MET623 N    ... ligand C32  =  6.05
+   MET623 H    ... ligand H51  =  4.12
+   MET623 H    ... ligand F34  =  4.71
+   MET623 H    ... ligand C32  =  5.08
+   MET623 O    ... ligand H51  =  4.66
+   MET623 O    ... ligand N31  =  4.92
+   MET623 O    ... ligand N30  =  5.17
+
+-- ASP627 --
+   ASP627 N    ... ligand O11  =  3.48
+   ASP627 N    ... ligand N13  =  4.10
+   ASP627 N    ... ligand C10  =  4.10
+   ASP627 H    ... ligand O11  =  2.48
+   ASP627 H    ... ligand C10  =  3.20
+   ASP627 H    ... ligand N13  =  3.59
+   ASP627 OD1  ... ligand O11  =  4.93
+   ASP627 OD1  ... ligand C10  =  6.07
+   ASP627 OD1  ... ligand N13  =  6.21
+   ASP627 OD2  ... ligand O11  =  3.09
+   ASP627 OD2  ... ligand H40  =  4.26
+   ASP627 OD2  ... ligand C10  =  4.30
+   ASP627 O    ... ligand N13  =  4.31
+   ASP627 O    ... ligand O11  =  4.71
+   ASP627 O    ... ligand N14  =  4.87
+
+-- ASP690 --
+   ASP690 N    ... ligand H37  =  5.80
+   ASP690 N    ... ligand H35  =  6.44
+   ASP690 N    ... ligand C0   =  6.65
+   ASP690 H    ... ligand H37  =  5.20
+   ASP690 H    ... ligand H35  =  5.63
+   ASP690 H    ... ligand C0   =  5.95
+   ASP690 OD1  ... ligand H37  =  3.46
+   ASP690 OD1  ... ligand C0   =  4.51
+   ASP690 OD1  ... ligand H36  =  4.85
+   ASP690 OD2  ... ligand H37  =  5.14
+   ASP690 OD2  ... ligand H38  =  5.72
+   ASP690 OD2  ... ligand C0   =  6.22
+   ASP690 O    ... ligand H37  =  8.30
+   ASP690 O    ... ligand H35  =  9.26
+   ASP690 O    ... ligand C0   =  9.26
+
+-- the bromine, which ACCEPTORS = {OA, NA, SA} excludes --
+   ligand Br26: six nearest receptor atoms
+      LYS 624 O    (type OA) =  3.89
+      LYS 624 C    (type C ) =  5.07
+      LYS 624 CA   (type C ) =  5.76
+      LYS 624 CB   (type C ) =  5.82
+      HIS 625 CA   (type C ) =  6.02
+      HIS 625 N    (type N ) =  6.03
+

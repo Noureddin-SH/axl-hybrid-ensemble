@@ -1,0 +1,8 @@
+point,feature,conditioning,determinacy,share_in_pure_groups,distinct_keys,n_items,distinct_target_values,note
+M5,hybridisation,node,0.9649704640691695,0.8575408313759764,38,128149,3,predicting the atom's hybridisation from its own 31 features
+M5,hybridisation,node+bonds,1.0,1.0,103,128149,3,"same, plus the atom's incident bond feature vectors"
+M6,IsInRing,node,0.9342718242046368,0.7010901372620933,38,128149,2,no atom carries a ring flag; can its own features imply one
+M6,IsInRing,node+bonds,1.0,1.0,103,128149,2,"every bond already carries IsInRing, so one hop should suffice"
+M7,chiral_tag,node,0.9862035599185324,0.9548026125837892,38,128149,3,the tag the GAT never receives
+M7,chiral_tag,node+bonds,0.9937104464334485,0.981146946133017,103,128149,3,"same, one hop out"
+M8,bond_stereo,bond+ends,0.9999436591944674,0.9996689977674956,220,141993,3,bond features plus both endpoint node vectors

@@ -1,0 +1,60 @@
+B6: contacts of MODEL 3 of 9  <- NOT the best-scoring pose
+receptor structures/receptor_chainB.pdbqt (chain B, polar hydrogens present)
+
+Distances are in Angstrom. Atom names are the ones a viewer displays.
+A distance is a measurement; 05_interactions.py decides what counts as a bond.
+
+-- MET623 --
+   MET623 N    ... ligand Br17  =  3.61
+   MET623 N    ... ligand C16  =  5.33
+   MET623 N    ... ligand H44  =  5.42
+   MET623 H    ... ligand Br17  =  2.79
+   MET623 H    ... ligand C16  =  4.47
+   MET623 H    ... ligand H50  =  4.62
+   MET623 O    ... ligand Br17  =  3.34
+   MET623 O    ... ligand H44  =  3.37
+   MET623 O    ... ligand C15  =  4.24
+
+-- ASP627 --
+   ASP627 N    ... ligand H43  =  3.92
+   ASP627 N    ... ligand H44  =  4.28
+   ASP627 N    ... ligand C14  =  4.73
+   ASP627 H    ... ligand H43  =  3.26
+   ASP627 H    ... ligand H44  =  4.06
+   ASP627 H    ... ligand C14  =  4.20
+   ASP627 OD1  ... ligand H39  =  4.50
+   ASP627 OD1  ... ligand C7   =  5.43
+   ASP627 OD1  ... ligand H40  =  5.51
+   ASP627 OD2  ... ligand H43  =  4.07
+   ASP627 OD2  ... ligand H39  =  4.30
+   ASP627 OD2  ... ligand H40  =  4.86
+   ASP627 O    ... ligand H43  =  6.35
+   ASP627 O    ... ligand H44  =  6.96
+   ASP627 O    ... ligand C14  =  7.30
+
+-- ASP690 --
+   ASP690 N    ... ligand S28  =  5.52
+   ASP690 N    ... ligand H32  =  6.44
+   ASP690 N    ... ligand H36  =  6.45
+   ASP690 H    ... ligand S28  =  5.53
+   ASP690 H    ... ligand H31  =  6.31
+   ASP690 H    ... ligand H32  =  6.48
+   ASP690 OD1  ... ligand H32  =  3.17
+   ASP690 OD1  ... ligand H31  =  3.21
+   ASP690 OD1  ... ligand S28  =  3.56
+   ASP690 OD2  ... ligand H36  =  2.01
+   ASP690 OD2  ... ligand H32  =  2.72
+   ASP690 OD2  ... ligand N3   =  2.96
+   ASP690 O    ... ligand H36  =  6.97
+   ASP690 O    ... ligand H32  =  7.00
+   ASP690 O    ... ligand S28  =  7.45
+
+-- the bromine, which ACCEPTORS = {OA, NA, SA} excludes --
+   ligand Br17: six nearest receptor atoms
+      MET 623 H    (type HD) =  2.79
+      MET 623 O    (type OA) =  3.34
+      MET 623 N    (type N ) =  3.61
+      PHE 622 CE1  (type A ) =  3.74
+      PHE 622 CD1  (type A ) =  3.77
+      MET 623 C    (type C ) =  4.00
+

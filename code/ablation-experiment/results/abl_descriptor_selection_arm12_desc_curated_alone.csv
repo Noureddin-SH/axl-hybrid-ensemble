@@ -1,0 +1,7 @@
+arm,regime,seed,start,after_finite,after_orthogonal,after_variance,after_correlation
+arm12_desc_curated_alone,random,42,94,94,94,93,76
+arm12_desc_curated_alone,random,79,94,94,94,93,76
+arm12_desc_curated_alone,random,137,94,94,94,93,76
+arm12_desc_curated_alone,scaffold,42,94,94,94,93,76
+arm12_desc_curated_alone,scaffold,79,94,94,94,93,76
+arm12_desc_curated_alone,scaffold,137,94,94,94,93,76

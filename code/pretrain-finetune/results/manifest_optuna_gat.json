@@ -1,0 +1,76 @@
+{
+  "arm29_features": {
+    "desc_block": "curated94",
+    "edge_stereo": true,
+    "gat_desc_block": "nested",
+    "gat_desc_n": 6,
+    "gat_epochs": 300,
+    "gat_head_concat": true,
+    "morgan_bits": 8192,
+    "morgan_chirality": true,
+    "morgan_radius": 2,
+    "node_chiral_tag": true,
+    "node_ring": true
+  },
+  "batch_size": 64,
+  "corpus_csv": "code/data-expansion/kinase_corpus_ic50_decontam.csv",
+  "corpus_md5": "2a5cf4f2",
+  "cuda": true,
+  "dropout": 0.27120842899104675,
+  "enc_lr_mult": 0.17759430178281535,
+  "external74_md5": "4bdcff94",
+  "finetune": {
+    "encoder_lr": 0.0001,
+    "head_lr": 0.002
+  },
+  "git_sha": "740754222708b2d8d3521333a8a151e183cef4cf",
+  "gpu": "NVIDIA RTX A5000 Laptop GPU",
+  "heads": 8,
+  "hidden_dim": 256,
+  "holdout_rmse": 0.6008960201396011,
+  "holdout_rmse_incumbent": 0.5980779262090693,
+  "holdout_seed": 137,
+  "host": "DESKTOP-P6B2E0S",
+  "init": "pretrained",
+  "lr": 0.0003989695842659587,
+  "master_md5": "5570629a",
+  "n_trials": 79,
+  "novel44_md5": "b17de569",
+  "num_layers": 3,
+  "per_seed_rmse": [
+    0.54018,
+    0.50754
+  ],
+  "pretrain": {
+    "amp": true,
+    "batch_size": 512,
+    "ckpt_every": 2,
+    "epochs": 40,
+    "grad_clip": 5.0,
+    "head_hidden": 256,
+    "lr": 0.002,
+    "num_workers": 0,
+    "patience": 8,
+    "target_emb_dim": 64,
+    "val_frac": 0.05,
+    "warmup_epochs": 2,
+    "weight_decay": 1e-05
+  },
+  "python": "3.10.20",
+  "regime": "scaffold",
+  "search_rmse": 0.5238582612252378,
+  "seeds": [
+    42,
+    79,
+    137
+  ],
+  "stage": "optuna_gat",
+  "utc": "2026-09-21T01:13:02Z",
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121"
+  },
+  "weight_decay": 3.0352576387695983e-06
+}

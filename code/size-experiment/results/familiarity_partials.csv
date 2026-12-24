@@ -1,0 +1,5 @@
+seed,n,familiarity_given_weight,p_familiarity,weight_given_familiarity,p_weight
+42,331,0.316,4.3785913033154965e-09,0.0712,0.19711774774195565
+79,331,0.3384,2.7731361687284426e-10,0.0382,0.48959912692423047
+137,331,0.3483,7.626787239708417e-11,-0.0133,0.8095074798231419
+mean +/- pop sd,331,+0.334 +/- 0.014,significant on 3 of 3 seeds,+0.032 +/- 0.035,significant on 0 of 3 seeds

@@ -1,0 +1,7 @@
+arm,regime,seed,start,after_finite,after_orthogonal,after_variance,after_correlation
+arm17_desc_ortho_fp,random,42,216,216,98,98,91
+arm17_desc_ortho_fp,random,79,216,216,98,98,91
+arm17_desc_ortho_fp,random,137,216,216,97,97,90
+arm17_desc_ortho_fp,scaffold,42,216,216,98,98,91
+arm17_desc_ortho_fp,scaffold,79,216,216,98,98,91
+arm17_desc_ortho_fp,scaffold,137,216,216,98,98,91

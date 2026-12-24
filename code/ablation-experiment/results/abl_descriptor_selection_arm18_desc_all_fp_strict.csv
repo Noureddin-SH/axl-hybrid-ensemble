@@ -1,0 +1,7 @@
+arm,regime,seed,start,after_finite,after_orthogonal,after_variance,after_correlation
+arm18_desc_all_fp_strict,random,42,131,131,131,128,93
+arm18_desc_all_fp_strict,random,79,131,131,131,128,92
+arm18_desc_all_fp_strict,random,137,131,131,131,128,93
+arm18_desc_all_fp_strict,scaffold,42,131,131,131,128,93
+arm18_desc_all_fp_strict,scaffold,79,131,131,131,128,93
+arm18_desc_all_fp_strict,scaffold,137,131,131,131,128,93

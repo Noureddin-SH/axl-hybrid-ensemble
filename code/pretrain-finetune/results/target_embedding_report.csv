@@ -1,0 +1,4 @@
+check,detail,partner,partner_rank,n_targets,p_value
+MERTK neighbours,MAPK9; BUB1; ULK3; MAP2K5; CHEK1; BMPR2; CAMKK2; MAPK12; EPHA5; ERBB4,TYRO3,167.0,406,
+TYRO3 neighbours,CLK1; EIF2AK2; CDK11A; ERBB4; TIE1; DAPK2; STK11; HIPK4; CDK4; WEE1,MERTK,191.0,406,
+RTK clustering,within 1.0020 / between 1.0010,gap -0.0010,,50,0.5935

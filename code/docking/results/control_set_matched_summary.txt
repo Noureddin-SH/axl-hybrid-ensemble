@@ -1,0 +1,37 @@
+control set: do our docking scores separate measured actives from measured inactives?
+==============================================================================
+settings identical to 04_dock_novel.py: exhaustiveness 100, energy_range 3, num_modes 9,
+seed 42, receptor chain B and its box.
+selection: pIC50 >= 8.0 against pIC50 < 5.0, 20-40 heavy atoms, one per Murcko
+scaffold, then each active PAIRED with an inactive within 2 heavy atoms.
+
+     group   n  mean pIC50  mean heavy  mean affinity      sd
+    active  10        9.29        35.6         -8.228   0.615
+  inactive  10        4.50        35.8         -7.943   0.544
+
+SIZE BALANCE (the point of the design)
+  mean heavy-atom gap between groups   -0.20   (the abandoned unmatched version was +23.2)
+  heavy atoms explain                  14.7% of the affinity variance here
+
+SEPARATION
+  difference in mean affinity          -0.285 kcal/mol (negative = actives better)
+  AUC from affinity alone              0.640   (0.5 = coin flip, 1.0 = perfect)
+  Mann-Whitney, actives < inactives    p = 0.1537
+  Spearman, pIC50 against affinity     -0.178   (negative expected)
+  AUC after regressing out size        0.690
+  Mann-Whitney on the residual         p = 0.0810
+
+HOW TO READ THIS. The AUC is the probability a measured active scores
+better than a measured inactive. Because the groups are size-matched,
+the raw AUC is already the interesting number and the size-corrected
+one is a check: the two should agree. If they diverge, the matching
+did not work and the size-corrected value is the one to quote.
+
+WHAT EITHER ANSWER LICENSES. An AUC well above 0.5 licenses using the
+44 scores as ranking evidence with this number quoted beside them. An
+AUC near 0.5 means the scores carry no measurable information about
+AXL binding on this receptor, and the 44 must be reported as a
+structural cross-check rather than a ranking. n = 10 per group, so
+neither verdict is strong on its own; quote the p value with it.
+
+per-compound rows in control_set_matched.csv

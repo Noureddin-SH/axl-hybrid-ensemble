@@ -1,0 +1,147 @@
+{
+  "argmin_rmse": -0.8583031384833715,
+  "arm29_features": {
+    "desc_block": "curated94",
+    "edge_stereo": true,
+    "gat_desc_block": "nested",
+    "gat_desc_n": 6,
+    "gat_epochs": 300,
+    "gat_head_concat": true,
+    "morgan_bits": 8192,
+    "morgan_chirality": true,
+    "morgan_radius": 2,
+    "node_chiral_tag": true,
+    "node_ring": true
+  },
+  "baseline": {
+    "batch_size": 128,
+    "dropout": 0.0922510199070993,
+    "enc_lr_mult": 0.8466497006085941,
+    "heads": 8,
+    "hidden_dim": 384,
+    "init": "pretrained",
+    "lr": 0.004559649666889995,
+    "num_layers": 4,
+    "weight_decay": 0.007354139985647295
+  },
+  "baseline_is": "borrowed settings at the new dims",
+  "batch_size": 128,
+  "chosen_trial": 23,
+  "corpus_csv": "code/data-expansion/merged4_ic50_from_alltypes_decontam3797.csv",
+  "corpus_md5": "d30f6ee3",
+  "cuda": true,
+  "dropout": 0.07380093161941957,
+  "enc_dims": {
+    "heads": 8,
+    "hidden_dim": 384,
+    "num_layers": 4
+  },
+  "enc_lr_mult": 0.09932704808928532,
+  "encoder": "checkpoints/encoder_pretrained_big.pt",
+  "external74_md5": "4bdcff94",
+  "finetune": {
+    "encoder_lr": 0.0001,
+    "head_lr": 0.002
+  },
+  "git_sha": "b0f69df022796c6146c771ac61e84316c8db9157",
+  "gpu": "NVIDIA RTX A5000 Laptop GPU",
+  "heads": 8,
+  "hidden_dim": 384,
+  "holdout_rmse": -0.8522217137569703,
+  "holdout_rmse_incumbent": -0.8449954263852104,
+  "host": "DESKTOP-P6B2E0S",
+  "init": "pretrained",
+  "legacy_corpus_csv": "code/data-expansion/kinase_corpus_ic50_decontam.csv",
+  "legacy_master_md5": "5570629a",
+  "lr": 0.0002648589315978581,
+  "master": "code/data-expansion/axl_master_expanded.csv",
+  "master_csv": "code/data-expansion/axl_master_expanded.csv",
+  "master_md5": "c56d1a2e",
+  "n_trials": 34,
+  "n_within_one_se": 9,
+  "novel44_md5": "b17de569",
+  "num_layers": 4,
+  "objective_metric": "spearman",
+  "objective_se": 0.00450655870731205,
+  "objective_sign": "negated Spearman, lower is better",
+  "pretrain": {
+    "amp": true,
+    "batch_size": 512,
+    "ckpt_every": 2,
+    "dropout": 0.207,
+    "epochs": 40,
+    "grad_clip": 5.0,
+    "head_hidden": 256,
+    "lr": 0.002,
+    "num_workers": 0,
+    "patience": 8,
+    "target_emb_dim": 64,
+    "val_frac": 0.05,
+    "warmup_epochs": 2,
+    "weight_decay": 1e-05
+  },
+  "python": "3.10.20",
+  "regime": "scaffold",
+  "search_features": {
+    "desc_block": "curated94",
+    "edge_stereo": true,
+    "gat_desc_block": "nested",
+    "gat_desc_n": 6,
+    "gat_epochs": 300,
+    "gat_head_concat": true,
+    "morgan_bits": 2048,
+    "morgan_chirality": true,
+    "morgan_radius": 2,
+    "node_chiral_tag": true,
+    "node_ring": true
+  },
+  "search_rmse": -0.8551106625749848,
+  "search_seed": 42,
+  "seeds": [
+    42,
+    79,
+    137
+  ],
+  "stage": "optuna_gat_v2_384rank",
+  "unseen": [
+    {
+      "delta": -0.009016862136334791,
+      "incumbent": -0.8458645513017292,
+      "regime": "scaffold",
+      "seed": 79,
+      "tuned": -0.854881413438064
+    },
+    {
+      "delta": -0.013298013980406642,
+      "incumbent": -0.8425115992353797,
+      "regime": "scaffold",
+      "seed": 137,
+      "tuned": -0.8558096132157863
+    },
+    {
+      "delta": -0.004959968332902909,
+      "incumbent": -0.850761215540657,
+      "regime": "random",
+      "seed": 42,
+      "tuned": -0.8557211838735599
+    },
+    {
+      "delta": -0.0016303050373952521,
+      "incumbent": -0.8408443394630762,
+      "regime": "random",
+      "seed": 79,
+      "tuned": -0.8424746445004715
+    }
+  ],
+  "unseen_total": 4,
+  "unseen_wins": 4,
+  "utc": "2026-09-23T23:23:07Z",
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121"
+  },
+  "weight_decay": 4.5624826189697665e-06,
+  "weighting": "upper"
+}

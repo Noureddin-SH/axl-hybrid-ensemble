@@ -1,0 +1,8 @@
+check,verdict,detail
+master parses,PASS,"3797 rows, 0 unparseable. The two branches disagree about unparseable structures, so any is a silent corruption risk."
+master is deduplicated,PASS,3797 rows -> 3797 unique canonical structures
+no published compound is in the training set,PASS,0 of 74 published compounds found in the master. Any hit would make the external results partly memorisation.
+no novel compound is in the training set,PASS,0 of 44 novel compounds found in the master
+no missing labels,PASS,0 missing pIC50 values; range 2.73 to 10.00
+stereo twins are present and must be reported,PASS,"384 flat structures cover 809 distinct entries, 21.3% of the master. Deduplication cannot merge them because their features genuinely differ."
+the leak is confined to the random regime,PASS,"random regime leaks 20.5% of test compounds on average, scaffold regime 0.0%. Scaffold splitting separates twins because twins share a scaffold."
