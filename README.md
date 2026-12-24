@@ -18,22 +18,26 @@ fitted on five-fold out-of-fold predictions from both branches.
 
 ## What is here, and what is not
 
-**Here.** Every script that produced a number or a figure in the article, the
-curated datasets built from public bioactivity databases, and the committed
-result files those numbers were read from. You can re-derive any table in the
-article from the committed results in seconds, or retrain from the datasets
-in hours on a GPU.
+**What is here.** Every script that produced a number or a figure in the
+article, the curated datasets those scripts read, and the result files the
+article's numbers were taken from. Because the result files are included, any
+table in the article can be reproduced in seconds without retraining.
+Retraining from the datasets takes hours on a GPU.
 
-**Not here, and this is a permissions matter rather than an omission.** The 44
-designed compounds are unpublished chemistry belonging to the Department of
-Chemistry, so their structures, the poses docked from them and the enzyme
-assay readouts are withheld, as the article's data availability statement
-says. Scripts that consume them are included and documented, so the method is
-readable, but they cannot be run here. [DATA.md](DATA.md) lists exactly what is
-withheld and what the consequence is.
+**What is not here, and why.** The 44 designed compounds were made at the
+University of Sharjah and have not been published, so the chemistry is the
+Department of Chemistry's to release. Four things that depend on it are
+therefore withheld: the structures of those 44 compounds, their docking poses,
+the enzyme assay readings, and the per-compound predictions, which cannot be
+produced without the structures. The article's data availability statement
+offers all of it from the corresponding author on request. The scripts that
+use these inputs are included and documented, so the method can be read in
+full, but those scripts alone cannot be run from this repository.
+[DATA.md](DATA.md) lists what is withheld and which article tables it affects.
 
-Nothing else is held back. Both training datasets are derived entirely from
-public databases and are here in full.
+Everything else is here in full. Every dataset listed in [DATA.md](DATA.md) is
+derived from public bioactivity databases, and none of them contains any of
+the 44.
 
 ---
 
