@@ -119,9 +119,8 @@ The scripts that produce them are included and documented, so the method is
 readable, and every aggregate the article draws from them is printed in the
 article itself.
 
-Both training masters were checked against the designed set and contain none
-of it, which is why the datasets above can be published when the chemistry
-cannot.
+Every dataset here was checked against the designed set and contains none of
+it.
 
 ## What the data does not support
 
