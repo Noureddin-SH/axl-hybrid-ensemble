@@ -99,28 +99,58 @@ structural identifier. Neither appears in training.
 `code/novel-compound-scoring/35_candidate_leak_check.py` is that audit; run it
 before adding anything to the set.
 
-## What is withheld
+## The 44 designed compounds
 
-The 44 compounds designed at the University of Sharjah are unpublished
-chemistry belonging to the Department of Chemistry, and the enzyme assays run
-on them are unpublished too. The article's data availability statement offers
-both from the corresponding author on reasonable request. Withheld here:
+The 44 compounds designed at the University of Sharjah are here in full,
+structures included, together with every prediction, ranking, domain and
+docking table derived from them.
 
 | | |
 |---|---|
-| the 44 structures | every SMILES, and every file carrying one |
-| their docked ligands and poses | `code/docking/ligands/` and the pose files derived from it |
-| the assay readings | the single-concentration screen and the two concentration series |
-| per-compound predictions for the 44 | they are derived from the structures |
+| `code/novel-compound-scoring/Novel_compounds_corrected_br.csv` | the 44 structures: the label used throughout the article and the canonical isomeric SMILES |
+| `code/pretrain-finetune/results/novel_compound_ranking.csv` | the carried ordering, all three configurations, as six-partition means |
+| `code/pretrain-finetune/results/prediction_novel44_*.csv` | per-compound predictions from the three prediction models |
+| `code/pretrain-finetune/results/cvplus_novel44_*.csv` | the interval construction for those predictions |
+| `code/novel-compound-scoring/results/` | the ranking, shortlist and domain tables, the Br series included |
+| `code/docking/ligands/` | the prepared ligands, 46 variants as SDF and PDBQT |
+| `code/docking/results/selected_poses/` | the pose selected for each compound by the interaction rule |
+| `code/docking/results/docking_novel_44*.csv` | the Vina scores, with `ligand_manifest_44.csv` as the variant audit trail |
 
-What that costs you. The article's Table 4 and Table 5, and the per-compound
-columns for the designed compounds, cannot be recomputed from this repository.
-The scripts that produce them are included and documented, so the method is
-readable, and every aggregate the article draws from them is printed in the
-article itself.
+Two things to know before reading those tables.
 
-Every dataset here was checked against the designed set and contains none of
-it.
+The prediction columns are named `ranking`, `accuracy` and `general`.
+**`general` is the configuration the article calls balanced**, renamed after
+these files were written; the committed results are left as they were
+produced rather than edited to match the article.
+
+The scoring pipeline's default input filename is an earlier revision of the
+structure file, which is not shipped. Point it at the one that is:
+`TAM_NOVEL_CSV=Novel_compounds_corrected_br.csv`.
+
+All 44 fall outside the applicability domain of every configuration, which is
+a reported finding rather than a flaw in the tables, and no measured pIC50
+exists for any of them except Br-12 and 21f. Read them as a queue order.
+
+## What is withheld
+
+The enzyme assay workbooks: the replicate-level readings behind the
+single-concentration screen, and the six-point concentration series measured
+for Br-12 and 21f. These are unpublished measurements belonging to the
+Department of Chemistry and are available from the corresponding author on
+reasonable request.
+
+Less rests on that than it sounds. The screen's per-compound mean inhibition,
+for all fourteen compounds tested, is in
+`code/pretrain-finetune/results/assay_per_compound.csv` beside what each
+configuration predicted, so the article's assay table rebuilds from committed
+results. What does not rebuild is the concentration-series table and its
+figure, which need the six-point readings.
+
+Three further things are absent, for reasons that are not permission: trained
+model weights, which are deposited nowhere; the partition indices as
+standalone files, since the seeds and the code reproduce them exactly; and
+the raw docking pose sweeps, of which the selected poses are the part the
+article uses.
 
 ## What the data does not support
 

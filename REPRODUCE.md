@@ -133,8 +133,8 @@ python 36_figures.py              # all result figures, into figures/paper/
 `36_figures.py` recomputes nothing. It reads `results/` and takes about a
 minute, so it is the cheap way to redraw every figure in the article. Pass a
 figure name to draw one: `python 36_figures.py tradeoff`. Its `novel44` panel
-is the one exception and will fail here, because it reads per-compound
-predictions for the designed compounds, which are withheld.
+is the one exception and will fail here: it reads a working export that is not
+shipped, and the panel is not one of the article's figures.
 
 Committed results: `results/FINAL_report_metrics.csv` for the table, and
 `results/blend_sweep_*.csv` for the per-partition rows behind every mean and
@@ -180,9 +180,10 @@ assembled set is committed as
 
 ## Appendix A: docking
 
-Runs in its own conda environment, not `axl`. The receptor, the control set
-and every derived table are here; the designed compounds' ligand files are
-not, so `03_prepare_novel.py` and `04_dock_novel.py` cannot be run.
+Runs in its own conda environment, not `axl`. The receptor, the control set,
+the designed compounds' ligand files and every derived table are here, so
+`03_prepare_novel.py` and `04_dock_novel.py` can be re-run as well as read.
+The second docks 46 ligands at exhaustiveness 100 and takes hours.
 
 ```bash
 cd code/docking
@@ -212,7 +213,8 @@ The figure itself is `figures/paper/ch4_tradeoff.png`, drawn by
 
 ## What cannot be reproduced here
 
-The designed compounds, their docked poses and the enzyme assay readings are
-withheld, so Table 4, Table 5 and the per-compound predictions for those 44
-cannot be recomputed. Everything that depends only on public data can.
-[DATA.md](DATA.md) is the full list.
+The enzyme assay workbooks are withheld, so the concentration-series table
+and its figure cannot be recomputed. Everything else can: the designed
+compounds' structures, their selected poses, every table drawn from them, and
+the screen's per-compound inhibition, are all here. [DATA.md](DATA.md) is the
+full list.

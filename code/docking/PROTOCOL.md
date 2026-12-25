@@ -5,11 +5,12 @@ as a structural cross-check on the model's ordering and not as independent
 evidence of activity. Everything below is what the article's methods section
 and Appendix A describe.
 
-**The ligand structures are not in this repository.** The 44 designed
-compounds are unpublished chemistry, so `ligands/` and the poses derived from
-it are withheld and the scripts that build them cannot be run here. The
-receptor, the control set and every derived table are present, and the
-sections marked *reproducible* can be re-run as written.
+**The ligand structures are in this repository.** `ligands/` holds the 46
+prepared variants as SDF and PDBQT and `results/selected_poses/` holds the
+pose selected for each compound, alongside the receptor, the control set and
+every derived table, so each section marked *reproducible* can be re-run as
+written. The raw pose sweeps the selection was made from are not here; the
+selected poses are the part the article uses.
 
 ---
 

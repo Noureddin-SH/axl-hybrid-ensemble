@@ -3,9 +3,11 @@
 The two external compound sets: the 74 published after curation, and the 44
 designed in the chemistry laboratory.
 
-**The designed compounds' structures are not in this repository.** They are
-unpublished chemistry, so the scripts that score them are here and documented
-but cannot be run. Everything about the 74 can.
+**The designed compounds' structures are in this repository**, as
+`Novel_compounds_corrected_br.csv`, so the scripts that score them can be run
+as well as read. Point the pipeline at that file with
+`TAM_NOVEL_CSV=Novel_compounds_corrected_br.csv`; its own default names an
+earlier revision that is not shipped.
 
 ```
 33_external_set_build.py        assemble the 74 from the primary literature

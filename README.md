@@ -26,8 +26,9 @@ seconds. Retraining from the datasets takes hours on a GPU.
 The datasets come from public bioactivity databases and are here in full.
 [DATA.md](DATA.md) describes each one, how it was curated and what it supports.
 
-The 44 designed compounds are unpublished chemistry. Their structures and the
-measurements made on them are available from the corresponding author on
+The 44 designed compounds are here too: their structures, and every
+prediction, ranking and docking table drawn from them. The enzyme assay
+workbooks are not, and are available from the corresponding author on
 request, as the article's data availability statement says.
 
 ---
