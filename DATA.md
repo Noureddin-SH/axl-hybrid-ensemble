@@ -6,6 +6,12 @@ records against non-human orthologs were excluded.
 
 ## The datasets
 
+**If you only want the data, start at `code/datasets/`.** It holds the five
+files the article rests on, named for what they are, with a short README: the
+three masters, the 44 designed compounds and the 74 published ones. Those are
+copies. The paths in the table below are where the code reads them from, and
+they are the ones the scripts resolve by relative path.
+
 | File | Compounds | What it is |
 |---|---|---|
 | `code/data-collection/axl_master_isomeric_clean.csv` | **3,320** | The locked master. The twenty-model benchmark trains on it, and a copy sits in every folder that reads it |
